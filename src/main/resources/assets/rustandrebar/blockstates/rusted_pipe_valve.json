@@ -1,0 +1,537 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_pipe_core"
+      }
+    },
+    {
+      "when": {
+        "north": "true"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_pipe_arm"
+      }
+    },
+    {
+      "when": {
+        "east": "true"
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_pipe_arm"
+      }
+    },
+    {
+      "when": {
+        "south": "true"
+      },
+      "apply": {
+        "y": 180,
+        "model": "rustandrebar:block/rusted_pipe_arm"
+      }
+    },
+    {
+      "when": {
+        "west": "true"
+      },
+      "apply": {
+        "y": 270,
+        "model": "rustandrebar:block/rusted_pipe_arm"
+      }
+    },
+    {
+      "when": {
+        "up": "true"
+      },
+      "apply": {
+        "x": 270,
+        "model": "rustandrebar:block/rusted_pipe_arm"
+      }
+    },
+    {
+      "when": {
+        "down": "true"
+      },
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_pipe_arm"
+      }
+    },
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel"
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel"
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "y": 180,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel"
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "y": 270,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel"
+      }
+    },
+    {
+      "when": {
+        "facing": "up"
+      },
+      "apply": {
+        "x": 270,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel"
+      }
+    },
+    {
+      "when": {
+        "facing": "down"
+      },
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel"
+      }
+    },
+    {
+      "when": {
+        "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+        "coat": "weathered"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_pipe_core_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "north": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_pipe_arm_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "east": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_pipe_arm_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "south": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "y": 180,
+        "model": "rustandrebar:block/rusted_pipe_arm_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "west": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "y": 270,
+        "model": "rustandrebar:block/rusted_pipe_arm_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "up": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "x": 270,
+        "model": "rustandrebar:block/rusted_pipe_arm_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "down": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_pipe_arm_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "y": 180,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "y": 270,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "x": 270,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel_paint"
+      }
+    },
+    {
+      "when": {
+        "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+        "coat": "fresh"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_pipe_core_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "north": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_pipe_arm_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "east": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_pipe_arm_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "south": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "y": 180,
+        "model": "rustandrebar:block/rusted_pipe_arm_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "west": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "y": 270,
+        "model": "rustandrebar:block/rusted_pipe_arm_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "up": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "x": 270,
+        "model": "rustandrebar:block/rusted_pipe_arm_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "down": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_pipe_arm_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "y": 180,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "y": 270,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "up"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "x": 270,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "down"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_pipe_valve_wheel_fresh"
+      }
+    }
+  ]
+}

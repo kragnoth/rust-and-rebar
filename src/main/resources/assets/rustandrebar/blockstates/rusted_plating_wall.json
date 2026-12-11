@@ -1,0 +1,406 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_post"
+      },
+      "when": {
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side",
+        "uvlock": true
+      },
+      "when": {
+        "north": "low"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "east": "low"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "south": "low"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "west": "low"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_tall",
+        "uvlock": true
+      },
+      "when": {
+        "north": "tall"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_tall",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "east": "tall"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_tall",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "south": "tall"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_tall",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "west": "tall"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "up": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_post_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "north": "low"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_paint",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "east": "low"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_paint",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "south": "low"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_paint",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "west": "low"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_paint",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "north": "tall"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_tall_paint",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "east": "tall"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_tall_paint",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "south": "tall"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_tall_paint",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "west": "tall"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_tall_paint",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "up": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_post_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "north": "low"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_fresh",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "east": "low"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_fresh",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "south": "low"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_fresh",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "west": "low"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_fresh",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "north": "tall"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_tall_fresh",
+        "uvlock": true
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "east": "tall"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_tall_fresh",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "south": "tall"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_tall_fresh",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "west": "tall"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_plating_wall_side_tall_fresh",
+        "uvlock": true,
+        "y": 270
+      }
+    }
+  ]
+}

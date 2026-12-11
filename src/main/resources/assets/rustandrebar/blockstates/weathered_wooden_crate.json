@@ -1,0 +1,180 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_north_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_north_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_north_broken1"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_north_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_north_sprung2"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_north_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_north_gap1"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_north_intact"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_south_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_south_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_south_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_south_broken1"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_south_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_south_sprung2"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_south_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_south_gap1"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_east_gap1"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_east_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_east_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_east_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_east_broken1"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_east_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_east_sprung2"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_east_intact"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_west_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_west_gap1"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_west_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_west_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_west_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_west_broken1"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_west_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_west_sprung2"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_up_sprung2"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_up_intact",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_up_gap1"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_up_intact",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_up_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_up_intact",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_up_broken1"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_up_intact",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_down_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_down_sprung2",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_down_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_down_gap1",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_down_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_down_intact",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_down_intact"
+        },
+        {
+          "model": "rustandrebar:block/weathered_wooden_crate_down_broken1",
+          "y": 90
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "rustandrebar:rusted_grate_slab",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "rustandrebar:rusted_grate_slab",
+              "properties": [
+                "paint",
+                "coat"
+              ],
+              "conditions": [
+                {
+                  "condition": "minecraft:inverted",
+                  "term": {
+                    "condition": "minecraft:block_state_property",
+                    "block": "rustandrebar:rusted_grate_slab",
+                    "properties": {
+                      "paint": "none"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_count",
+              "count": 2.0,
+              "add": false,
+              "conditions": [
+                {
+                  "condition": "minecraft:block_state_property",
+                  "block": "rustandrebar:rusted_grate_slab",
+                  "properties": {
+                    "type": "double"
+                  }
+                }
+              ]
+            },
+            {
+              "function": "minecraft:explosion_decay"
+            }
+          ]
+        }
+      ],
+      "conditions": []
+    }
+  ],
+  "random_sequence": "rustandrebar:blocks/rusted_grate_slab"
+}

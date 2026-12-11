@@ -1,0 +1,65 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "rustandrebar:block/rusted_girder",
+    "g": "rustandrebar:block/rusted_girder",
+    "rv": "rustandrebar:block/rusted_rivet"
+  },
+  "elements": [
+    {
+      "from": [
+        -5,
+        6,
+        7
+      ],
+      "to": [
+        0,
+        8,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#g"
+        },
+        "south": {
+          "texture": "#g"
+        },
+        "up": {
+          "texture": "#g"
+        },
+        "down": {
+          "texture": "#g"
+        },
+        "west": {
+          "texture": "#g"
+        }
+      }
+    },
+    {
+      "from": [
+        -7,
+        8,
+        5
+      ],
+      "to": [
+        0,
+        10,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#g"
+        },
+        "south": {
+          "texture": "#g"
+        },
+        "up": {
+          "texture": "#g"
+        },
+        "down": {
+          "texture": "#g"
+        }
+      }
+    }
+  ]
+}

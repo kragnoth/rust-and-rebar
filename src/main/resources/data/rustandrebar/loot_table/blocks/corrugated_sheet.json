@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "rustandrebar:corrugated_sheet",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "rustandrebar:corrugated_sheet",
+              "properties": [
+                "paint",
+                "coat"
+              ],
+              "conditions": [
+                {
+                  "condition": "minecraft:inverted",
+                  "term": {
+                    "condition": "minecraft:block_state_property",
+                    "block": "rustandrebar:corrugated_sheet",
+                    "properties": {
+                      "paint": "none"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "rustandrebar:blocks/corrugated_sheet"
+}

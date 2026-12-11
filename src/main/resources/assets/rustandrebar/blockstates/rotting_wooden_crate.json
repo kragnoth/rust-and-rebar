@@ -1,0 +1,180 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_north_gap0"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_north_intact"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_north_broken1"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_north_broken1"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_north_sprung2"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_north_gap1"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_north_gap01"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_north_gap2"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_south_gap2"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_south_gap0"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_south_intact"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_south_broken1"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_south_broken1"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_south_sprung2"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_south_gap1"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_south_gap01"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_east_gap01"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_east_gap2"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_east_gap0"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_east_intact"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_east_broken1"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_east_broken1"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_east_sprung2"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_east_gap1"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_west_gap1"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_west_gap01"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_west_gap2"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_west_gap0"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_west_intact"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_west_broken1"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_west_broken1"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_west_sprung2"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_up_sprung2"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_up_gap1",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_up_gap01"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_up_gap2",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_up_gap0"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_up_intact",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_up_broken1"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_up_broken1",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_down_broken1"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_down_sprung2",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_down_gap1"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_down_gap01",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_down_gap2"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_down_gap0",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_down_intact"
+        },
+        {
+          "model": "rustandrebar:block/rotting_wooden_crate_down_broken1",
+          "y": 90
+        }
+      ]
+    }
+  ]
+}

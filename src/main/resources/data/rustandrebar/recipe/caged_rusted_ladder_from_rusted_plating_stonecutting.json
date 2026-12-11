@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "rustandrebar:rusted_plating"
+  },
+  "result": {
+    "id": "rustandrebar:caged_rusted_ladder",
+    "count": 2
+  }
+}

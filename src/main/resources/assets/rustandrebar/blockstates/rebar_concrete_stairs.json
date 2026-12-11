@@ -1,0 +1,456 @@
+{
+  "variants": {
+    "facing=east,half=bottom,shape=inner_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=east,half=bottom,shape=inner_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner"
+    },
+    "facing=east,half=bottom,shape=outer_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=east,half=bottom,shape=outer_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer"
+    },
+    "facing=east,half=bottom,shape=straight": [
+      {
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "model": "rustandrebar:block/rebar_concrete_stairs_back"
+      },
+      {
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "model": "rustandrebar:block/rebar_concrete_stairs_front"
+      },
+      {
+        "model": "rustandrebar:block/rebar_concrete_stairs_riser"
+      },
+      {
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "model": "rustandrebar:block/rebar_concrete_stairs_stubs"
+      },
+      {
+        "model": "rustandrebar:block/rebar_concrete_stairs_bottom"
+      }
+    ],
+    "facing=east,half=top,shape=inner_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner",
+      "uvlock": true,
+      "x": 180
+    },
+    "facing=east,half=top,shape=inner_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner",
+      "uvlock": true,
+      "x": 180,
+      "y": 90
+    },
+    "facing=east,half=top,shape=outer_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer",
+      "uvlock": true,
+      "x": 180
+    },
+    "facing=east,half=top,shape=outer_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer",
+      "uvlock": true,
+      "x": 180,
+      "y": 90
+    },
+    "facing=east,half=top,shape=straight": [
+      {
+        "x": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "x": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_back"
+      },
+      {
+        "x": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "x": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_front"
+      },
+      {
+        "x": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_riser"
+      },
+      {
+        "x": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "x": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_stubs"
+      },
+      {
+        "x": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_bottom"
+      }
+    ],
+    "facing=north,half=bottom,shape=inner_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=north,half=bottom,shape=inner_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=north,half=bottom,shape=outer_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=north,half=bottom,shape=outer_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer",
+      "uvlock": true,
+      "y": 270
+    },
+    "facing=north,half=bottom,shape=straight": [
+      {
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs_back"
+      },
+      {
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs_front"
+      },
+      {
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs_riser"
+      },
+      {
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs_stubs"
+      },
+      {
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs_bottom"
+      }
+    ],
+    "facing=north,half=top,shape=inner_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner",
+      "uvlock": true,
+      "x": 180,
+      "y": 270
+    },
+    "facing=north,half=top,shape=inner_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner",
+      "uvlock": true,
+      "x": 180
+    },
+    "facing=north,half=top,shape=outer_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer",
+      "uvlock": true,
+      "x": 180,
+      "y": 270
+    },
+    "facing=north,half=top,shape=outer_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer",
+      "uvlock": true,
+      "x": 180
+    },
+    "facing=north,half=top,shape=straight": [
+      {
+        "x": 180,
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "x": 180,
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs_back"
+      },
+      {
+        "x": 180,
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "x": 180,
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs_front"
+      },
+      {
+        "x": 180,
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs_riser"
+      },
+      {
+        "x": 180,
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "x": 180,
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs_stubs"
+      },
+      {
+        "x": 180,
+        "y": 270,
+        "model": "rustandrebar:block/rebar_concrete_stairs_bottom"
+      }
+    ],
+    "facing=south,half=bottom,shape=inner_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner"
+    },
+    "facing=south,half=bottom,shape=inner_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=south,half=bottom,shape=outer_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer"
+    },
+    "facing=south,half=bottom,shape=outer_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=south,half=bottom,shape=straight": [
+      {
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs_back"
+      },
+      {
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs_front"
+      },
+      {
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs_riser"
+      },
+      {
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs_stubs"
+      },
+      {
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs_bottom"
+      }
+    ],
+    "facing=south,half=top,shape=inner_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner",
+      "uvlock": true,
+      "x": 180,
+      "y": 90
+    },
+    "facing=south,half=top,shape=inner_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner",
+      "uvlock": true,
+      "x": 180,
+      "y": 180
+    },
+    "facing=south,half=top,shape=outer_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer",
+      "uvlock": true,
+      "x": 180,
+      "y": 90
+    },
+    "facing=south,half=top,shape=outer_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer",
+      "uvlock": true,
+      "x": 180,
+      "y": 180
+    },
+    "facing=south,half=top,shape=straight": [
+      {
+        "x": 180,
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "x": 180,
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs_back"
+      },
+      {
+        "x": 180,
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "x": 180,
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs_front"
+      },
+      {
+        "x": 180,
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs_riser"
+      },
+      {
+        "x": 180,
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "x": 180,
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs_stubs"
+      },
+      {
+        "x": 180,
+        "y": 90,
+        "model": "rustandrebar:block/rebar_concrete_stairs_bottom"
+      }
+    ],
+    "facing=west,half=bottom,shape=inner_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=west,half=bottom,shape=inner_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=west,half=bottom,shape=outer_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=west,half=bottom,shape=outer_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=west,half=bottom,shape=straight": [
+      {
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_back"
+      },
+      {
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_front"
+      },
+      {
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_riser"
+      },
+      {
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_stubs"
+      },
+      {
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_bottom"
+      }
+    ],
+    "facing=west,half=top,shape=inner_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner",
+      "uvlock": true,
+      "x": 180,
+      "y": 180
+    },
+    "facing=west,half=top,shape=inner_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_inner",
+      "uvlock": true,
+      "x": 180,
+      "y": 270
+    },
+    "facing=west,half=top,shape=outer_left": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer",
+      "uvlock": true,
+      "x": 180,
+      "y": 180
+    },
+    "facing=west,half=top,shape=outer_right": {
+      "model": "rustandrebar:block/rebar_concrete_stairs_outer",
+      "uvlock": true,
+      "x": 180,
+      "y": 270
+    },
+    "facing=west,half=top,shape=straight": [
+      {
+        "x": 180,
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "x": 180,
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_back"
+      },
+      {
+        "x": 180,
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "x": 180,
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_front"
+      },
+      {
+        "x": 180,
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_riser"
+      },
+      {
+        "x": 180,
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs"
+      },
+      {
+        "x": 180,
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_stubs"
+      },
+      {
+        "x": 180,
+        "y": 180,
+        "model": "rustandrebar:block/rebar_concrete_stairs_bottom"
+      }
+    ]
+  }
+}

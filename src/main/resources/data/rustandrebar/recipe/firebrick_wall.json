@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "rustandrebar:firebrick"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:firebrick_wall",
+    "count": 6
+  }
+}

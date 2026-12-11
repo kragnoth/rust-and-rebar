@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "side": "rustandrebar:block/rebar_bundle_side",
+    "end": "rustandrebar:block/rebar_bundle_top"
+  }
+}

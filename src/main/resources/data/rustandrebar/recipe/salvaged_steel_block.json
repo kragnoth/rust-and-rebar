@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "R",
+    "S",
+    "R"
+  ],
+  "key": {
+    "R": {
+      "item": "rustandrebar:rusted_rebar"
+    },
+    "S": {
+      "item": "rustandrebar:salvaged_steel_planks"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:salvaged_steel_block",
+    "count": 2
+  }
+}

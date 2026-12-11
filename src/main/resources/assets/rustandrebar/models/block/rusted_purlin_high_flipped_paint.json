@@ -1,0 +1,643 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "rusted_girder": "rustandrebar:block/rusted_girder_paint",
+    "rusted_girder_wear": "rustandrebar:block/rusted_girder_wear",
+    "rusted_rivet": "rustandrebar:block/rusted_rivet_paint",
+    "rusted_rivet_wear": "rustandrebar:block/rusted_rivet_wear",
+    "particle": "rustandrebar:block/rusted_girder_paint"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        10,
+        9
+      ],
+      "to": [
+        16,
+        16,
+        10.5
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        10,
+        9
+      ],
+      "to": [
+        16,
+        16,
+        10.5
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_girder_wear"
+        },
+        "north": {
+          "texture": "#rusted_girder_wear"
+        },
+        "east": {
+          "texture": "#rusted_girder_wear"
+        },
+        "west": {
+          "texture": "#rusted_girder_wear"
+        },
+        "up": {
+          "texture": "#rusted_girder_wear"
+        },
+        "down": {
+          "texture": "#rusted_girder_wear"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        10,
+        5.5
+      ],
+      "to": [
+        16,
+        11,
+        9
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        10,
+        5.5
+      ],
+      "to": [
+        16,
+        11,
+        9
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_girder_wear"
+        },
+        "north": {
+          "texture": "#rusted_girder_wear"
+        },
+        "east": {
+          "texture": "#rusted_girder_wear"
+        },
+        "west": {
+          "texture": "#rusted_girder_wear"
+        },
+        "up": {
+          "texture": "#rusted_girder_wear"
+        },
+        "down": {
+          "texture": "#rusted_girder_wear"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        15,
+        5.5
+      ],
+      "to": [
+        16,
+        16,
+        9
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        15,
+        5.5
+      ],
+      "to": [
+        16,
+        16,
+        9
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_girder_wear"
+        },
+        "north": {
+          "texture": "#rusted_girder_wear"
+        },
+        "east": {
+          "texture": "#rusted_girder_wear"
+        },
+        "west": {
+          "texture": "#rusted_girder_wear"
+        },
+        "up": {
+          "texture": "#rusted_girder_wear"
+        },
+        "down": {
+          "texture": "#rusted_girder_wear"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        11,
+        5.5
+      ],
+      "to": [
+        16,
+        11.5,
+        6
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        11,
+        5.5
+      ],
+      "to": [
+        16,
+        11.5,
+        6
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_girder_wear"
+        },
+        "north": {
+          "texture": "#rusted_girder_wear"
+        },
+        "east": {
+          "texture": "#rusted_girder_wear"
+        },
+        "west": {
+          "texture": "#rusted_girder_wear"
+        },
+        "up": {
+          "texture": "#rusted_girder_wear"
+        },
+        "down": {
+          "texture": "#rusted_girder_wear"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        14.5,
+        5.5
+      ],
+      "to": [
+        16,
+        15,
+        6
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        14.5,
+        5.5
+      ],
+      "to": [
+        16,
+        15,
+        6
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_girder_wear"
+        },
+        "north": {
+          "texture": "#rusted_girder_wear"
+        },
+        "east": {
+          "texture": "#rusted_girder_wear"
+        },
+        "west": {
+          "texture": "#rusted_girder_wear"
+        },
+        "up": {
+          "texture": "#rusted_girder_wear"
+        },
+        "down": {
+          "texture": "#rusted_girder_wear"
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        12.5,
+        10.5
+      ],
+      "to": [
+        4.5,
+        13.5,
+        10.75
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        12.5,
+        10.5
+      ],
+      "to": [
+        4.5,
+        13.5,
+        10.75
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "north": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "east": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "west": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "up": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "down": {
+          "texture": "#rusted_rivet_wear"
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        12.5,
+        8.75
+      ],
+      "to": [
+        4.5,
+        13.5,
+        9
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        12.5,
+        8.75
+      ],
+      "to": [
+        4.5,
+        13.5,
+        9
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "north": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "east": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "west": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "up": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "down": {
+          "texture": "#rusted_rivet_wear"
+        }
+      }
+    },
+    {
+      "from": [
+        11.5,
+        12.5,
+        10.5
+      ],
+      "to": [
+        12.5,
+        13.5,
+        10.75
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        11.5,
+        12.5,
+        10.5
+      ],
+      "to": [
+        12.5,
+        13.5,
+        10.75
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "north": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "east": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "west": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "up": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "down": {
+          "texture": "#rusted_rivet_wear"
+        }
+      }
+    },
+    {
+      "from": [
+        11.5,
+        12.5,
+        8.75
+      ],
+      "to": [
+        12.5,
+        13.5,
+        9
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rusted_rivet",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        11.5,
+        12.5,
+        8.75
+      ],
+      "to": [
+        12.5,
+        13.5,
+        9
+      ],
+      "faces": {
+        "south": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "north": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "east": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "west": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "up": {
+          "texture": "#rusted_rivet_wear"
+        },
+        "down": {
+          "texture": "#rusted_rivet_wear"
+        }
+      }
+    }
+  ]
+}

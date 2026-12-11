@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PN",
+    "NP"
+  ],
+  "key": {
+    "P": {
+      "item": "rustandrebar:rusted_plating"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:tread_plate",
+    "count": 2
+  }
+}

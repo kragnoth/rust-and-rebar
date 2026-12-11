@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "RPR",
+    "P P",
+    "RPR"
+  ],
+  "key": {
+    "R": {
+      "item": "rustandrebar:rusted_rebar"
+    },
+    "P": {
+      "item": "rustandrebar:rusted_plating"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:rusted_steel_crate",
+    "count": 2
+  }
+}

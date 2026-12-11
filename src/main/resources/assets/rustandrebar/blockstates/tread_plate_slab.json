@@ -1,0 +1,124 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "rustandrebar:block/tread_plate_slab"
+      },
+      "when": {
+        "type": "bottom"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/tread_plate_slab_top"
+      },
+      "when": {
+        "type": "top"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/tread_plate"
+      },
+      "when": {
+        "type": "double"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "type": "bottom"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/tread_plate_slab_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "type": "top"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/tread_plate_slab_top_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "type": "double"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/tread_plate_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "type": "bottom"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/tread_plate_slab_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "type": "top"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/tread_plate_slab_top_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "type": "double"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/tread_plate_fresh"
+      }
+    }
+  ]
+}

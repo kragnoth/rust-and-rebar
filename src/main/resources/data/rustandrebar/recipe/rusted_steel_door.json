@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PP",
+    "GP",
+    "PP"
+  ],
+  "key": {
+    "P": {
+      "item": "rustandrebar:rusted_plating"
+    },
+    "G": {
+      "item": "rustandrebar:rebar_mesh"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:rusted_steel_door",
+    "count": 2
+  }
+}

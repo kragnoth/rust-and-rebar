@@ -1,0 +1,172 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/bare_container_wall_north_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_north_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_north_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_north_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_north_patch"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_north_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_north_hole"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_north_plain"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/bare_container_wall_south_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_south_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_south_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_south_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_south_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_south_patch"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_south_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_south_hole"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/bare_container_wall_east_hole"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_east_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_east_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_east_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_east_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_east_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_east_patch"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_east_plain"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/bare_container_wall_west_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_west_hole"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_west_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_west_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_west_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_west_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_west_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_west_patch"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/bare_container_wall_up_patch"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_up_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_up_hole"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_up_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_up_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_up_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_up_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_up_plain"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/bare_container_wall_down_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_down_patch"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_down_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_down_hole"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_down_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_down_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_down_plain"
+        },
+        {
+          "model": "rustandrebar:block/bare_container_wall_down_plain"
+        }
+      ]
+    }
+  ]
+}

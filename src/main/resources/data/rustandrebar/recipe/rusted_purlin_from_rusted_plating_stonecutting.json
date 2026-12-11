@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "rustandrebar:rusted_plating"
+  },
+  "result": {
+    "id": "rustandrebar:rusted_purlin",
+    "count": 2
+  }
+}

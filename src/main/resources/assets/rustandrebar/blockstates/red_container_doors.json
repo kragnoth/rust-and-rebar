@@ -1,0 +1,117 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "facing": "north"
+      },
+      "apply": {
+        "model": "rustandrebar:block/red_container_doors"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "bottom": "true"
+      },
+      "apply": {
+        "model": "rustandrebar:block/red_container_doors_bottom"
+      }
+    },
+    {
+      "when": {
+        "facing": "north",
+        "top": "true"
+      },
+      "apply": {
+        "model": "rustandrebar:block/red_container_doors_top"
+      }
+    },
+    {
+      "when": {
+        "facing": "east"
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/red_container_doors"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "bottom": "true"
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/red_container_doors_bottom"
+      }
+    },
+    {
+      "when": {
+        "facing": "east",
+        "top": "true"
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/red_container_doors_top"
+      }
+    },
+    {
+      "when": {
+        "facing": "south"
+      },
+      "apply": {
+        "y": 180,
+        "model": "rustandrebar:block/red_container_doors"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "bottom": "true"
+      },
+      "apply": {
+        "y": 180,
+        "model": "rustandrebar:block/red_container_doors_bottom"
+      }
+    },
+    {
+      "when": {
+        "facing": "south",
+        "top": "true"
+      },
+      "apply": {
+        "y": 180,
+        "model": "rustandrebar:block/red_container_doors_top"
+      }
+    },
+    {
+      "when": {
+        "facing": "west"
+      },
+      "apply": {
+        "y": 270,
+        "model": "rustandrebar:block/red_container_doors"
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "bottom": "true"
+      },
+      "apply": {
+        "y": 270,
+        "model": "rustandrebar:block/red_container_doors_bottom"
+      }
+    },
+    {
+      "when": {
+        "facing": "west",
+        "top": "true"
+      },
+      "apply": {
+        "y": 270,
+        "model": "rustandrebar:block/red_container_doors_top"
+      }
+    }
+  ]
+}

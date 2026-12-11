@@ -1,0 +1,294 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "rustandrebar:block/blue_container",
+    "w": "rustandrebar:block/blue_container",
+    "ct": "rustandrebar:block/blue_container_ct",
+    "d": "rustandrebar:block/blue_container_door",
+    "r": "rustandrebar:block/steel_crate_rust",
+    "i": "rustandrebar:block/container_interior",
+    "pt": "rustandrebar:block/rusted_flange",
+    "rv": "rustandrebar:block/rusted_rivet",
+    "g": "rustandrebar:block/rusted_flange",
+    "h": "rustandrebar:block/rusted_rivet"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        4,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#w",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        10,
+        0
+      ],
+      "to": [
+        0,
+        16,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#w",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        0
+      ],
+      "to": [
+        0,
+        10,
+        5
+      ],
+      "faces": {
+        "west": {
+          "texture": "#w",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        11
+      ],
+      "to": [
+        0,
+        10,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#w",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        5
+      ],
+      "to": [
+        2,
+        4,
+        11
+      ],
+      "faces": {
+        "up": {
+          "texture": "#r",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        10,
+        5
+      ],
+      "to": [
+        2,
+        10,
+        11
+      ],
+      "faces": {
+        "down": {
+          "texture": "#r",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        5
+      ],
+      "to": [
+        2,
+        10,
+        5
+      ],
+      "faces": {
+        "south": {
+          "texture": "#r",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        11
+      ],
+      "to": [
+        2,
+        10,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#r",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        2,
+        4,
+        5
+      ],
+      "to": [
+        2,
+        10,
+        11
+      ],
+      "faces": {
+        "west": {
+          "texture": "#i",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        8.5,
+        5
+      ],
+      "to": [
+        0.5,
+        10,
+        7
+      ],
+      "faces": {
+        "west": {
+          "texture": "#r",
+          "cullface": "west"
+        },
+        "down": {
+          "texture": "#r",
+          "cullface": "west"
+        },
+        "south": {
+          "texture": "#r",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        9
+      ],
+      "to": [
+        0.5,
+        5,
+        11
+      ],
+      "faces": {
+        "west": {
+          "texture": "#r",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#r",
+          "cullface": "west"
+        },
+        "north": {
+          "texture": "#r",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        6
+      ],
+      "to": [
+        0.5,
+        7.5,
+        10.5
+      ],
+      "faces": {
+        "west": {
+          "texture": "#r",
+          "cullface": "west"
+        },
+        "east": {
+          "texture": "#r",
+          "cullface": "west"
+        },
+        "north": {
+          "texture": "#r",
+          "cullface": "west"
+        },
+        "south": {
+          "texture": "#r",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#r",
+          "cullface": "west"
+        }
+      },
+      "rotation": {
+        "origin": [
+          0,
+          4,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        16,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#ct",
+          "cullface": "west"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout"
+}

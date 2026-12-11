@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "RRR",
+    "R R",
+    "RRR"
+  ],
+  "key": {
+    "R": {
+      "item": "rustandrebar:rusted_rebar"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:rebar_cage",
+    "count": 4
+  }
+}

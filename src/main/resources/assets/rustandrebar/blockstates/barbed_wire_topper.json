@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "arm=true,facing=north": {
+      "model": "rustandrebar:block/barbed_wire_topper"
+    },
+    "arm=true,facing=east": {
+      "y": 90,
+      "model": "rustandrebar:block/barbed_wire_topper"
+    },
+    "arm=true,facing=south": {
+      "y": 180,
+      "model": "rustandrebar:block/barbed_wire_topper"
+    },
+    "arm=true,facing=west": {
+      "y": 270,
+      "model": "rustandrebar:block/barbed_wire_topper"
+    },
+    "arm=false,facing=north": {
+      "model": "rustandrebar:block/barbed_wire_topper_strands"
+    },
+    "arm=false,facing=east": {
+      "y": 90,
+      "model": "rustandrebar:block/barbed_wire_topper_strands"
+    },
+    "arm=false,facing=south": {
+      "y": 180,
+      "model": "rustandrebar:block/barbed_wire_topper_strands"
+    },
+    "arm=false,facing=west": {
+      "y": 270,
+      "model": "rustandrebar:block/barbed_wire_topper_strands"
+    }
+  }
+}

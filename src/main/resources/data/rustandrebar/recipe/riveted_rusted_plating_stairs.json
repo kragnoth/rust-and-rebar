@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "rustandrebar:riveted_rusted_plating"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:riveted_rusted_plating_stairs",
+    "count": 4
+  }
+}

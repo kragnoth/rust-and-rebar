@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "rustandrebar:paint_roller_dye",
+  "ingredients": [
+    {
+      "item": "rustandrebar:paint_roller"
+    },
+    {
+      "tag": "c:dyes/orange"
+    }
+  ],
+  "result": {
+    "id": "rustandrebar:paint_roller",
+    "count": 1,
+    "components": {
+      "rustandrebar:brush_paint": "orange"
+    }
+  }
+}

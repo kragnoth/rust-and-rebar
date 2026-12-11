@@ -1,0 +1,2099 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "inner_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner"
+      },
+      "when": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "inner_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "outer_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer"
+      },
+      "when": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "outer_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs"
+      },
+      "when": {
+        "facing": "east",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner",
+        "uvlock": true,
+        "x": 180
+      },
+      "when": {
+        "facing": "east",
+        "half": "top",
+        "shape": "inner_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "half": "top",
+        "shape": "inner_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer",
+        "uvlock": true,
+        "x": 180
+      },
+      "when": {
+        "facing": "east",
+        "half": "top",
+        "shape": "outer_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      "when": {
+        "facing": "east",
+        "half": "top",
+        "shape": "outer_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs",
+        "uvlock": true,
+        "x": 180
+      },
+      "when": {
+        "facing": "east",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "inner_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "inner_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "outer_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "outer_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs",
+        "uvlock": true,
+        "y": 270
+      },
+      "when": {
+        "facing": "north",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      "when": {
+        "facing": "north",
+        "half": "top",
+        "shape": "inner_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner",
+        "uvlock": true,
+        "x": 180
+      },
+      "when": {
+        "facing": "north",
+        "half": "top",
+        "shape": "inner_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      "when": {
+        "facing": "north",
+        "half": "top",
+        "shape": "outer_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer",
+        "uvlock": true,
+        "x": 180
+      },
+      "when": {
+        "facing": "north",
+        "half": "top",
+        "shape": "outer_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      "when": {
+        "facing": "north",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner"
+      },
+      "when": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "inner_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "inner_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer"
+      },
+      "when": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "outer_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "outer_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "facing": "south",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      "when": {
+        "facing": "south",
+        "half": "top",
+        "shape": "inner_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "half": "top",
+        "shape": "inner_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      "when": {
+        "facing": "south",
+        "half": "top",
+        "shape": "outer_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      "when": {
+        "facing": "south",
+        "half": "top",
+        "shape": "outer_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      },
+      "when": {
+        "facing": "south",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "inner_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "inner_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer",
+        "uvlock": true,
+        "y": 90
+      },
+      "when": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "outer_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "outer_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs",
+        "uvlock": true,
+        "y": 180
+      },
+      "when": {
+        "facing": "west",
+        "half": "bottom",
+        "shape": "straight"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      "when": {
+        "facing": "west",
+        "half": "top",
+        "shape": "inner_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "half": "top",
+        "shape": "inner_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      "when": {
+        "facing": "west",
+        "half": "top",
+        "shape": "outer_left"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      },
+      "when": {
+        "facing": "west",
+        "half": "top",
+        "shape": "outer_right"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      },
+      "when": {
+        "facing": "west",
+        "half": "top",
+        "shape": "straight"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "bottom",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "bottom",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "bottom",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "bottom",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "bottom",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "top",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint",
+        "uvlock": true,
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "top",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "top",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint",
+        "uvlock": true,
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "top",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "top",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_paint",
+        "uvlock": true,
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "bottom",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "bottom",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "bottom",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "bottom",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "bottom",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_paint",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "top",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "top",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint",
+        "uvlock": true,
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "top",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "top",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint",
+        "uvlock": true,
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "top",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "bottom",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "bottom",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "bottom",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "bottom",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "bottom",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_paint",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "top",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "top",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "top",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "top",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "top",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "bottom",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "bottom",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "bottom",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "bottom",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "bottom",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_paint",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "top",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "top",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "top",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "top",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "top",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_paint",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "bottom",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "bottom",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "bottom",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "bottom",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "bottom",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "top",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh",
+        "uvlock": true,
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "top",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "top",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh",
+        "uvlock": true,
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "top",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "east",
+            "half": "top",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_fresh",
+        "uvlock": true,
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "bottom",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "bottom",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "bottom",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "bottom",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "bottom",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_fresh",
+        "uvlock": true,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "top",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "top",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh",
+        "uvlock": true,
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "top",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "top",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh",
+        "uvlock": true,
+        "x": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "north",
+            "half": "top",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "bottom",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "bottom",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "bottom",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "bottom",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "bottom",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_fresh",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "top",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "top",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "top",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "top",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "south",
+            "half": "top",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "bottom",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "bottom",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "bottom",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh",
+        "uvlock": true,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "bottom",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "bottom",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_fresh",
+        "uvlock": true,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "top",
+            "shape": "inner_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "top",
+            "shape": "inner_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_inner_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "top",
+            "shape": "outer_left"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "top",
+            "shape": "outer_right"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_outer_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 270
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "facing": "west",
+            "half": "top",
+            "shape": "straight"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_grate_stairs_fresh",
+        "uvlock": true,
+        "x": 180,
+        "y": 180
+      }
+    }
+  ]
+}

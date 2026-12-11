@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "rustandrebar:block/tar_leaking_drum"
+    },
+    "facing=east": {
+      "y": 90,
+      "model": "rustandrebar:block/tar_leaking_drum"
+    },
+    "facing=south": {
+      "y": 180,
+      "model": "rustandrebar:block/tar_leaking_drum"
+    },
+    "facing=west": {
+      "y": 270,
+      "model": "rustandrebar:block/tar_leaking_drum"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "rustandrebar:block/rusted_truss"
+      },
+      {
+        "model": "rustandrebar:block/rusted_truss",
+        "y": 90
+      },
+      {
+        "model": "rustandrebar:block/rusted_truss",
+        "y": 180
+      },
+      {
+        "model": "rustandrebar:block/rusted_truss",
+        "y": 270
+      }
+    ]
+  }
+}

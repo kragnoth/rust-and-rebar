@@ -1,0 +1,89 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "rustandrebar:block/chain_link",
+    "m": "rustandrebar:block/chain_link",
+    "g": "rustandrebar:block/rusted_girder"
+  },
+  "elements": [
+    {
+      "from": [
+        8,
+        1,
+        0
+      ],
+      "to": [
+        8,
+        14,
+        8
+      ],
+      "faces": {
+        "east": {
+          "texture": "#m"
+        },
+        "west": {
+          "texture": "#m"
+        }
+      }
+    },
+    {
+      "from": [
+        7.25,
+        14,
+        0
+      ],
+      "to": [
+        8.75,
+        15.5,
+        8
+      ],
+      "faces": {
+        "east": {
+          "texture": "#g"
+        },
+        "west": {
+          "texture": "#g"
+        },
+        "up": {
+          "texture": "#g"
+        },
+        "down": {
+          "texture": "#g"
+        },
+        "north": {
+          "texture": "#g"
+        }
+      }
+    },
+    {
+      "from": [
+        7.75,
+        0.5,
+        0
+      ],
+      "to": [
+        8.25,
+        1,
+        8
+      ],
+      "faces": {
+        "east": {
+          "texture": "#g"
+        },
+        "west": {
+          "texture": "#g"
+        },
+        "up": {
+          "texture": "#g"
+        },
+        "down": {
+          "texture": "#g"
+        },
+        "north": {
+          "texture": "#g"
+        }
+      }
+    }
+  ]
+}

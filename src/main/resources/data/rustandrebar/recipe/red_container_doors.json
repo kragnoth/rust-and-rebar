@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "W",
+    "R",
+    "W"
+  ],
+  "key": {
+    "W": {
+      "item": "rustandrebar:red_container_wall"
+    },
+    "R": {
+      "item": "rustandrebar:rusted_rebar"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:red_container_doors",
+    "count": 2
+  }
+}

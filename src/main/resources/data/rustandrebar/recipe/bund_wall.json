@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "X X",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "rustandrebar:weathered_concrete"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:bund_wall",
+    "count": 6
+  }
+}

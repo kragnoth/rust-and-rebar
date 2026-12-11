@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "rustandrebar:rusted_plating_wall",
+    "rustandrebar:riveted_rusted_plating_wall",
+    "rustandrebar:rebar_concrete_wall",
+    "rustandrebar:weathered_concrete_wall",
+    "rustandrebar:bund_wall",
+    "rustandrebar:red_oxide_plating_wall",
+    "rustandrebar:olive_drab_plating_wall",
+    "rustandrebar:industrial_blue_plating_wall",
+    "rustandrebar:sooty_brick_wall",
+    "rustandrebar:firebrick_wall",
+    "rustandrebar:breeze_block_wall"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "rustandrebar:block/riveted_rusted_plating"
+      }
+    },
+    {
+      "when": {
+        "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+        "coat": "weathered"
+      },
+      "apply": {
+        "model": "rustandrebar:block/riveted_rusted_plating_paint"
+      }
+    },
+    {
+      "when": {
+        "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+        "coat": "fresh"
+      },
+      "apply": {
+        "model": "rustandrebar:block/riveted_rusted_plating_fresh"
+      }
+    }
+  ]
+}

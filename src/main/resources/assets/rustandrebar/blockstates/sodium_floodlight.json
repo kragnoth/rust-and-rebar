@@ -1,0 +1,50 @@
+{
+  "variants": {
+    "facing=north,lit=true": {
+      "model": "rustandrebar:block/sodium_floodlight"
+    },
+    "facing=north,lit=false": {
+      "model": "rustandrebar:block/sodium_floodlight_off"
+    },
+    "facing=east,lit=true": {
+      "y": 90,
+      "model": "rustandrebar:block/sodium_floodlight"
+    },
+    "facing=east,lit=false": {
+      "y": 90,
+      "model": "rustandrebar:block/sodium_floodlight_off"
+    },
+    "facing=south,lit=true": {
+      "y": 180,
+      "model": "rustandrebar:block/sodium_floodlight"
+    },
+    "facing=south,lit=false": {
+      "y": 180,
+      "model": "rustandrebar:block/sodium_floodlight_off"
+    },
+    "facing=west,lit=true": {
+      "y": 270,
+      "model": "rustandrebar:block/sodium_floodlight"
+    },
+    "facing=west,lit=false": {
+      "y": 270,
+      "model": "rustandrebar:block/sodium_floodlight_off"
+    },
+    "facing=up,lit=true": {
+      "x": 270,
+      "model": "rustandrebar:block/sodium_floodlight"
+    },
+    "facing=up,lit=false": {
+      "x": 270,
+      "model": "rustandrebar:block/sodium_floodlight_off"
+    },
+    "facing=down,lit=true": {
+      "x": 90,
+      "model": "rustandrebar:block/sodium_floodlight"
+    },
+    "facing=down,lit=false": {
+      "x": 90,
+      "model": "rustandrebar:block/sodium_floodlight_off"
+    }
+  }
+}

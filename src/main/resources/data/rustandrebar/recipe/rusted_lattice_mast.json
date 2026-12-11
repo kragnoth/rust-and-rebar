@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "R R",
+    " R ",
+    "R R"
+  ],
+  "key": {
+    "R": {
+      "item": "rustandrebar:rusted_rebar"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:rusted_lattice_mast",
+    "count": 2
+  }
+}

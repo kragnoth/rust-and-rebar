@@ -1,0 +1,106 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "rustandrebar:block/crate_mesh",
+    "f": "rustandrebar:block/steel_crate_frame",
+    "s": "rustandrebar:block/crate_mesh",
+    "p": "rustandrebar:block/crate_mesh",
+    "k": "rustandrebar:block/crate_straw",
+    "r": "rustandrebar:block/steel_crate_rust",
+    "rv": "rustandrebar:block/rusted_rivet",
+    "m": "rustandrebar:block/crate_mesh",
+    "mt": "rustandrebar:block/crate_mesh_torn",
+    "w": "rustandrebar:block/crate_wood"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        1.5,
+        2.5,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#f",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#f",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        13.5,
+        0
+      ],
+      "to": [
+        1.5,
+        16,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#f",
+          "cullface": "west"
+        },
+        "down": {
+          "texture": "#f",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        2.5,
+        0
+      ],
+      "to": [
+        1.5,
+        13.5,
+        2.5
+      ],
+      "faces": {
+        "west": {
+          "texture": "#f",
+          "cullface": "west"
+        },
+        "south": {
+          "texture": "#f",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        2.5,
+        13.5
+      ],
+      "to": [
+        1.5,
+        13.5,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#f",
+          "cullface": "west"
+        },
+        "north": {
+          "texture": "#f",
+          "cullface": "west"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout"
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "R R",
+    "RRR",
+    "R R"
+  ],
+  "key": {
+    "R": {
+      "item": "rustandrebar:rusted_rebar"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:rebar_floor",
+    "count": 6
+  }
+}

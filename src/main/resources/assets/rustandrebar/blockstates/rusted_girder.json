@@ -1,0 +1,832 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "axis": "y",
+        "turned": "false"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder"
+      }
+    },
+    {
+      "when": {
+        "axis": "y",
+        "turned": "true"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_turned"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "turned": "false"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "turned": "true"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_turned",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "turned": "false"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "turned": "true"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_turned",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "turned": "false",
+        "neg": "girder"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_neg_girder"
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "turned": "false",
+        "pos": "girder"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_pos_girder"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "turned": "false",
+        "neg": "girder"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_neg_girder"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "turned": "false",
+        "pos": "girder"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_pos_girder"
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "turned": "false",
+        "neg": "column"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_neg_column"
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "turned": "false",
+        "pos": "column"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_pos_column"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "turned": "false",
+        "neg": "column"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_neg_column"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "turned": "false",
+        "pos": "column"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_pos_column"
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "turned": "false",
+        "neg": "flange"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_neg_flange"
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "turned": "false",
+        "pos": "flange"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_pos_flange"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "turned": "false",
+        "neg": "flange"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_neg_flange"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "turned": "false",
+        "pos": "flange"
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_pos_flange"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "y",
+            "turned": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "y",
+            "turned": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_turned_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_paint",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_turned_paint",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_paint",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_turned_paint",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "false",
+            "neg": "girder"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_neg_girder_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "false",
+            "pos": "girder"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_pos_girder_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "false",
+            "neg": "girder"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_neg_girder_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "false",
+            "pos": "girder"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_pos_girder_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "false",
+            "neg": "column"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_neg_column_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "false",
+            "pos": "column"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_pos_column_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "false",
+            "neg": "column"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_neg_column_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "false",
+            "pos": "column"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_pos_column_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "false",
+            "neg": "flange"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_neg_flange_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "false",
+            "pos": "flange"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_pos_flange_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "false",
+            "neg": "flange"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_neg_flange_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "false",
+            "pos": "flange"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_pos_flange_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "y",
+            "turned": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "y",
+            "turned": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_turned_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_fresh",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_turned_fresh",
+        "x": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_fresh",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_turned_fresh",
+        "x": 90,
+        "y": 90
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "false",
+            "neg": "girder"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_neg_girder_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "false",
+            "pos": "girder"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_pos_girder_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "false",
+            "neg": "girder"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_neg_girder_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "false",
+            "pos": "girder"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_pos_girder_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "false",
+            "neg": "column"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_neg_column_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "false",
+            "pos": "column"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_pos_column_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "false",
+            "neg": "column"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_neg_column_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "false",
+            "pos": "column"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_pos_column_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "false",
+            "neg": "flange"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_neg_flange_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "turned": "false",
+            "pos": "flange"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_x_pos_flange_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "false",
+            "neg": "flange"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_neg_flange_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "turned": "false",
+            "pos": "flange"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_girder_z_pos_flange_fresh"
+      }
+    }
+  ]
+}

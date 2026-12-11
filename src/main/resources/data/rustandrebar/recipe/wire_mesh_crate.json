@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "RFR",
+    "F F",
+    "RFR"
+  ],
+  "key": {
+    "R": {
+      "item": "rustandrebar:rusted_rebar"
+    },
+    "F": {
+      "item": "rustandrebar:chain_link_fence"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:wire_mesh_crate",
+    "count": 2
+  }
+}

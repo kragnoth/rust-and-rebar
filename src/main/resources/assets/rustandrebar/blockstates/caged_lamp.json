@@ -1,0 +1,56 @@
+{
+  "variants": {
+    "facing=up,lit=true": {
+      "model": "rustandrebar:block/caged_lamp"
+    },
+    "facing=up,lit=false": {
+      "model": "rustandrebar:block/caged_lamp_off"
+    },
+    "facing=down,lit=true": {
+      "x": 180,
+      "model": "rustandrebar:block/caged_lamp"
+    },
+    "facing=down,lit=false": {
+      "x": 180,
+      "model": "rustandrebar:block/caged_lamp_off"
+    },
+    "facing=north,lit=true": {
+      "x": 90,
+      "model": "rustandrebar:block/caged_lamp"
+    },
+    "facing=north,lit=false": {
+      "x": 90,
+      "model": "rustandrebar:block/caged_lamp_off"
+    },
+    "facing=south,lit=true": {
+      "x": 90,
+      "y": 180,
+      "model": "rustandrebar:block/caged_lamp"
+    },
+    "facing=south,lit=false": {
+      "x": 90,
+      "y": 180,
+      "model": "rustandrebar:block/caged_lamp_off"
+    },
+    "facing=east,lit=true": {
+      "x": 90,
+      "y": 90,
+      "model": "rustandrebar:block/caged_lamp"
+    },
+    "facing=east,lit=false": {
+      "x": 90,
+      "y": 90,
+      "model": "rustandrebar:block/caged_lamp_off"
+    },
+    "facing=west,lit=true": {
+      "x": 90,
+      "y": 270,
+      "model": "rustandrebar:block/caged_lamp"
+    },
+    "facing=west,lit=false": {
+      "x": 90,
+      "y": 270,
+      "model": "rustandrebar:block/caged_lamp_off"
+    }
+  }
+}

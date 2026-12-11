@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "rustandrebar:block/red_oxide_plating",
+    "top": "rustandrebar:block/red_oxide_plating",
+    "side": "rustandrebar:block/red_oxide_plating"
+  }
+}

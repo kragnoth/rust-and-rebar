@@ -1,0 +1,295 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "rustandrebar:block/rebar_concrete",
+    "c": "rustandrebar:block/rebar_concrete",
+    "b": "rustandrebar:block/rebar_concrete_broken",
+    "r": "rustandrebar:block/rebar_rod"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        4,
+        0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            0,
+            12,
+            16,
+            16
+          ],
+          "cullface": "north"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        12,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            0,
+            0,
+            16,
+            4
+          ],
+          "cullface": "north"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        0
+      ],
+      "to": [
+        3,
+        12,
+        0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            13,
+            4,
+            16,
+            12
+          ],
+          "cullface": "north"
+        }
+      }
+    },
+    {
+      "from": [
+        13,
+        4,
+        0
+      ],
+      "to": [
+        16,
+        12,
+        0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "uv": [
+            0,
+            4,
+            3,
+            12
+          ],
+          "cullface": "north"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        12,
+        0
+      ],
+      "to": [
+        13,
+        12,
+        3
+      ],
+      "faces": {
+        "down": {
+          "texture": "#b",
+          "uv": [
+            3,
+            0,
+            13,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        4,
+        0
+      ],
+      "to": [
+        13,
+        4,
+        3
+      ],
+      "faces": {
+        "up": {
+          "texture": "#b",
+          "uv": [
+            3,
+            13,
+            13,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        4,
+        0
+      ],
+      "to": [
+        3,
+        12,
+        3
+      ],
+      "faces": {
+        "east": {
+          "texture": "#b",
+          "uv": [
+            0,
+            4,
+            3,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        13,
+        4,
+        0
+      ],
+      "to": [
+        13,
+        12,
+        3
+      ],
+      "faces": {
+        "west": {
+          "texture": "#b",
+          "uv": [
+            13,
+            4,
+            16,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        4,
+        3
+      ],
+      "to": [
+        13,
+        12,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#b",
+          "uv": [
+            3,
+            4,
+            13,
+            12
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        7.5,
+        1
+      ],
+      "to": [
+        13,
+        9,
+        2.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#r",
+          "uv": [
+            0,
+            0,
+            10,
+            1.5
+          ]
+        },
+        "up": {
+          "texture": "#r",
+          "uv": [
+            0,
+            1,
+            10,
+            2.5
+          ]
+        },
+        "down": {
+          "texture": "#r",
+          "uv": [
+            0,
+            2,
+            10,
+            3.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        5,
+        1.6
+      ],
+      "to": [
+        13,
+        6.5,
+        2.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#r",
+          "uv": [
+            2,
+            4,
+            12,
+            5.5
+          ]
+        },
+        "up": {
+          "texture": "#r",
+          "uv": [
+            2,
+            5,
+            12,
+            6.5
+          ]
+        }
+      }
+    }
+  ]
+}

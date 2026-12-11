@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PC",
+    "CP"
+  ],
+  "key": {
+    "P": {
+      "item": "rustandrebar:rusted_plating"
+    },
+    "C": {
+      "item": "rustandrebar:corrugated_sheet"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:salvaged_steel_planks",
+    "count": 4
+  }
+}

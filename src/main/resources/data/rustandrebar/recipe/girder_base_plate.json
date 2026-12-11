@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "NPN",
+    "CCC"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "P": {
+      "item": "rustandrebar:rusted_plating"
+    },
+    "C": {
+      "item": "rustandrebar:weathered_concrete"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:girder_base_plate",
+    "count": 3
+  }
+}

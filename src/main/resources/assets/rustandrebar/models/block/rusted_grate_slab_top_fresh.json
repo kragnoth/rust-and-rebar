@@ -1,0 +1,244 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "rusted_grate": "rustandrebar:block/rusted_grate_fresh",
+    "particle": "rustandrebar:block/rusted_grate_fresh"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        8,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rusted_grate",
+          "uv": [
+            0,
+            0,
+            16,
+            8
+          ],
+          "cullface": "north",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#rusted_grate",
+          "uv": [
+            0,
+            0,
+            16,
+            8
+          ],
+          "cullface": "south",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rusted_grate",
+          "uv": [
+            0,
+            0,
+            16,
+            8
+          ],
+          "cullface": "east",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rusted_grate",
+          "uv": [
+            0,
+            0,
+            16,
+            8
+          ],
+          "cullface": "west",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rusted_grate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "cullface": "up",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rusted_grate",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        8,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        0
+      ],
+      "shade": true,
+      "faces": {
+        "south": {
+          "texture": "#rusted_grate",
+          "uv": [
+            16,
+            0,
+            0,
+            8
+          ],
+          "cullface": "north",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        8,
+        16
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "texture": "#rusted_grate",
+          "uv": [
+            16,
+            0,
+            0,
+            8
+          ],
+          "cullface": "south",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        16,
+        8,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "shade": true,
+      "faces": {
+        "west": {
+          "texture": "#rusted_grate",
+          "uv": [
+            16,
+            0,
+            0,
+            8
+          ],
+          "cullface": "east",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        8,
+        0
+      ],
+      "to": [
+        0,
+        16,
+        16
+      ],
+      "shade": true,
+      "faces": {
+        "east": {
+          "texture": "#rusted_grate",
+          "uv": [
+            16,
+            0,
+            0,
+            8
+          ],
+          "cullface": "west",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        16,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "shade": true,
+      "faces": {
+        "down": {
+          "texture": "#rusted_grate",
+          "uv": [
+            0,
+            16,
+            16,
+            0
+          ],
+          "cullface": "up",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        8,
+        0
+      ],
+      "to": [
+        16,
+        8,
+        16
+      ],
+      "shade": true,
+      "faces": {
+        "up": {
+          "texture": "#rusted_grate",
+          "uv": [
+            0,
+            16,
+            16,
+            0
+          ],
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "rustandrebar:block/green_container",
+    "w": "rustandrebar:block/green_container",
+    "ct": "rustandrebar:block/green_container_ct",
+    "d": "rustandrebar:block/green_container_door",
+    "r": "rustandrebar:block/steel_crate_rust",
+    "i": "rustandrebar:block/container_interior",
+    "pt": "rustandrebar:block/rusted_flange",
+    "rv": "rustandrebar:block/rusted_rivet",
+    "g": "rustandrebar:block/rusted_flange",
+    "h": "rustandrebar:block/rusted_rivet"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        16,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#w",
+          "cullface": "west"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        0,
+        16,
+        16
+      ],
+      "faces": {
+        "west": {
+          "texture": "#ct",
+          "cullface": "west"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout"
+}

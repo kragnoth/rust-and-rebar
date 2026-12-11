@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "rustandrebar:rusted_drum"
+    },
+    {
+      "item": "minecraft:ink_sac"
+    },
+    {
+      "tag": "minecraft:coals"
+    }
+  ],
+  "result": {
+    "id": "rustandrebar:tar_leaking_drum",
+    "count": 1
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "PRP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "rustandrebar:rusted_plating"
+    },
+    "R": {
+      "item": "rustandrebar:rusted_rebar"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:rusted_hatch",
+    "count": 2
+  }
+}

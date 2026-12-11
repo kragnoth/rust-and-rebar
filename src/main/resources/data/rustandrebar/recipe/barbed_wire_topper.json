@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    " R "
+  ],
+  "key": {
+    "B": {
+      "item": "rustandrebar:barbed_wire"
+    },
+    "R": {
+      "item": "rustandrebar:rusted_rebar"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:barbed_wire_topper",
+    "count": 3
+  }
+}

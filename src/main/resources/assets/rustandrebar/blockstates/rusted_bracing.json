@@ -1,0 +1,409 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_bracing_cross"
+      },
+      "when": {
+        "axis": "z",
+        "brace": "cross"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_bracing_rising"
+      },
+      "when": {
+        "axis": "z",
+        "brace": "rising"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_bracing_falling"
+      },
+      "when": {
+        "axis": "z",
+        "brace": "falling"
+      }
+    },
+    {
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_bracing_cross"
+      },
+      "when": {
+        "axis": "x",
+        "brace": "cross"
+      }
+    },
+    {
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_bracing_rising"
+      },
+      "when": {
+        "axis": "x",
+        "brace": "rising"
+      }
+    },
+    {
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_bracing_falling"
+      },
+      "when": {
+        "axis": "x",
+        "brace": "falling"
+      }
+    },
+    {
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_bracing_cross"
+      },
+      "when": {
+        "axis": "y",
+        "brace": "cross"
+      }
+    },
+    {
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_bracing_rising"
+      },
+      "when": {
+        "axis": "y",
+        "brace": "rising"
+      }
+    },
+    {
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_bracing_falling"
+      },
+      "when": {
+        "axis": "y",
+        "brace": "falling"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "brace": "cross"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_bracing_cross_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "brace": "rising"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_bracing_rising_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "brace": "falling"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_bracing_falling_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "brace": "cross"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_bracing_cross_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "brace": "rising"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_bracing_rising_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "brace": "falling"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_bracing_falling_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "y",
+            "brace": "cross"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_bracing_cross_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "y",
+            "brace": "rising"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_bracing_rising_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "y",
+            "brace": "falling"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_bracing_falling_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "brace": "cross"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_bracing_cross_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "brace": "rising"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_bracing_rising_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "brace": "falling"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_bracing_falling_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "brace": "cross"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_bracing_cross_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "brace": "rising"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_bracing_rising_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "brace": "falling"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_bracing_falling_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "y",
+            "brace": "cross"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_bracing_cross_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "y",
+            "brace": "rising"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_bracing_rising_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "y",
+            "brace": "falling"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "x": 90,
+        "model": "rustandrebar:block/rusted_bracing_falling_fresh"
+      }
+    }
+  ]
+}

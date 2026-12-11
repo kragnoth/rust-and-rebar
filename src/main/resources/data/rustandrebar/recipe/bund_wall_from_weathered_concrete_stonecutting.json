@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "rustandrebar:weathered_concrete"
+  },
+  "result": {
+    "id": "rustandrebar:bund_wall",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "rustandrebar:block/rebar_cage"
+      },
+      {
+        "model": "rustandrebar:block/rebar_cage",
+        "y": 90
+      },
+      {
+        "model": "rustandrebar:block/rebar_cage",
+        "y": 180
+      },
+      {
+        "model": "rustandrebar:block/rebar_cage",
+        "y": 270
+      }
+    ]
+  }
+}

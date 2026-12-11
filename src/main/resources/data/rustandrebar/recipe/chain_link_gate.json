@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "RFR",
+    "RFR"
+  ],
+  "key": {
+    "R": {
+      "item": "rustandrebar:rusted_rebar"
+    },
+    "F": {
+      "item": "rustandrebar:chain_link_fence"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:chain_link_gate",
+    "count": 1
+  }
+}

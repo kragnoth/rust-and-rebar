@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "rustandrebar:block/rebar_bundle"
+    },
+    "axis=z": {
+      "model": "rustandrebar:block/rebar_bundle_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "rustandrebar:block/rebar_bundle_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

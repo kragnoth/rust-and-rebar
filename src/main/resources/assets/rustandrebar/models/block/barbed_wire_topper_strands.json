@@ -1,0 +1,203 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "particle": "rustandrebar:block/barbed_strand",
+    "w": "rustandrebar:block/barbed_strand",
+    "g": "rustandrebar:block/rusted_girder"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        2.25,
+        5.75
+      ],
+      "to": [
+        16,
+        5.25,
+        5.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#w",
+          "uv": [
+            0,
+            6.5,
+            16,
+            9.5
+          ]
+        },
+        "south": {
+          "texture": "#w",
+          "uv": [
+            0,
+            6.5,
+            16,
+            9.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        3.75,
+        4.25
+      ],
+      "to": [
+        16,
+        3.75,
+        7.25
+      ],
+      "faces": {
+        "up": {
+          "texture": "#w",
+          "uv": [
+            0,
+            6.5,
+            16,
+            9.5
+          ]
+        },
+        "down": {
+          "texture": "#w",
+          "uv": [
+            0,
+            6.5,
+            16,
+            9.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        6.25,
+        1.75
+      ],
+      "to": [
+        16,
+        9.25,
+        1.75
+      ],
+      "faces": {
+        "north": {
+          "texture": "#w",
+          "uv": [
+            0,
+            6.5,
+            16,
+            9.5
+          ]
+        },
+        "south": {
+          "texture": "#w",
+          "uv": [
+            0,
+            6.5,
+            16,
+            9.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        7.75,
+        0.25
+      ],
+      "to": [
+        16,
+        7.75,
+        3.25
+      ],
+      "faces": {
+        "up": {
+          "texture": "#w",
+          "uv": [
+            0,
+            6.5,
+            16,
+            9.5
+          ]
+        },
+        "down": {
+          "texture": "#w",
+          "uv": [
+            0,
+            6.5,
+            16,
+            9.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        10.25,
+        -2.25
+      ],
+      "to": [
+        16,
+        13.25,
+        -2.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#w",
+          "uv": [
+            0,
+            6.5,
+            16,
+            9.5
+          ]
+        },
+        "south": {
+          "texture": "#w",
+          "uv": [
+            0,
+            6.5,
+            16,
+            9.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        11.75,
+        -3.75
+      ],
+      "to": [
+        16,
+        11.75,
+        -0.75
+      ],
+      "faces": {
+        "up": {
+          "texture": "#w",
+          "uv": [
+            0,
+            6.5,
+            16,
+            9.5
+          ]
+        },
+        "down": {
+          "texture": "#w",
+          "uv": [
+            0,
+            6.5,
+            16,
+            9.5
+          ]
+        }
+      }
+    }
+  ]
+}

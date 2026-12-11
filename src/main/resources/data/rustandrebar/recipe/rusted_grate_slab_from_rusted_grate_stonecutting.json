@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "rustandrebar:rusted_grate"
+  },
+  "result": {
+    "id": "rustandrebar:rusted_grate_slab",
+    "count": 2
+  }
+}

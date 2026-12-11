@@ -1,0 +1,25 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "create:shaft"
+    },
+    {
+      "item": "rustandrebar:rusted_fluid_pipe"
+    },
+    {
+      "item": "rustandrebar:rusted_plating"
+    }
+  ],
+  "result": {
+    "id": "rustandrebar:rusted_inline_pump",
+    "count": 1
+  }
+}

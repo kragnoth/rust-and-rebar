@@ -1,0 +1,84 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "rustandrebar:block/girder_base_plate"
+      },
+      "when": {
+        "turned": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/girder_base_plate_turned"
+      },
+      "when": {
+        "turned": "true"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "turned": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/girder_base_plate_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "turned": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/girder_base_plate_turned_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "turned": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/girder_base_plate_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "turned": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/girder_base_plate_turned_fresh"
+      }
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "rustandrebar:block/floodlight_housing",
+    "h": "rustandrebar:block/floodlight_housing",
+    "f": "rustandrebar:block/rusted_flange",
+    "rv": "rustandrebar:block/rusted_rivet",
+    "l": "rustandrebar:block/floodlight_lens"
+  },
+  "elements": [
+    {
+      "from": [
+        6,
+        4,
+        15
+      ],
+      "to": [
+        10,
+        12,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#f"
+        },
+        "south": {
+          "texture": "#f"
+        },
+        "east": {
+          "texture": "#f"
+        },
+        "west": {
+          "texture": "#f"
+        },
+        "up": {
+          "texture": "#f"
+        },
+        "down": {
+          "texture": "#f"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        7,
+        11
+      ],
+      "to": [
+        9,
+        9,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#f"
+        },
+        "south": {
+          "texture": "#f"
+        },
+        "east": {
+          "texture": "#f"
+        },
+        "west": {
+          "texture": "#f"
+        },
+        "up": {
+          "texture": "#f"
+        },
+        "down": {
+          "texture": "#f"
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        7,
+        10
+      ],
+      "to": [
+        12.5,
+        9,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#f"
+        },
+        "south": {
+          "texture": "#f"
+        },
+        "east": {
+          "texture": "#f"
+        },
+        "west": {
+          "texture": "#f"
+        },
+        "up": {
+          "texture": "#f"
+        },
+        "down": {
+          "texture": "#f"
+        }
+      }
+    },
+    {
+      "from": [
+        3.5,
+        7,
+        5
+      ],
+      "to": [
+        4.5,
+        9,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#f"
+        },
+        "south": {
+          "texture": "#f"
+        },
+        "east": {
+          "texture": "#f"
+        },
+        "west": {
+          "texture": "#f"
+        },
+        "up": {
+          "texture": "#f"
+        },
+        "down": {
+          "texture": "#f"
+        }
+      }
+    },
+    {
+      "from": [
+        11.5,
+        7,
+        5
+      ],
+      "to": [
+        12.5,
+        9,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#f"
+        },
+        "south": {
+          "texture": "#f"
+        },
+        "east": {
+          "texture": "#f"
+        },
+        "west": {
+          "texture": "#f"
+        },
+        "up": {
+          "texture": "#f"
+        },
+        "down": {
+          "texture": "#f"
+        }
+      }
+    },
+    {
+      "from": [
+        3,
+        7.25,
+        6.75
+      ],
+      "to": [
+        3.5,
+        8.75,
+        8.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rv"
+        },
+        "south": {
+          "texture": "#rv"
+        },
+        "east": {
+          "texture": "#rv"
+        },
+        "west": {
+          "texture": "#rv"
+        },
+        "up": {
+          "texture": "#rv"
+        },
+        "down": {
+          "texture": "#rv"
+        }
+      }
+    },
+    {
+      "from": [
+        12.5,
+        7.25,
+        6.75
+      ],
+      "to": [
+        13,
+        8.75,
+        8.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rv"
+        },
+        "south": {
+          "texture": "#rv"
+        },
+        "east": {
+          "texture": "#rv"
+        },
+        "west": {
+          "texture": "#rv"
+        },
+        "up": {
+          "texture": "#rv"
+        },
+        "down": {
+          "texture": "#rv"
+        }
+      }
+    },
+    {
+      "from": [
+        6.5,
+        5,
+        15.5
+      ],
+      "to": [
+        7.5,
+        6,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rv"
+        },
+        "south": {
+          "texture": "#rv"
+        },
+        "east": {
+          "texture": "#rv"
+        },
+        "west": {
+          "texture": "#rv"
+        },
+        "up": {
+          "texture": "#rv"
+        },
+        "down": {
+          "texture": "#rv"
+        }
+      }
+    },
+    {
+      "from": [
+        8.5,
+        10,
+        15.5
+      ],
+      "to": [
+        9.5,
+        11,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rv"
+        },
+        "south": {
+          "texture": "#rv"
+        },
+        "east": {
+          "texture": "#rv"
+        },
+        "west": {
+          "texture": "#rv"
+        },
+        "up": {
+          "texture": "#rv"
+        },
+        "down": {
+          "texture": "#rv"
+        }
+      }
+    },
+    {
+      "from": [
+        4.5,
+        4,
+        3
+      ],
+      "to": [
+        11.5,
+        11,
+        10
+      ],
+      "faces": {
+        "north": {
+          "texture": "#h"
+        },
+        "south": {
+          "texture": "#h"
+        },
+        "east": {
+          "texture": "#h"
+        },
+        "west": {
+          "texture": "#h"
+        },
+        "up": {
+          "texture": "#h"
+        },
+        "down": {
+          "texture": "#h"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          7.5,
+          7
+        ],
+        "axis": "x",
+        "angle": -22.5,
+        "rescale": false
+      }
+    },
+    {
+      "from": [
+        5,
+        4.5,
+        2.75
+      ],
+      "to": [
+        11,
+        10.5,
+        3
+      ],
+      "faces": {
+        "north": {
+          "texture": "#l",
+          "neoforge_data": {
+            "block_light": 15,
+            "sky_light": 15
+          }
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          7.5,
+          7
+        ],
+        "axis": "x",
+        "angle": -22.5,
+        "rescale": false
+      }
+    }
+  ]
+}

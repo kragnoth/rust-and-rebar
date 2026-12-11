@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "N",
+    "P",
+    "P"
+  ],
+  "key": {
+    "N": {
+      "item": "minecraft:iron_nugget"
+    },
+    "P": {
+      "item": "rustandrebar:rusted_plating"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:gas_cylinders",
+    "count": 1
+  }
+}

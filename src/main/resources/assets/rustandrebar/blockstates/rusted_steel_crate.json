@@ -1,0 +1,180 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_north_intact"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_north_hole"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_north_dent"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_north_dent"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_north_patched"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_north_hole"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_north_intact"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_north_intact"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_south_intact"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_south_intact"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_south_hole"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_south_dent"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_south_dent"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_south_patched"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_south_hole"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_south_intact"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_east_intact"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_east_intact"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_east_intact"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_east_hole"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_east_dent"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_east_dent"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_east_patched"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_east_hole"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_west_hole"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_west_intact"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_west_intact"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_west_intact"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_west_hole"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_west_dent"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_west_dent"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_west_patched"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_up_patched"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_up_hole",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_up_intact"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_up_intact",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_up_intact"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_up_hole",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_up_dent"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_up_dent",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_down_dent"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_down_patched",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_down_hole"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_down_intact",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_down_intact"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_down_intact",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_down_hole"
+        },
+        {
+          "model": "rustandrebar:block/rusted_steel_crate_down_dent",
+          "y": 90
+        }
+      ]
+    }
+  ]
+}

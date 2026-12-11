@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "rustandrebar:rusted_lattice_mast",
+    "rustandrebar:rusted_rung_ladder",
+    "rustandrebar:caged_rusted_ladder"
+  ]
+}

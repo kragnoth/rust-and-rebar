@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "rustandrebar:olive_drab_plating"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:olive_drab_plating_wall",
+    "count": 6
+  }
+}

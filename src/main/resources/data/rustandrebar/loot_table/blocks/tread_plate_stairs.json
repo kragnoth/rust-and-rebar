@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "rustandrebar:tread_plate_stairs",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "rustandrebar:tread_plate_stairs",
+              "properties": [
+                "paint",
+                "coat"
+              ],
+              "conditions": [
+                {
+                  "condition": "minecraft:inverted",
+                  "term": {
+                    "condition": "minecraft:block_state_property",
+                    "block": "rustandrebar:tread_plate_stairs",
+                    "properties": {
+                      "paint": "none"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "rustandrebar:blocks/tread_plate_stairs"
+}

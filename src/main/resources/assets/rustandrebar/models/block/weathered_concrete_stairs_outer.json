@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "rustandrebar:block/weathered_concrete",
+    "top": "rustandrebar:block/weathered_concrete",
+    "side": "rustandrebar:block/weathered_concrete"
+  }
+}

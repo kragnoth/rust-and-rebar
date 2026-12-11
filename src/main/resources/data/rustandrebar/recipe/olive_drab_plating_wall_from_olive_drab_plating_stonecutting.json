@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "rustandrebar:olive_drab_plating"
+  },
+  "result": {
+    "id": "rustandrebar:olive_drab_plating_wall",
+    "count": 1
+  }
+}

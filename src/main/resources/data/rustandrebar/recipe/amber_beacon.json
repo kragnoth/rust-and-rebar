@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "minecraft:glowstone_dust"
+    },
+    {
+      "item": "minecraft:orange_dye"
+    },
+    {
+      "item": "minecraft:glass"
+    },
+    {
+      "item": "rustandrebar:rusted_rebar"
+    }
+  ],
+  "result": {
+    "id": "rustandrebar:amber_beacon",
+    "count": 1
+  }
+}

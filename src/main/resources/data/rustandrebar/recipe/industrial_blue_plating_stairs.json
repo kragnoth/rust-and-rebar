@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "X  ",
+    "XX ",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "rustandrebar:industrial_blue_plating"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:industrial_blue_plating_stairs",
+    "count": 4
+  }
+}

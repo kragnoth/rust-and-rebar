@@ -1,0 +1,130 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "rusted_girder": "rustandrebar:block/rusted_girder_paint",
+    "rusted_girder_wear": "rustandrebar:block/rusted_girder_wear",
+    "particle": "rustandrebar:block/rusted_girder_paint"
+  },
+  "elements": [
+    {
+      "from": [
+        -7,
+        6,
+        5
+      ],
+      "to": [
+        0,
+        8,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        -7,
+        6,
+        5
+      ],
+      "to": [
+        0,
+        8,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rusted_girder_wear"
+        },
+        "south": {
+          "texture": "#rusted_girder_wear"
+        },
+        "up": {
+          "texture": "#rusted_girder_wear"
+        },
+        "down": {
+          "texture": "#rusted_girder_wear"
+        }
+      }
+    },
+    {
+      "from": [
+        -5,
+        8,
+        7
+      ],
+      "to": [
+        0,
+        10,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        -5,
+        8,
+        7
+      ],
+      "to": [
+        0,
+        10,
+        9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rusted_girder_wear"
+        },
+        "south": {
+          "texture": "#rusted_girder_wear"
+        },
+        "up": {
+          "texture": "#rusted_girder_wear"
+        },
+        "down": {
+          "texture": "#rusted_girder_wear"
+        },
+        "west": {
+          "texture": "#rusted_girder_wear"
+        }
+      }
+    }
+  ]
+}

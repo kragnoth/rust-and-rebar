@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "rustandrebar:rusted_plating_stairs",
+    "rustandrebar:riveted_rusted_plating_stairs",
+    "rustandrebar:corrugated_rusted_metal_stairs",
+    "rustandrebar:rusted_grate_stairs",
+    "rustandrebar:rebar_concrete_stairs",
+    "rustandrebar:weathered_concrete_stairs",
+    "rustandrebar:hazard_plating_stairs",
+    "rustandrebar:tread_plate_stairs",
+    "rustandrebar:red_oxide_plating_stairs",
+    "rustandrebar:olive_drab_plating_stairs",
+    "rustandrebar:industrial_blue_plating_stairs",
+    "rustandrebar:sooty_brick_stairs",
+    "rustandrebar:firebrick_stairs",
+    "rustandrebar:breeze_block_stairs"
+  ]
+}

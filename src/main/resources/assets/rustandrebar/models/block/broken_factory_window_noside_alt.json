@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/template_glass_pane_noside_alt",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "particle": "rustandrebar:block/broken_factory_window_edge",
+    "pane": "rustandrebar:block/broken_factory_window",
+    "edge": "rustandrebar:block/broken_factory_window_edge"
+  }
+}

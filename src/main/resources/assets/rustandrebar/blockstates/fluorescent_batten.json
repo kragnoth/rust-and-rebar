@@ -1,0 +1,436 @@
+{
+  "variants": {
+    "axis=x,dark=true,facing=down,flickering=true,lit=true": {
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=down,flickering=false,lit=true": {
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=down,flickering=true,lit=true": {
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=x,dark=false,facing=down,flickering=false,lit=true": {
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=x,dark=true,facing=down,flickering=true,lit=false": {
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=down,flickering=false,lit=false": {
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=down,flickering=true,lit=false": {
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=down,flickering=false,lit=false": {
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=down,flickering=true,lit=true": {
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=down,flickering=false,lit=true": {
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=down,flickering=true,lit=true": {
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=z,dark=false,facing=down,flickering=false,lit=true": {
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=z,dark=true,facing=down,flickering=true,lit=false": {
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=down,flickering=false,lit=false": {
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=down,flickering=true,lit=false": {
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=down,flickering=false,lit=false": {
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=up,flickering=true,lit=true": {
+      "x": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=up,flickering=false,lit=true": {
+      "x": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=up,flickering=true,lit=true": {
+      "x": 180,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=x,dark=false,facing=up,flickering=false,lit=true": {
+      "x": 180,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=x,dark=true,facing=up,flickering=true,lit=false": {
+      "x": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=up,flickering=false,lit=false": {
+      "x": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=up,flickering=true,lit=false": {
+      "x": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=up,flickering=false,lit=false": {
+      "x": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=up,flickering=true,lit=true": {
+      "x": 180,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=up,flickering=false,lit=true": {
+      "x": 180,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=up,flickering=true,lit=true": {
+      "x": 180,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=z,dark=false,facing=up,flickering=false,lit=true": {
+      "x": 180,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=z,dark=true,facing=up,flickering=true,lit=false": {
+      "x": 180,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=up,flickering=false,lit=false": {
+      "x": 180,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=up,flickering=true,lit=false": {
+      "x": 180,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=up,flickering=false,lit=false": {
+      "x": 180,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=north,flickering=true,lit=true": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=north,flickering=false,lit=true": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=north,flickering=true,lit=true": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=x,dark=false,facing=north,flickering=false,lit=true": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=x,dark=true,facing=north,flickering=true,lit=false": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=north,flickering=false,lit=false": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=north,flickering=true,lit=false": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=north,flickering=false,lit=false": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=north,flickering=true,lit=true": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=north,flickering=false,lit=true": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=north,flickering=true,lit=true": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=z,dark=false,facing=north,flickering=false,lit=true": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=z,dark=true,facing=north,flickering=true,lit=false": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=north,flickering=false,lit=false": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=north,flickering=true,lit=false": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=north,flickering=false,lit=false": {
+      "x": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=south,flickering=true,lit=true": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=south,flickering=false,lit=true": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=south,flickering=true,lit=true": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=x,dark=false,facing=south,flickering=false,lit=true": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=x,dark=true,facing=south,flickering=true,lit=false": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=south,flickering=false,lit=false": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=south,flickering=true,lit=false": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=south,flickering=false,lit=false": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=south,flickering=true,lit=true": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=south,flickering=false,lit=true": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=south,flickering=true,lit=true": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=z,dark=false,facing=south,flickering=false,lit=true": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=z,dark=true,facing=south,flickering=true,lit=false": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=south,flickering=false,lit=false": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=south,flickering=true,lit=false": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=south,flickering=false,lit=false": {
+      "x": 270,
+      "y": 180,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=east,flickering=true,lit=true": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=east,flickering=false,lit=true": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=east,flickering=true,lit=true": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=x,dark=false,facing=east,flickering=false,lit=true": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=x,dark=true,facing=east,flickering=true,lit=false": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=east,flickering=false,lit=false": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=east,flickering=true,lit=false": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=east,flickering=false,lit=false": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=east,flickering=true,lit=true": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=east,flickering=false,lit=true": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=east,flickering=true,lit=true": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=z,dark=false,facing=east,flickering=false,lit=true": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=z,dark=true,facing=east,flickering=true,lit=false": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=east,flickering=false,lit=false": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=east,flickering=true,lit=false": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=east,flickering=false,lit=false": {
+      "x": 270,
+      "y": 90,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=west,flickering=true,lit=true": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=west,flickering=false,lit=true": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=west,flickering=true,lit=true": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=x,dark=false,facing=west,flickering=false,lit=true": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=x,dark=true,facing=west,flickering=true,lit=false": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=true,facing=west,flickering=false,lit=false": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=west,flickering=true,lit=false": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=x,dark=false,facing=west,flickering=false,lit=false": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=west,flickering=true,lit=true": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=west,flickering=false,lit=true": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=west,flickering=true,lit=true": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=z,dark=false,facing=west,flickering=false,lit=true": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_lit"
+    },
+    "axis=z,dark=true,facing=west,flickering=true,lit=false": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=true,facing=west,flickering=false,lit=false": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=west,flickering=true,lit=false": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    },
+    "axis=z,dark=false,facing=west,flickering=false,lit=false": {
+      "x": 270,
+      "y": 270,
+      "model": "rustandrebar:block/fluorescent_batten_off"
+    }
+  }
+}

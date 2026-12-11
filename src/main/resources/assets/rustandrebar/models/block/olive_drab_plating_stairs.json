@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "rustandrebar:block/olive_drab_plating",
+    "top": "rustandrebar:block/olive_drab_plating",
+    "side": "rustandrebar:block/olive_drab_plating"
+  }
+}

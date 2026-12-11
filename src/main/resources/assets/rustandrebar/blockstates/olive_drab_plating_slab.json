@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "rustandrebar:block/olive_drab_plating_slab"
+    },
+    "type=top": {
+      "model": "rustandrebar:block/olive_drab_plating_slab_top"
+    },
+    "type=double": {
+      "model": "rustandrebar:block/olive_drab_plating"
+    }
+  }
+}

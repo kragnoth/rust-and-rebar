@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "rustandrebar:riveted_rusted_plating"
+  },
+  "result": {
+    "id": "rustandrebar:riveted_rusted_plating_stairs",
+    "count": 1
+  }
+}

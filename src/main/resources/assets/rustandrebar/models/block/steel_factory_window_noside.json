@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/template_glass_pane_noside",
+  "render_type": "minecraft:translucent",
+  "textures": {
+    "particle": "rustandrebar:block/steel_factory_window_edge",
+    "pane": "rustandrebar:block/steel_factory_window",
+    "edge": "rustandrebar:block/steel_factory_window_edge"
+  }
+}

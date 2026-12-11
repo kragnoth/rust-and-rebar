@@ -1,0 +1,191 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "rustandrebar:block/red_container",
+    "w": "rustandrebar:block/red_container",
+    "ct": "rustandrebar:block/red_container_ct",
+    "d": "rustandrebar:block/red_container_door",
+    "r": "rustandrebar:block/steel_crate_rust",
+    "i": "rustandrebar:block/container_interior",
+    "pt": "rustandrebar:block/rusted_flange",
+    "rv": "rustandrebar:block/rusted_rivet",
+    "g": "rustandrebar:block/rusted_flange",
+    "h": "rustandrebar:block/rusted_rivet"
+  },
+  "elements": [
+    {
+      "from": [
+        3.25,
+        0.5,
+        -2
+      ],
+      "to": [
+        6,
+        2.5,
+        0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#g"
+        },
+        "west": {
+          "texture": "#g"
+        },
+        "east": {
+          "texture": "#g"
+        },
+        "down": {
+          "texture": "#g"
+        },
+        "up": {
+          "texture": "#g"
+        }
+      }
+    },
+    {
+      "from": [
+        5.25,
+        6.5,
+        -2.25
+      ],
+      "to": [
+        8.5,
+        7.5,
+        -1.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#h"
+        },
+        "west": {
+          "texture": "#h"
+        },
+        "east": {
+          "texture": "#h"
+        },
+        "down": {
+          "texture": "#h"
+        },
+        "up": {
+          "texture": "#h"
+        }
+      }
+    },
+    {
+      "from": [
+        7.5,
+        5.5,
+        -1.25
+      ],
+      "to": [
+        8.75,
+        8.5,
+        0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#g"
+        },
+        "west": {
+          "texture": "#g"
+        },
+        "east": {
+          "texture": "#g"
+        },
+        "down": {
+          "texture": "#g"
+        },
+        "up": {
+          "texture": "#g"
+        }
+      }
+    },
+    {
+      "from": [
+        9.25,
+        0.5,
+        -2
+      ],
+      "to": [
+        12,
+        2.5,
+        0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#g"
+        },
+        "west": {
+          "texture": "#g"
+        },
+        "east": {
+          "texture": "#g"
+        },
+        "down": {
+          "texture": "#g"
+        },
+        "up": {
+          "texture": "#g"
+        }
+      }
+    },
+    {
+      "from": [
+        11.25,
+        6.5,
+        -2.25
+      ],
+      "to": [
+        14.5,
+        7.5,
+        -1.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#h"
+        },
+        "west": {
+          "texture": "#h"
+        },
+        "east": {
+          "texture": "#h"
+        },
+        "down": {
+          "texture": "#h"
+        },
+        "up": {
+          "texture": "#h"
+        }
+      }
+    },
+    {
+      "from": [
+        13.5,
+        5.5,
+        -1.25
+      ],
+      "to": [
+        14.75,
+        8.5,
+        0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#g"
+        },
+        "west": {
+          "texture": "#g"
+        },
+        "east": {
+          "texture": "#g"
+        },
+        "down": {
+          "texture": "#g"
+        },
+        "up": {
+          "texture": "#g"
+        }
+      }
+    }
+  ]
+}

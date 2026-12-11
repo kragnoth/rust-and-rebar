@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "rustandrebar:breeze_block"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:breeze_block_wall",
+    "count": 6
+  }
+}

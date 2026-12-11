@@ -1,0 +1,126 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "rustandrebar:block/crate_mesh",
+    "f": "rustandrebar:block/steel_crate_frame",
+    "s": "rustandrebar:block/crate_mesh",
+    "p": "rustandrebar:block/crate_mesh",
+    "k": "rustandrebar:block/crate_straw",
+    "r": "rustandrebar:block/steel_crate_rust",
+    "rv": "rustandrebar:block/rusted_rivet",
+    "m": "rustandrebar:block/crate_mesh",
+    "mt": "rustandrebar:block/crate_mesh_torn",
+    "w": "rustandrebar:block/crate_wood"
+  },
+  "elements": [
+    {
+      "from": [
+        14.5,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        2.5,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#f",
+          "cullface": "east"
+        },
+        "up": {
+          "texture": "#f",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        14.5,
+        13.5,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#f",
+          "cullface": "east"
+        },
+        "down": {
+          "texture": "#f",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        14.5,
+        2.5,
+        0
+      ],
+      "to": [
+        16,
+        13.5,
+        2.5
+      ],
+      "faces": {
+        "east": {
+          "texture": "#f",
+          "cullface": "east"
+        },
+        "south": {
+          "texture": "#f",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        14.5,
+        2.5,
+        13.5
+      ],
+      "to": [
+        16,
+        13.5,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#f",
+          "cullface": "east"
+        },
+        "north": {
+          "texture": "#f",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        15.25,
+        2.5,
+        2.5
+      ],
+      "to": [
+        15.25,
+        13.5,
+        13.5
+      ],
+      "faces": {
+        "east": {
+          "texture": "#mt"
+        },
+        "west": {
+          "texture": "#mt"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout"
+}

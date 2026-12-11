@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "rustandrebar:rusted_plating"
+  },
+  "result": {
+    "id": "rustandrebar:rusted_fluid_pipe",
+    "count": 4
+  }
+}

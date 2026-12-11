@@ -1,0 +1,99 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "rustandrebar:block/rebar_concrete",
+    "c": "rustandrebar:block/rebar_concrete",
+    "b": "rustandrebar:block/rebar_concrete_broken",
+    "r": "rustandrebar:block/rebar_rod"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        0,
+        0
+      ],
+      "to": [
+        5,
+        16,
+        8
+      ],
+      "faces": {
+        "west": {
+          "texture": "#c"
+        }
+      }
+    },
+    {
+      "from": [
+        11,
+        0,
+        0
+      ],
+      "to": [
+        11,
+        16,
+        8
+      ],
+      "faces": {
+        "east": {
+          "texture": "#c"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        0,
+        0
+      ],
+      "to": [
+        11,
+        16,
+        0
+      ],
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "cullface": "north"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        16,
+        0
+      ],
+      "to": [
+        11,
+        16,
+        8
+      ],
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "cullface": "up"
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        0,
+        0
+      ],
+      "to": [
+        11,
+        0,
+        8
+      ],
+      "faces": {
+        "down": {
+          "texture": "#c",
+          "cullface": "down"
+        }
+      }
+    }
+  ]
+}

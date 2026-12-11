@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "GGG",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "item": "rustandrebar:rusted_grate"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:rusted_grate_hatch",
+    "count": 2
+  }
+}

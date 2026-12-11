@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "rustandrebar:rusted_plating_slab",
+    "rustandrebar:riveted_rusted_plating_slab",
+    "rustandrebar:corrugated_rusted_metal_slab",
+    "rustandrebar:rusted_grate_slab",
+    "rustandrebar:rebar_concrete_slab",
+    "rustandrebar:weathered_concrete_slab",
+    "rustandrebar:hazard_plating_slab",
+    "rustandrebar:tread_plate_slab",
+    "rustandrebar:red_oxide_plating_slab",
+    "rustandrebar:olive_drab_plating_slab",
+    "rustandrebar:industrial_blue_plating_slab",
+    "rustandrebar:sooty_brick_slab",
+    "rustandrebar:firebrick_slab",
+    "rustandrebar:breeze_block_slab"
+  ]
+}

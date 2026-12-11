@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "rustandrebar:block/salvaged_steel_block",
+    "end": "rustandrebar:block/salvaged_steel_block_top"
+  }
+}

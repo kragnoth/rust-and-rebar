@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "rustandrebar:corrugated_rusted_metal"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:corrugated_rusted_metal_slab",
+    "count": 6
+  }
+}

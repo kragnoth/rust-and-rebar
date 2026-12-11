@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=up": {
+      "model": "rustandrebar:block/hazard_plate"
+    },
+    "facing=down": {
+      "x": 180,
+      "model": "rustandrebar:block/hazard_plate"
+    },
+    "facing=north": {
+      "x": 90,
+      "model": "rustandrebar:block/hazard_plate"
+    },
+    "facing=south": {
+      "x": 90,
+      "y": 180,
+      "model": "rustandrebar:block/hazard_plate"
+    },
+    "facing=east": {
+      "x": 90,
+      "y": 90,
+      "model": "rustandrebar:block/hazard_plate"
+    },
+    "facing=west": {
+      "x": 90,
+      "y": 270,
+      "model": "rustandrebar:block/hazard_plate"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "rustandrebar:block/tread_plate",
+    "top": "rustandrebar:block/tread_plate",
+    "side": "rustandrebar:block/tread_plate"
+  }
+}

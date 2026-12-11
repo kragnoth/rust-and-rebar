@@ -1,0 +1,212 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_face_broken_1"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_face_broken_1"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_broken_0"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_broken_1"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_face_broken_1"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_face_broken_1"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_broken_0"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_broken_1"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "x": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "x": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "x": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_broken_0"
+        },
+        {
+          "x": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "x": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "x": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "x": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "x": 270,
+          "model": "rustandrebar:block/rebar_concrete_face_broken_1"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "x": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "x": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "x": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "x": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "x": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_broken_0"
+        },
+        {
+          "x": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "x": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        },
+        {
+          "x": 90,
+          "model": "rustandrebar:block/rebar_concrete_face_0"
+        }
+      ]
+    }
+  ]
+}

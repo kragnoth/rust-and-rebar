@@ -1,0 +1,26 @@
+{
+  "variants": {
+    "alt=false,axis=z": {
+      "model": "rustandrebar:block/create/glass_pipe"
+    },
+    "alt=true,axis=z": {
+      "model": "rustandrebar:block/create/glass_pipe"
+    },
+    "alt=false,axis=x": {
+      "y": 90,
+      "model": "rustandrebar:block/create/glass_pipe"
+    },
+    "alt=true,axis=x": {
+      "y": 90,
+      "model": "rustandrebar:block/create/glass_pipe"
+    },
+    "alt=false,axis=y": {
+      "x": 90,
+      "model": "rustandrebar:block/create/glass_pipe"
+    },
+    "alt=true,axis=y": {
+      "x": 90,
+      "model": "rustandrebar:block/create/glass_pipe"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "rustandrebar:block/breeze_screen_block"
+    },
+    "axis=x": {
+      "model": "rustandrebar:block/breeze_screen_block",
+      "y": 90
+    }
+  }
+}

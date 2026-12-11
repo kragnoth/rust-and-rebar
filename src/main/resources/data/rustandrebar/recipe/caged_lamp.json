@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " R ",
+    "RGR",
+    " N "
+  ],
+  "key": {
+    "R": {
+      "item": "rustandrebar:rusted_rebar"
+    },
+    "G": {
+      "item": "minecraft:glowstone"
+    },
+    "N": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:caged_lamp",
+    "count": 2
+  }
+}

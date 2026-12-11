@@ -1,0 +1,126 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "rustandrebar:block/crate_mesh",
+    "f": "rustandrebar:block/steel_crate_frame",
+    "s": "rustandrebar:block/crate_mesh",
+    "p": "rustandrebar:block/crate_mesh",
+    "k": "rustandrebar:block/crate_straw",
+    "r": "rustandrebar:block/steel_crate_rust",
+    "rv": "rustandrebar:block/rusted_rivet",
+    "m": "rustandrebar:block/crate_mesh",
+    "mt": "rustandrebar:block/crate_mesh_torn",
+    "w": "rustandrebar:block/crate_wood"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        14.5,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        2.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#f",
+          "cullface": "up"
+        },
+        "south": {
+          "texture": "#f",
+          "cullface": "up"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        14.5,
+        13.5
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#f",
+          "cullface": "up"
+        },
+        "north": {
+          "texture": "#f",
+          "cullface": "up"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        14.5,
+        2.5
+      ],
+      "to": [
+        2.5,
+        16,
+        13.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#f",
+          "cullface": "up"
+        },
+        "east": {
+          "texture": "#f",
+          "cullface": "up"
+        }
+      }
+    },
+    {
+      "from": [
+        13.5,
+        14.5,
+        2.5
+      ],
+      "to": [
+        16,
+        16,
+        13.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#f",
+          "cullface": "up"
+        },
+        "west": {
+          "texture": "#f",
+          "cullface": "up"
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        15.25,
+        2.5
+      ],
+      "to": [
+        13.5,
+        15.25,
+        13.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#m"
+        },
+        "down": {
+          "texture": "#m"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout"
+}

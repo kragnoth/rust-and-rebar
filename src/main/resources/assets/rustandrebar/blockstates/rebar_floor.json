@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "rustandrebar:block/rebar_floor"
+      },
+      {
+        "model": "rustandrebar:block/rebar_floor",
+        "y": 180
+      }
+    ]
+  }
+}

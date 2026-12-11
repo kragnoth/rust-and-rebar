@@ -1,0 +1,12 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.kragnoth.rustandrebar.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "WaterWheelMaterialMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

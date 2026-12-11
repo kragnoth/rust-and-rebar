@@ -1,0 +1,84 @@
+{
+  "variants": {
+    "facing=up,shaft=x": {
+      "model": "rustandrebar:block/create/inline_pump",
+      "y": 90
+    },
+    "facing=up,shaft=z": {
+      "model": "rustandrebar:block/create/inline_pump"
+    },
+    "facing=down,shaft=x": {
+      "model": "rustandrebar:block/create/inline_pump",
+      "x": 180,
+      "y": 90
+    },
+    "facing=down,shaft=z": {
+      "model": "rustandrebar:block/create/inline_pump",
+      "x": 180
+    },
+    "facing=north,shaft=x": {
+      "model": "rustandrebar:block/create/inline_pump_x",
+      "x": 90
+    },
+    "facing=north,shaft=y": {
+      "model": "rustandrebar:block/create/inline_pump",
+      "x": 90
+    },
+    "facing=south,shaft=x": {
+      "model": "rustandrebar:block/create/inline_pump_x",
+      "x": 90,
+      "y": 180
+    },
+    "facing=south,shaft=y": {
+      "model": "rustandrebar:block/create/inline_pump",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,shaft=y": {
+      "model": "rustandrebar:block/create/inline_pump",
+      "x": 90,
+      "y": 270
+    },
+    "facing=west,shaft=z": {
+      "model": "rustandrebar:block/create/inline_pump_x",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,shaft=y": {
+      "model": "rustandrebar:block/create/inline_pump",
+      "x": 90,
+      "y": 90
+    },
+    "facing=east,shaft=z": {
+      "model": "rustandrebar:block/create/inline_pump_x",
+      "x": 90,
+      "y": 90
+    },
+    "facing=up,shaft=y": {
+      "model": "rustandrebar:block/create/inline_pump"
+    },
+    "facing=down,shaft=y": {
+      "model": "rustandrebar:block/create/inline_pump",
+      "x": 180
+    },
+    "facing=north,shaft=z": {
+      "model": "rustandrebar:block/create/inline_pump_x",
+      "x": 90
+    },
+    "facing=south,shaft=z": {
+      "model": "rustandrebar:block/create/inline_pump_x",
+      "x": 90,
+      "y": 180
+    },
+    "facing=west,shaft=x": {
+      "model": "rustandrebar:block/create/inline_pump_x",
+      "x": 90,
+      "y": 270
+    },
+    "facing=east,shaft=x": {
+      "model": "rustandrebar:block/create/inline_pump_x",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

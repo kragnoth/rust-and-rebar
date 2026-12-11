@@ -1,0 +1,178 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "rustandrebar:block/rebar_concrete",
+    "c": "rustandrebar:block/rebar_concrete",
+    "b": "rustandrebar:block/rebar_concrete_broken",
+    "r": "rustandrebar:block/rebar_rod"
+  },
+  "elements": [
+    {
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        12,
+        16,
+        4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#c"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        0,
+        12
+      ],
+      "to": [
+        12,
+        16,
+        12
+      ],
+      "faces": {
+        "south": {
+          "texture": "#c"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        4,
+        16,
+        12
+      ],
+      "faces": {
+        "west": {
+          "texture": "#c"
+        }
+      }
+    },
+    {
+      "from": [
+        12,
+        0,
+        4
+      ],
+      "to": [
+        12,
+        16,
+        12
+      ],
+      "faces": {
+        "east": {
+          "texture": "#c"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        16,
+        4
+      ],
+      "to": [
+        12,
+        16,
+        12
+      ],
+      "faces": {
+        "up": {
+          "texture": "#c",
+          "cullface": "up"
+        }
+      }
+    },
+    {
+      "from": [
+        7.75,
+        16,
+        6.25
+      ],
+      "to": [
+        9.25,
+        19.5,
+        7.75
+      ],
+      "faces": {
+        "east": {
+          "texture": "#r",
+          "uv": [
+            0,
+            0,
+            3.5,
+            1.5
+          ],
+          "rotation": 90
+        },
+        "west": {
+          "texture": "#r",
+          "uv": [
+            0,
+            0,
+            3.5,
+            1.5
+          ],
+          "rotation": 90
+        },
+        "south": {
+          "texture": "#r",
+          "uv": [
+            0,
+            0,
+            3.5,
+            1.5
+          ],
+          "rotation": 90
+        },
+        "north": {
+          "texture": "#r",
+          "uv": [
+            0,
+            0,
+            3.5,
+            1.5
+          ],
+          "rotation": 90
+        },
+        "up": {
+          "texture": "#b",
+          "uv": [
+            6,
+            6,
+            7.5,
+            7.5
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        0,
+        4
+      ],
+      "to": [
+        12,
+        0,
+        12
+      ],
+      "faces": {
+        "down": {
+          "texture": "#c",
+          "cullface": "down"
+        }
+      }
+    }
+  ]
+}

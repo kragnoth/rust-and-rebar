@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "rustandrebar:red_oxide_plating"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:red_oxide_plating_wall",
+    "count": 6
+  }
+}

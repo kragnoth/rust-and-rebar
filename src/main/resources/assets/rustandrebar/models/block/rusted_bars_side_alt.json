@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/iron_bars_side_alt",
+  "render_type": "minecraft:cutout_mipped",
+  "textures": {
+    "particle": "rustandrebar:block/rusted_bars",
+    "bars": "rustandrebar:block/rusted_bars",
+    "edge": "rustandrebar:block/rusted_bars"
+  }
+}

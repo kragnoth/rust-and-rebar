@@ -1,0 +1,18 @@
+{
+  "variants": {
+    "hanging=true,lit=true": {
+      "x": 180,
+      "model": "rustandrebar:block/amber_beacon"
+    },
+    "hanging=true,lit=false": {
+      "x": 180,
+      "model": "rustandrebar:block/amber_beacon_off"
+    },
+    "hanging=false,lit=true": {
+      "model": "rustandrebar:block/amber_beacon"
+    },
+    "hanging=false,lit=false": {
+      "model": "rustandrebar:block/amber_beacon_off"
+    }
+  }
+}

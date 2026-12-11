@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "rustandrebar:rusted_hatch",
+    "rustandrebar:rusted_grate_hatch",
+    "rustandrebar:manhole_cover"
+  ]
+}

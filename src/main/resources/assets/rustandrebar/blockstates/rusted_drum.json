@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "rustandrebar:block/rusted_drum"
+    },
+    "axis=z": {
+      "model": "rustandrebar:block/rusted_drum_z"
+    },
+    "axis=x": {
+      "model": "rustandrebar:block/rusted_drum_x"
+    }
+  }
+}

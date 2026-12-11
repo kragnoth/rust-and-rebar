@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "rustandrebar:hazard_plating"
+  },
+  "result": {
+    "id": "rustandrebar:hazard_plate",
+    "count": 4
+  }
+}

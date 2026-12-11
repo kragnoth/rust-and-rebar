@@ -1,0 +1,42 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "rustandrebar:girder_base_plate",
+          "functions": [
+            {
+              "function": "minecraft:copy_state",
+              "block": "rustandrebar:girder_base_plate",
+              "properties": [
+                "paint",
+                "coat"
+              ],
+              "conditions": [
+                {
+                  "condition": "minecraft:inverted",
+                  "term": {
+                    "condition": "minecraft:block_state_property",
+                    "block": "rustandrebar:girder_base_plate",
+                    "properties": {
+                      "paint": "none"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "rustandrebar:blocks/girder_base_plate"
+}

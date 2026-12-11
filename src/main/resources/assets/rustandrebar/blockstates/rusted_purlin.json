@@ -1,0 +1,384 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_purlin_high"
+      },
+      "when": {
+        "axis": "x",
+        "flipped": "false",
+        "low": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_purlin_high_flipped"
+      },
+      "when": {
+        "axis": "x",
+        "flipped": "true",
+        "low": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_purlin_low"
+      },
+      "when": {
+        "axis": "x",
+        "flipped": "false",
+        "low": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/rusted_purlin_low_flipped"
+      },
+      "when": {
+        "axis": "x",
+        "flipped": "true",
+        "low": "true"
+      }
+    },
+    {
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_purlin_high"
+      },
+      "when": {
+        "axis": "z",
+        "flipped": "false",
+        "low": "false"
+      }
+    },
+    {
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_purlin_high_flipped"
+      },
+      "when": {
+        "axis": "z",
+        "flipped": "true",
+        "low": "false"
+      }
+    },
+    {
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_purlin_low"
+      },
+      "when": {
+        "axis": "z",
+        "flipped": "false",
+        "low": "true"
+      }
+    },
+    {
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_purlin_low_flipped"
+      },
+      "when": {
+        "axis": "z",
+        "flipped": "true",
+        "low": "true"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "flipped": "false",
+            "low": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_purlin_high_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "flipped": "true",
+            "low": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_purlin_high_flipped_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "flipped": "false",
+            "low": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_purlin_low_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "flipped": "true",
+            "low": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_purlin_low_flipped_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "flipped": "false",
+            "low": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_purlin_high_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "flipped": "true",
+            "low": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_purlin_high_flipped_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "flipped": "false",
+            "low": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_purlin_low_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "flipped": "true",
+            "low": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "weathered"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_purlin_low_flipped_paint"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "flipped": "false",
+            "low": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_purlin_high_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "flipped": "true",
+            "low": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_purlin_high_flipped_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "flipped": "false",
+            "low": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_purlin_low_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "x",
+            "flipped": "true",
+            "low": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "model": "rustandrebar:block/rusted_purlin_low_flipped_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "flipped": "false",
+            "low": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_purlin_high_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "flipped": "true",
+            "low": "false"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_purlin_high_flipped_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "flipped": "false",
+            "low": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_purlin_low_fresh"
+      }
+    },
+    {
+      "when": {
+        "AND": [
+          {
+            "axis": "z",
+            "flipped": "true",
+            "low": "true"
+          },
+          {
+            "paint": "white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black",
+            "coat": "fresh"
+          }
+        ]
+      },
+      "apply": {
+        "y": 90,
+        "model": "rustandrebar:block/rusted_purlin_low_flipped_fresh"
+      }
+    }
+  ]
+}

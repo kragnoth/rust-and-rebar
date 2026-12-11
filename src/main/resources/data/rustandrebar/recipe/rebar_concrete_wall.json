@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX",
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "rustandrebar:rebar_concrete"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:rebar_concrete_wall",
+    "count": 6
+  }
+}

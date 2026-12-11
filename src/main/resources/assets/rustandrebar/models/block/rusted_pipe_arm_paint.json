@@ -1,0 +1,146 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "rusted_girder": "rustandrebar:block/rusted_girder_paint",
+    "rusted_girder_wear": "rustandrebar:block/rusted_girder_wear",
+    "rusted_flange": "rustandrebar:block/rusted_flange_paint",
+    "rusted_flange_wear": "rustandrebar:block/rusted_flange_wear",
+    "particle": "rustandrebar:block/rusted_girder_paint"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        5,
+        0
+      ],
+      "to": [
+        11,
+        11,
+        5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rusted_girder",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        5,
+        5,
+        0
+      ],
+      "to": [
+        11,
+        11,
+        5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rusted_girder_wear"
+        },
+        "east": {
+          "texture": "#rusted_girder_wear"
+        },
+        "west": {
+          "texture": "#rusted_girder_wear"
+        },
+        "up": {
+          "texture": "#rusted_girder_wear"
+        },
+        "down": {
+          "texture": "#rusted_girder_wear"
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        4,
+        0
+      ],
+      "to": [
+        12,
+        12,
+        0.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rusted_flange",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#rusted_flange",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#rusted_flange",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#rusted_flange",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#rusted_flange",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#rusted_flange",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        4,
+        0
+      ],
+      "to": [
+        12,
+        12,
+        0.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#rusted_flange_wear"
+        },
+        "south": {
+          "texture": "#rusted_flange_wear"
+        },
+        "east": {
+          "texture": "#rusted_flange_wear"
+        },
+        "west": {
+          "texture": "#rusted_flange_wear"
+        },
+        "up": {
+          "texture": "#rusted_flange_wear"
+        },
+        "down": {
+          "texture": "#rusted_flange_wear"
+        }
+      }
+    }
+  ]
+}

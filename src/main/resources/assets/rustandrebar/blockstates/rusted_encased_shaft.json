@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "rustandrebar:block/create/casing_encased_shaft"
+    },
+    "axis=x": {
+      "x": 90,
+      "y": 90,
+      "model": "rustandrebar:block/create/casing_encased_shaft"
+    },
+    "axis=z": {
+      "x": 270,
+      "model": "rustandrebar:block/create/casing_encased_shaft"
+    }
+  }
+}

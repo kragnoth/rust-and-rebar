@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    " I ",
+    "IPI",
+    " I "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "P": {
+      "item": "rustandrebar:rusted_plating"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:manhole_cover",
+    "count": 2
+  }
+}

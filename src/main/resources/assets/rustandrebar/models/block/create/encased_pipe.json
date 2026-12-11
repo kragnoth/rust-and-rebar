@@ -1,0 +1,50 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "rustandrebar:block/weathered_concrete",
+    "p": "rustandrebar:block/rusted_fluid_pipe",
+    "f": "rustandrebar:block/rusted_flange",
+    "rv": "rustandrebar:block/rusted_rivet",
+    "c": "rustandrebar:block/weathered_concrete"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#c",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#c",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#c",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#c",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#c",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#c",
+          "cullface": "down"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "riveted_rusted_plating": "rustandrebar:block/riveted_rusted_plating_fresh",
+    "ct": "rustandrebar:block/rusted_casing_ct",
+    "particle": "rustandrebar:block/riveted_rusted_plating_fresh"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#riveted_rusted_plating",
+          "cullface": "north",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#riveted_rusted_plating",
+          "cullface": "south",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#riveted_rusted_plating",
+          "cullface": "east",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#riveted_rusted_plating",
+          "cullface": "west",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#riveted_rusted_plating",
+          "cullface": "up",
+          "tintindex": 0
+        },
+        "down": {
+          "texture": "#riveted_rusted_plating",
+          "cullface": "down",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ct",
+          "cullface": "north"
+        },
+        "south": {
+          "texture": "#ct",
+          "cullface": "south"
+        },
+        "east": {
+          "texture": "#ct",
+          "cullface": "east"
+        },
+        "west": {
+          "texture": "#ct",
+          "cullface": "west"
+        },
+        "up": {
+          "texture": "#ct",
+          "cullface": "up"
+        },
+        "down": {
+          "texture": "#ct",
+          "cullface": "down"
+        }
+      }
+    }
+  ]
+}

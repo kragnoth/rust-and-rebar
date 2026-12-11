@@ -1,0 +1,153 @@
+{
+  "multipart": [
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_north_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_north_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_north_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_north_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_north_missing"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_north_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_north_torn"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_north_torn"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_south_torn"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_south_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_south_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_south_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_south_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_south_missing"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_south_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_south_torn"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_east_torn"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_east_torn"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_east_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_east_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_east_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_east_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_east_missing"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_east_intact"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_west_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_west_torn"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_west_torn"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_west_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_west_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_west_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_west_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_west_missing"
+        }
+      ]
+    },
+    {
+      "apply": [
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_up_missing"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_up_intact",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_up_torn"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_up_torn",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_up_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_up_intact",
+          "y": 90
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_up_intact"
+        },
+        {
+          "model": "rustandrebar:block/wire_mesh_crate_up_intact",
+          "y": 90
+        }
+      ]
+    },
+    {
+      "apply": {
+        "model": "rustandrebar:block/wire_mesh_crate_down_intact"
+      }
+    }
+  ]
+}

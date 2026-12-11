@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "rustandrebar:rebar_concrete"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:rebar_concrete_slab",
+    "count": 6
+  }
+}

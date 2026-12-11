@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "rustandrebar:firebrick"
+  },
+  "result": {
+    "id": "rustandrebar:firebrick_wall",
+    "count": 1
+  }
+}

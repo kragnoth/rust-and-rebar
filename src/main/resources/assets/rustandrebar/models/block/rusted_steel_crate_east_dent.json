@@ -1,0 +1,358 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "rustandrebar:block/steel_crate_panel",
+    "f": "rustandrebar:block/steel_crate_frame",
+    "s": "rustandrebar:block/steel_crate_panel",
+    "p": "rustandrebar:block/steel_crate_panel",
+    "k": "rustandrebar:block/crate_straw",
+    "r": "rustandrebar:block/steel_crate_rust",
+    "rv": "rustandrebar:block/rusted_rivet",
+    "m": "rustandrebar:block/crate_mesh",
+    "mt": "rustandrebar:block/crate_mesh_torn",
+    "w": "rustandrebar:block/crate_wood"
+  },
+  "elements": [
+    {
+      "from": [
+        14.5,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        2.5,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#f",
+          "cullface": "east"
+        },
+        "up": {
+          "texture": "#f",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        14.5,
+        13.5,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#f",
+          "cullface": "east"
+        },
+        "down": {
+          "texture": "#f",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        14.5,
+        2.5,
+        0
+      ],
+      "to": [
+        16,
+        13.5,
+        2.5
+      ],
+      "faces": {
+        "east": {
+          "texture": "#f",
+          "cullface": "east"
+        },
+        "south": {
+          "texture": "#f",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        14.5,
+        2.5,
+        13.5
+      ],
+      "to": [
+        16,
+        13.5,
+        16
+      ],
+      "faces": {
+        "east": {
+          "texture": "#f",
+          "cullface": "east"
+        },
+        "north": {
+          "texture": "#f",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        12.5,
+        2.5,
+        2.5
+      ],
+      "to": [
+        14.5,
+        2.5,
+        13.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#k",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        12.5,
+        13.5,
+        2.5
+      ],
+      "to": [
+        14.5,
+        13.5,
+        13.5
+      ],
+      "faces": {
+        "down": {
+          "texture": "#k",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        12.5,
+        2.5,
+        2.5
+      ],
+      "to": [
+        14.5,
+        13.5,
+        2.5
+      ],
+      "faces": {
+        "south": {
+          "texture": "#k",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        12.5,
+        2.5,
+        13.5
+      ],
+      "to": [
+        14.5,
+        13.5,
+        13.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#k",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        12.5,
+        2.5,
+        2.5
+      ],
+      "to": [
+        12.5,
+        13.5,
+        13.5
+      ],
+      "faces": {
+        "east": {
+          "texture": "#k",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        14.5,
+        2.5,
+        2.5
+      ],
+      "to": [
+        15,
+        5,
+        13.5
+      ],
+      "faces": {
+        "east": {
+          "texture": "#p",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        14.5,
+        11,
+        2.5
+      ],
+      "to": [
+        15,
+        13.5,
+        13.5
+      ],
+      "faces": {
+        "east": {
+          "texture": "#p",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        14.5,
+        5,
+        2.5
+      ],
+      "to": [
+        15,
+        11,
+        5
+      ],
+      "faces": {
+        "east": {
+          "texture": "#p",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        14.5,
+        5,
+        11
+      ],
+      "to": [
+        15,
+        11,
+        13.5
+      ],
+      "faces": {
+        "east": {
+          "texture": "#p",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        13,
+        5,
+        5
+      ],
+      "to": [
+        13.5,
+        11,
+        11
+      ],
+      "faces": {
+        "east": {
+          "texture": "#p",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        13.5,
+        5,
+        5
+      ],
+      "to": [
+        15,
+        5,
+        11
+      ],
+      "faces": {
+        "up": {
+          "texture": "#p",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        13.5,
+        11,
+        5
+      ],
+      "to": [
+        15,
+        11,
+        11
+      ],
+      "faces": {
+        "down": {
+          "texture": "#p",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        13.5,
+        5,
+        5
+      ],
+      "to": [
+        15,
+        11,
+        5
+      ],
+      "faces": {
+        "south": {
+          "texture": "#p",
+          "cullface": "east"
+        }
+      }
+    },
+    {
+      "from": [
+        13.5,
+        5,
+        11
+      ],
+      "to": [
+        15,
+        11,
+        11
+      ],
+      "faces": {
+        "north": {
+          "texture": "#p",
+          "cullface": "east"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout"
+}

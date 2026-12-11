@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "count=1,facing=north": {
+      "model": "rustandrebar:block/gas_cylinders_1"
+    },
+    "count=1,facing=east": {
+      "y": 90,
+      "model": "rustandrebar:block/gas_cylinders_1"
+    },
+    "count=1,facing=south": {
+      "y": 180,
+      "model": "rustandrebar:block/gas_cylinders_1"
+    },
+    "count=1,facing=west": {
+      "y": 270,
+      "model": "rustandrebar:block/gas_cylinders_1"
+    },
+    "count=2,facing=north": {
+      "model": "rustandrebar:block/gas_cylinders_2"
+    },
+    "count=2,facing=east": {
+      "y": 90,
+      "model": "rustandrebar:block/gas_cylinders_2"
+    },
+    "count=2,facing=south": {
+      "y": 180,
+      "model": "rustandrebar:block/gas_cylinders_2"
+    },
+    "count=2,facing=west": {
+      "y": 270,
+      "model": "rustandrebar:block/gas_cylinders_2"
+    },
+    "count=3,facing=north": {
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=3,facing=east": {
+      "y": 90,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=3,facing=south": {
+      "y": 180,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=3,facing=west": {
+      "y": 270,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=4,facing=north": {
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=4,facing=east": {
+      "y": 90,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=4,facing=south": {
+      "y": 180,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=4,facing=west": {
+      "y": 270,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=5,facing=north": {
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=5,facing=east": {
+      "y": 90,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=5,facing=south": {
+      "y": 180,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=5,facing=west": {
+      "y": 270,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=6,facing=north": {
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=6,facing=east": {
+      "y": 90,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=6,facing=south": {
+      "y": 180,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=6,facing=west": {
+      "y": 270,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=7,facing=north": {
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=7,facing=east": {
+      "y": 90,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=7,facing=south": {
+      "y": 180,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=7,facing=west": {
+      "y": 270,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=8,facing=north": {
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=8,facing=east": {
+      "y": 90,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=8,facing=south": {
+      "y": 180,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    },
+    "count=8,facing=west": {
+      "y": 270,
+      "model": "rustandrebar:block/gas_cylinders_3"
+    }
+  }
+}

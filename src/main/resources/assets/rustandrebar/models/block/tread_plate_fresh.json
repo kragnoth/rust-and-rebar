@@ -1,0 +1,54 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "tread_plate": "rustandrebar:block/tread_plate_fresh",
+    "particle": "rustandrebar:block/tread_plate_fresh"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#tread_plate",
+          "cullface": "down",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#tread_plate",
+          "cullface": "up",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#tread_plate",
+          "cullface": "north",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#tread_plate",
+          "cullface": "south",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#tread_plate",
+          "cullface": "west",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#tread_plate",
+          "cullface": "east",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

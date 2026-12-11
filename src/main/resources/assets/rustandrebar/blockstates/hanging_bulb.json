@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=true": {
+      "model": "rustandrebar:block/hanging_bulb"
+    },
+    "lit=false": {
+      "model": "rustandrebar:block/hanging_bulb_off"
+    }
+  }
+}

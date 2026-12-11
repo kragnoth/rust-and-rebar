@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "rustandrebar:rusted_casing",
+    {
+      "id": "rustandrebar:rusted_casing_encased_fluid_pipe",
+      "required": false
+    },
+    {
+      "id": "rustandrebar:rusted_encased_shaft",
+      "required": false
+    },
+    {
+      "id": "rustandrebar:rusted_encased_cogwheel",
+      "required": false
+    },
+    {
+      "id": "rustandrebar:rusted_encased_large_cogwheel",
+      "required": false
+    }
+  ]
+}

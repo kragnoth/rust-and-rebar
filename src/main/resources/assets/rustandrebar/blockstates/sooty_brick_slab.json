@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "rustandrebar:block/sooty_brick_slab"
+    },
+    "type=top": {
+      "model": "rustandrebar:block/sooty_brick_slab_top"
+    },
+    "type=double": {
+      "model": "rustandrebar:block/sooty_brick"
+    }
+  }
+}

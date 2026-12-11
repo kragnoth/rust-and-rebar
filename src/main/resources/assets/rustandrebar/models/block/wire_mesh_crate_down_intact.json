@@ -1,0 +1,87 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "rustandrebar:block/crate_mesh",
+    "f": "rustandrebar:block/steel_crate_frame",
+    "s": "rustandrebar:block/crate_mesh",
+    "p": "rustandrebar:block/crate_mesh",
+    "k": "rustandrebar:block/crate_straw",
+    "r": "rustandrebar:block/steel_crate_rust",
+    "rv": "rustandrebar:block/rusted_rivet",
+    "m": "rustandrebar:block/crate_mesh",
+    "mt": "rustandrebar:block/crate_mesh_torn",
+    "w": "rustandrebar:block/crate_wood"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        1.5,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#w",
+          "cullface": "down"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        1.5,
+        1
+      ],
+      "to": [
+        16,
+        2.5,
+        4
+      ],
+      "faces": {
+        "up": {
+          "texture": "#w"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        1.5,
+        6.5
+      ],
+      "to": [
+        16,
+        2.5,
+        9.5
+      ],
+      "faces": {
+        "up": {
+          "texture": "#w"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        1.5,
+        12
+      ],
+      "to": [
+        16,
+        2.5,
+        15
+      ],
+      "faces": {
+        "up": {
+          "texture": "#w"
+        }
+      }
+    }
+  ],
+  "render_type": "minecraft:cutout"
+}

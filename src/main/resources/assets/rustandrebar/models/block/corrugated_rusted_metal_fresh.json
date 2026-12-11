@@ -1,0 +1,54 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "corrugated_rusted_metal": "rustandrebar:block/corrugated_rusted_metal_fresh",
+    "particle": "rustandrebar:block/corrugated_rusted_metal_fresh"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "faces": {
+        "down": {
+          "texture": "#corrugated_rusted_metal",
+          "cullface": "down",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#corrugated_rusted_metal",
+          "cullface": "up",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#corrugated_rusted_metal",
+          "cullface": "north",
+          "tintindex": 0
+        },
+        "south": {
+          "texture": "#corrugated_rusted_metal",
+          "cullface": "south",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#corrugated_rusted_metal",
+          "cullface": "west",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#corrugated_rusted_metal",
+          "cullface": "east",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

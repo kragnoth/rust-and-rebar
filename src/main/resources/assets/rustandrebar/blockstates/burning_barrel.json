@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=true": {
+      "model": "rustandrebar:block/burning_barrel"
+    },
+    "lit=false": {
+      "model": "rustandrebar:block/burning_barrel_off"
+    }
+  }
+}

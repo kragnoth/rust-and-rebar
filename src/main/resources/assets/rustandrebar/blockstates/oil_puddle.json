@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "rustandrebar:block/oil_puddle"
+      },
+      {
+        "y": 90,
+        "model": "rustandrebar:block/oil_puddle"
+      },
+      {
+        "y": 180,
+        "model": "rustandrebar:block/oil_puddle"
+      },
+      {
+        "y": 270,
+        "model": "rustandrebar:block/oil_puddle"
+      }
+    ]
+  }
+}

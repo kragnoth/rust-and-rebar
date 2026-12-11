@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "rustandrebar:block/industrial_blue_plating",
+    "top": "rustandrebar:block/industrial_blue_plating",
+    "side": "rustandrebar:block/industrial_blue_plating"
+  }
+}

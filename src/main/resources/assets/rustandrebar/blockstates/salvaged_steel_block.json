@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "rustandrebar:block/salvaged_steel_block"
+    },
+    "axis=z": {
+      "model": "rustandrebar:block/salvaged_steel_block_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "rustandrebar:block/salvaged_steel_block_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/iron_bars_post_ends",
+  "render_type": "minecraft:cutout_mipped",
+  "textures": {
+    "particle": "rustandrebar:block/rebar_mesh",
+    "bars": "rustandrebar:block/rebar_mesh",
+    "edge": "rustandrebar:block/rebar_mesh"
+  }
+}

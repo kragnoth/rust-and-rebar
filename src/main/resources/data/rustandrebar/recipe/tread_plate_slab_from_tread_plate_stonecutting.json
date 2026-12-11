@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "rustandrebar:tread_plate"
+  },
+  "result": {
+    "id": "rustandrebar:tread_plate_slab",
+    "count": 2
+  }
+}

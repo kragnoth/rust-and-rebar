@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "R",
+    "P"
+  ],
+  "key": {
+    "R": {
+      "item": "rustandrebar:rusted_rebar"
+    },
+    "P": {
+      "item": "rustandrebar:riveted_rusted_plating"
+    }
+  },
+  "result": {
+    "id": "rustandrebar:rusted_casing",
+    "count": 2
+  }
+}

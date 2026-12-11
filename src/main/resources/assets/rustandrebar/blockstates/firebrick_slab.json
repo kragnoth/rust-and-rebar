@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "rustandrebar:block/firebrick_slab"
+    },
+    "type=top": {
+      "model": "rustandrebar:block/firebrick_slab_top"
+    },
+    "type=double": {
+      "model": "rustandrebar:block/firebrick"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+plugins {
+    id 'java-library'
+    id 'idea'
+    id 'net.neoforged.moddev' version '2.0.115'
+}
+
+// Version: <mod_version_base>.<build number><mod_version_suffix>. build_number.txt holds the number of the last jar
+// built; this build uses the next one, and once the jar is made bumpBuildNumber writes it back, so every build of the
+// jar gets a new number. The file is read through a provider, so Gradle's configuration cache sees it change and
+// reconfigures instead of reusing a stale version.
+def buildNumberFile = layout.projectDirectory.file('build_number.txt')
+def lastBuildNumber = providers.fileContents(buildNumberFile).asText
+        .map { it.trim().isEmpty() ? 0 : (it.trim() as int) }.orElse(0).get()
+def thisBuildNumber = lastBuildNumber + 1
+def computedVersion = "${mod_version_base}.${thisBuildNumber}${mod_version_suffix}"
+
+version = computedVersion
+group = mod_group_id
+
+base {
+    archivesName = mod_id
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = project.neo_version
+
+    runs {
+        client {
+            client()
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        server {
+            server()
+            programArgument '--nogui'
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
+        configureEach {
+            systemProperty 'forge.logging.markers', 'REGISTRIES'
+            logLevel = org.slf4j.event.Level.DEBUG
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+// Create is optional: the Create blocks (rusted fluid pipe, pump and friends) are only registered when it is
+// installed. Coordinates as Create's wiki gives them (Depend on Create, NeoForge 1.21.1); versions in gradle.properties.
+// compileOnly so it's never shipped or required; localRuntime puts Create in runClient/runServer for testing.
+repositories {
+    maven { url = "https://maven.createmod.net" } // Create, Ponder, Flywheel
+    maven { url = "https://maven.ithundxr.dev/snapshots" } // Registrate
+}
+
+// localRuntime: on the dev run classpath only, never published (as in NeoForge's MDK)
+configurations {
+    localRuntime
+    runtimeClasspath.extendsFrom localRuntime
+}
+
+dependencies {
+    compileOnly("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
+    compileOnly("net.createmod.ponder:ponder-neoforge:${ponder_version}+mc${minecraft_version}")
+    compileOnly("dev.engine-room.flywheel:flywheel-neoforge-api-${minecraft_version}:${flywheel_version}")
+    compileOnly("com.tterrag.registrate:Registrate:${registrate_version}")
+
+    localRuntime("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
+    localRuntime("net.createmod.ponder:ponder-neoforge:${ponder_version}+mc${minecraft_version}")
+    localRuntime("dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}")
+    localRuntime("com.tterrag.registrate:Registrate:${registrate_version}")
+}
+
+tasks.withType(ProcessResources).configureEach {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            neo_version_range      : neo_version_range,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : computedVersion,
+            mod_authors            : mod_authors,
+            mod_description        : mod_description
+    ]
+    inputs.properties replaceProperties
+    filesMatching(['META-INF/neoforge.mods.toml']) {
+        expand replaceProperties
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+// Ship the license inside the jar.
+jar {
+    from("LICENSE")
+    finalizedBy 'bumpBuildNumber'
+}
+
+// Records the number this build's jar used. Runs after the jar task (not at all if the build failed before it).
+tasks.register('bumpBuildNumber') {
+    group = 'build'
+    description = 'Writes this build\'s number to build_number.txt so the next jar gets the next one.'
+    def counter = buildNumberFile.asFile
+    def built = thisBuildNumber
+    outputs.upToDateWhen { false }
+    doLast {
+        counter.text = "${built}\n"
+        logger.lifecycle("Built Rust & Rebar ${computedVersion}; next build will be number ${built + 1}.")
+    }
+}

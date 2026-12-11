@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "rustandrebar:item/paint_roller",
+    "layer1": "rustandrebar:item/paint_roller_sleeve"
+  }
+}

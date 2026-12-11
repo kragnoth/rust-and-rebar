@@ -1,0 +1,91 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "axis": "y"
+      },
+      "apply": {
+        "model": "rustandrebar:block/create/casing_encased_large_cog"
+      }
+    },
+    {
+      "when": {
+        "axis": "y",
+        "top_shaft": "true"
+      },
+      "apply": {
+        "model": "rustandrebar:block/create/casing_top_boss"
+      }
+    },
+    {
+      "when": {
+        "axis": "y",
+        "bottom_shaft": "true"
+      },
+      "apply": {
+        "model": "rustandrebar:block/create/casing_bottom_boss"
+      }
+    },
+    {
+      "when": {
+        "axis": "x"
+      },
+      "apply": {
+        "x": 90,
+        "y": 90,
+        "model": "rustandrebar:block/create/casing_encased_large_cog"
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "top_shaft": "true"
+      },
+      "apply": {
+        "x": 90,
+        "y": 90,
+        "model": "rustandrebar:block/create/casing_top_boss"
+      }
+    },
+    {
+      "when": {
+        "axis": "x",
+        "bottom_shaft": "true"
+      },
+      "apply": {
+        "x": 90,
+        "y": 90,
+        "model": "rustandrebar:block/create/casing_bottom_boss"
+      }
+    },
+    {
+      "when": {
+        "axis": "z"
+      },
+      "apply": {
+        "x": 270,
+        "model": "rustandrebar:block/create/casing_encased_large_cog"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "top_shaft": "true"
+      },
+      "apply": {
+        "x": 270,
+        "model": "rustandrebar:block/create/casing_top_boss"
+      }
+    },
+    {
+      "when": {
+        "axis": "z",
+        "bottom_shaft": "true"
+      },
+      "apply": {
+        "x": 270,
+        "model": "rustandrebar:block/create/casing_bottom_boss"
+      }
+    }
+  ]
+}

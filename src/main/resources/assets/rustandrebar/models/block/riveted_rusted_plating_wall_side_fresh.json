@@ -1,0 +1,47 @@
+{
+  "parent": "minecraft:block/block",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "riveted_rusted_plating": "rustandrebar:block/riveted_rusted_plating_fresh",
+    "particle": "rustandrebar:block/riveted_rusted_plating_fresh"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        0,
+        0
+      ],
+      "to": [
+        11,
+        14,
+        8
+      ],
+      "__comment": "wall",
+      "faces": {
+        "down": {
+          "texture": "#riveted_rusted_plating",
+          "cullface": "down",
+          "tintindex": 0
+        },
+        "up": {
+          "texture": "#riveted_rusted_plating",
+          "tintindex": 0
+        },
+        "north": {
+          "texture": "#riveted_rusted_plating",
+          "cullface": "north",
+          "tintindex": 0
+        },
+        "west": {
+          "texture": "#riveted_rusted_plating",
+          "tintindex": 0
+        },
+        "east": {
+          "texture": "#riveted_rusted_plating",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "up": "true"
+      },
+      "apply": [
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_post_plain"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_post_stub"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_post_stubs"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_post_stubs"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_post_plain"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_post_plain"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_post_plain"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_post_plain"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "low"
+      },
+      "apply": [
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_east"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_stubs"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_west"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        }
+      ]
+    },
+    {
+      "when": {
+        "east": "low"
+      },
+      "apply": [
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_east"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_stubs"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_west"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "low"
+      },
+      "apply": [
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_east"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_stubs"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_west"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        }
+      ]
+    },
+    {
+      "when": {
+        "west": "low"
+      },
+      "apply": [
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_east"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_stubs"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_plain"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_west"
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "tall"
+      },
+      "apply": [
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_west"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_east"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_stubs"
+        },
+        {
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        }
+      ]
+    },
+    {
+      "when": {
+        "east": "tall"
+      },
+      "apply": [
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_west"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_east"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "y": 90,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_stubs"
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "tall"
+      },
+      "apply": [
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_stubs"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_west"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_east"
+        },
+        {
+          "y": 180,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        }
+      ]
+    },
+    {
+      "when": {
+        "west": "tall"
+      },
+      "apply": [
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_stubs"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_west"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_plain"
+        },
+        {
+          "y": 270,
+          "model": "rustandrebar:block/rebar_concrete_wall_side_tall_east"
+        }
+      ]
+    }
+  ]
+}

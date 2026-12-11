@@ -1,0 +1,38 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+# One optional, self-disabling mixin: Create 6.0.10's water wheels also take blocks in create:water_wheel_planks
+# (see WaterWheelMaterialMixin). Does nothing without Create, or once Create checks that tag itself.
+[[mixins]]
+config="rustandrebar.mixins.json"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="${mod_authors}"
+description='''${mod_description}'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# Optional: with Create installed, Rust & Rebar adds a rusted fluid pipe, sight-glass pipe, concrete-encased pipe
+# and mechanical pump that are real Create fluid blocks.
+[[dependencies.${mod_id}]]
+    modId="create"
+    type="optional"
+    versionRange="[6.0.10,6.1.0)"
+    ordering="AFTER"
+    side="BOTH"
