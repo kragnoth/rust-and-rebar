@@ -1,12 +1,12 @@
 # Rust & Rebar
 
-A small NeoForge 1.21.1 decoration mod by Kragnoth: rusted industrial blocks. Everything is decorative except the oil drums, which are working fluid tanks.
+A small NeoForge decoration mod for Minecraft 26.1.2, by Kragnoth: rusted industrial blocks. Everything is decorative except the oil drums, which are working fluid tanks.
 
 **Status: beta.**
 
-With Create installed, every block here except the steel door can be picked up with Create's wrench (sneak-right-click; tag `create:wrench_pickup`).
+With Slagworks installed, every block here except the steel door can be picked up with Slagworks' wrench (sneak-right-click; tag `slagworks:wrench_pickup`).
 
-**Installing:** Rust & Rebar adds blocks and items, so it goes on both the server and every client, at the same version. With Create, the same goes for Create: the Create blocks only exist when Create is installed, so a client and server must agree on having it (Create needs that anyway).
+**Installing:** Rust & Rebar adds blocks and items, so it goes on both the server and every client, at the same version. With Slagworks, the same goes for Slagworks: the Slagworks blocks only exist when Slagworks is installed, so a client and server must agree on having it (Slagworks needs that anyway).
 
 | Block | Notes |
 |---|---|
@@ -30,7 +30,7 @@ With Create installed, every block here except the steel door can be picked up w
 | Rebar Floor | A 2-pixel rebar grid plate. |
 | Rebar Bundle | Pillar of tied rods (rotates like a log). |
 | Rebar-Cracked Concrete (+ stairs, slab, wall) | Weathered concrete. Blocks break open on a random 0-3 faces (a hole three pixels deep with rusty rods across it). Slabs, straight stairs and walls break the same way, and their tops can end in snapped-off rebar: stubs out of slab tops, stair treads, wall posts and wall tops. |
-| Rusted Girder | A riveted I-beam (12-wide flanges, slim web) that places like a log: upright it's a column, laid flat the flanges sit top and bottom like a beam carrying a floor. Runs of girders share one seamless texture. Right-click a face with a wrench (Create's, or anything tagged `c:tools/wrench`) to turn it a quarter turn about that face: click its end to roll it (web upright or flat), a side to swing it onto another axis. A lying girder frames into what its ends meet: another girder's web (both flanges cut back, bolted clip plates), an upright girder column's web (slides in between its flanges) or a column's flange (bolted end plate). |
+| Rusted Girder | A riveted I-beam (12-wide flanges, slim web) that places like a log: upright it's a column, laid flat the flanges sit top and bottom like a beam carrying a floor. Runs of girders share one seamless texture. Right-click a face with a wrench (Slagworks', or anything tagged `c:tools/wrench`) to turn it a quarter turn about that face: click its end to roll it (web upright or flat), a side to swing it onto another axis. A lying girder frames into what its ends meet: another girder's web (both flanges cut back, bolted clip plates), an upright girder column's web (slides in between its flanges) or a column's flange (bolted end plate). |
 | Rusted Beam | A smaller I-beam (6-wide flanges, 10 deep) for floor beams and joists. Lying down it's top-flush like a girder (placed against the lower half of a block, or a wrench click, makes it bottom-flush). Where its end meets the web of a girder, an upright column or another beam running across, it reaches in to the web, its flanges cut back clear of the other piece's, held on with bolted clip plates. |
 | Girder Base Plate | The foot of a girder column: a chamfered concrete plinth, a steel base plate held down by four anchor bolts (washer, nut, thread end) and the girder rising out of it, carrying straight on into an upright girder above. It turns to match a girder set on top; a wrench turns it too. |
 | Rusted Bracing | Angle-iron bracing in the middle plane of the block, where girder webs are: an X of two angles back to back on a bolted centre gusset, with gusset plates in the corners, or a single diagonal either way. Placed facing you (look steeply up or down to lay it flat as roof or floor bracing); a wrench steps it through cross, rising and falling, so a run of crosses makes lattice bracing and four singles make one big X across a 2x2 bay. |
@@ -38,7 +38,7 @@ With Create installed, every block here except the steel door can be picked up w
 | Rusted Pipe | A 6 px pipe that joins pipes, valves and drums around it, flanged at every joint. Placed, it runs into the block you clicked (and straight on through). Breaking a pipe leaves its neighbours with open, broken ends. A wrench on a face adds or removes the arm on that side. |
 | Rusted Pipe Valve | A pipe with a hand wheel, turned toward you (onto a side the pipe doesn't use). |
 | Rusted Oil Drum | A working 8-bucket fluid tank, portable like Mekanism's. As an item, sneak-right-click the air to switch **Place** mode (places as a block, fluid and all) and **Bucket** mode (scoops up source blocks and pours fluid a bucket at a time). A fill bar and tooltip show what's inside; other mods' tanks and machines can fill and drain it. As a block it keeps its fluid, drops with it when broken, works with buckets and other mods' pipes, gives a comparator signal and shows its contents in Jade. Upright, or lying if placed against a block's side. |
-| Boilermaker's Wrench | Raises big tanks. Main hand, sneak-right-click the ground with **oil drums in the offhand** for a **2x2x2 ground tank** (8 drums, 64 buckets), or with **girders in the offhand** for a **water tower** (a 3x3x3 tank on a railed deck and four girder legs, 4 high, with a climbable ladder from the ground to the roof; 27 drums + 4 girders, 216 buckets), or with **lattice masts in the offhand** for a **large water tower** (a 3x3x6 tank, Create's 54-block size, on a 5x5 walkway deck carried by four lattice legs, 9 high, with a full-size ladder from the ground up the deck edge and the tank to the roof; 54 drums + 12 masts, 432 buckets). Drums come from anywhere in your inventory, empty ones first, then ones of one fluid (poured into the tank). Also works as a wrench on girders, beams and pipes. |
+| Boilermaker's Wrench | Raises big tanks. Main hand, sneak-right-click the ground with **oil drums in the offhand** for a **2x2x2 ground tank** (8 drums, 64 buckets), or with **girders in the offhand** for a **water tower** (a 3x3x3 tank on a railed deck and four girder legs, 4 high, with a climbable ladder from the ground to the roof; 27 drums + 4 girders, 216 buckets), or with **lattice masts in the offhand** for a **large water tower** (a 3x3x6 tank, Slagworks' 54-block size, on a 5x5 walkway deck carried by four lattice legs, 9 high, with a full-size ladder from the ground up the deck edge and the tank to the roof; 54 drums + 12 masts, 432 buckets). Drums come from anywhere in your inventory, empty ones first, then ones of one fluid (poured into the tank). Also works as a wrench on girders, beams and pipes. |
 | Tanks | Work like one big drum through any of their blocks (pipes, buckets, Jade, comparators). An ordinary break is refused with a warning; sneak-break to take the tank down: its fluid is lost and every drum, girder and mast it was built from drops where you broke it. Explosions and pistons can't take pieces out. |
 | Burning Barrel | A burn barrel: an oil drum with the lid cut out, scorched to bare rusty steel, a fire going inside on a bed of animated embers. Light 15; crackles, smokes (now and then a tall campfire plume) and throws sparks; air holes round the bottom glow. Burns whatever stands on it unless it sneaks. Flint and steel, a fire charge or a burning arrow light it; a shovel puts it out (cold ash). |
 | Tar-Leaking Oil Drum | The same drum with tar running down its front, pooled on the lid and on the ground. |
@@ -79,9 +79,9 @@ With Create installed, every block here except the steel door can be picked up w
 | Fluorescent Batten | An enamelled channel with a bare tube under it, on a ceiling, wall or floor; a row of them reads as one long strip. Light 14; right-click to switch. A wrench makes it flicker like a tube with a dying starter: stutters dark, now and then a long dead spell. |
 | Amber Beacon | A rotating amber warning light under a wire guard: the beam sweeps round the dome. Light 10. Stands on a block or hangs under one; right-click to switch. |
 | Rusted Truss | See-through braced frame. |
-| Salvaged Steel Planks | Strips of mismatched scrap plate riveted together: rusted steel, faded olive drum paint, a scrap of hazard stripe, galvanised grey. With Create, right-click a water wheel or large water wheel with it to build the wheel from salvaged steel. |
-| Salvaged Steel Block | A welded box-section post (places like a log). With Create it is what salvaged-steel water wheels use for their hub and spokes. |
-| Rusted Casing | Riveted plating in a flush, riveted angle-iron frame with connected textures like Create's casings: the frame only runs along edges with no casing beyond them, so a wall or a block of casings reads as one big framed panel over the seamless riveted sheet. A building block in its own right; with Create installed it is also a casing (see below). |
+| Salvaged Steel Planks | Strips of mismatched scrap plate riveted together: rusted steel, faded olive drum paint, a scrap of hazard stripe, galvanised grey. |
+| Salvaged Steel Block | A welded box-section post (places like a log). |
+| Rusted Casing | Riveted plating in a flush, riveted angle-iron frame with connected textures like Create's casings: the frame only runs along edges with no casing beyond them, so a wall or a block of casings reads as one big framed panel over the seamless riveted sheet. A building block in its own right; with Slagworks installed it is also a casing (see below). |
 
 ## Paint
 These take paint: rusted and riveted plating (blocks, stairs, slabs, walls), corrugated rusted metal (block, stairs, slab) and the corrugated sheet, tread plate (block, stairs, slab), the rusted grate (block, stairs, slab) and catwalk, rusted casing (the plate is painted; its angle-iron frame stays bare steel), the rusted railing and both guardrails, and the framing and pipework: girders, beams, purlins, bracing, the girder base plate (its steel; the concrete plinth stays bare), rusted pipes and pipe valves. Real plants paint columns safety yellow where forklifts run and colour-code pipes by what's in them (in the US: green water, yellow flammable gas, red fire water, blue compressed air, orange toxic, brown combustible), so there's plenty to copy. On tread plate the tops of the raised lentils stay bare, worn back to bright steel by boots. Make a **Paintbrush** (a brush and a stick), craft it with any dye to load it, and right-click one of those blocks to paint it. The paint goes on over the steel, already old: sun-faded in patches, chipped back to red-oxide primer round the edges of every rust patch, with rust run down over it in streaks, and where the steel has rusted through, the rust still shows. A clean brush (a new one, or one rinsed by crafting it with a water bucket, which gives the bucket back) scrubs the paint off again.
@@ -98,28 +98,31 @@ other mod needed). Each face shows the piece of it that matches its place in the
 weathered surface: plate seams, rust patches, drips and cracks run across block edges. Stairs, slabs, walls and the
 corrugated sheet line up with full blocks too. Purely visual; works with Embeddium.
 
-## With Create: rusted fluid pipes and pump
-With Create 6 installed (1.21.1), Rust & Rebar adds five more blocks, and Rusted Casing works as a casing. They are real Create fluid blocks (Create's own
-pipe and pump code and block entities underneath), so they carry fluid, join Create's copper pipes, tanks, drains and
-machines, show up on the goggles and take stress like Create's; only the look is Rust & Rebar's. Without Create they
+## With Slagworks: rusted fluid pipes and pump
+On 26.1.2 these are built on Slagworks, Kragnoth's industry mod based on Create's code. On 1.21.1 they are built on Create
+itself (Rust & Rebar 3.6.2 and earlier), with the same names and ids.
+
+With Slagworks installed, Rust & Rebar adds five more blocks, and Rusted Casing works as a casing. They are real Slagworks fluid blocks (Slagworks' own
+pipe and pump code and block entities underneath), so they carry fluid, join Slagworks' copper pipes, tanks, drains and
+machines, show up on the goggles and take stress like Slagworks'; only the look is Rust & Rebar's. Without Slagworks they
 simply don't exist.
 
 | Block | What it does |
 |---|---|
-| Rusted Fluid Pipe | Create's fluid pipe in rolled, weld-seamed rusty steel. Joints between pipes get a collar; open ends and machine connections get a bolted flange, tank connections a drain collar, and junctions of three or more a riveted junction box. Takes Create's brackets. |
+| Rusted Fluid Pipe | Slagworks' fluid pipe in rolled, weld-seamed rusty steel. Joints between pipes get a collar; open ends and machine connections get a bolted flange, tank connections a drain collar, and junctions of three or more a riveted junction box. Takes Slagworks' brackets. |
 | Rusted Sight-Glass Pipe | Wrench a straight rusted pipe to swap the middle for a worn, grimy glass window (you can watch the fluid through it, faded); wrench it again to turn it back. |
 | Concrete-Encased Fluid Pipe | Right-click a rusted pipe (or its sight-glass) with **Weathered Concrete** to bury it in a block of concrete, with a flanged mouth on every side the pipe leaves by. The concrete flows with the 8x8 concrete texture around it. Wrench to break the concrete away. Breaks into a rusted pipe. |
-| Rusted Mechanical Pump | Create's mechanical pump between rusted, bolted end plates (Create's own turning cog sits between them). Pumps the way it faces, 4 stress units like Create's. |
-| Rusted Inline Pump | A drill-style hose pump: a round cast-iron housing with bolt lugs, hose barbs out of two sides and a plain drive shaft straight through the middle, square to the flow. Driven by a shaft (or any shafted block) on either end, not by cogs. Pumps like Create's pump (4 stress units); painted arrows on the housing show the flow. Placed against a shaft it lines up with it; otherwise the shaft points at you. Wrench a barb end to swing the shaft to the other side, anywhere else to reverse the flow. |
+| Rusted Mechanical Pump | Slagworks' mechanical pump between rusted, bolted end plates (Slagworks' own turning cog sits between them). Pumps the way it faces, 4 stress units like Slagworks'. |
+| Rusted Inline Pump | A drill-style hose pump: a round cast-iron housing with bolt lugs, hose barbs out of two sides and a plain drive shaft straight through the middle, square to the flow. Driven by a shaft (or any shafted block) on either end, not by cogs. Pumps like Slagworks' pump (4 stress units); painted arrows on the housing show the flow. Placed against a shaft it lines up with it; otherwise the shaft points at you. Wrench a barb end to swing the shaft to the other side, anywhere else to reverse the flow. |
 
-**Rusted Casing as a Create casing:** right-click Create's shaft, cogwheel or large cogwheel with Rusted Casing to encase
-it, as you would with andesite casing (Create's own encased blocks underneath: cogs still mesh through the casing's
+**Rusted Casing as a Slagworks casing:** right-click Slagworks' shaft, cogwheel or large cogwheel with Rusted Casing to encase
+it, as you would with andesite casing (Slagworks' own encased blocks underneath: cogs still mesh through the casing's
 side band, shafts and the shaft ends on cogs work the same, and a wrench takes the casing off again). Rusted pipes and
 sight-glass pipes take it too, as an alternative to weathered concrete. Encased blocks join the casing frame of the
 casings around them.
 
-Recipes: rusted plating in the stonecutter makes 4 rusted fluid pipes; a Create cogwheel plus a rusted fluid pipe makes
-the pump; a Create shaft, a rusted fluid pipe and rusted plating make the inline pump.
+Recipes: rusted plating in the stonecutter makes 4 rusted fluid pipes; a Slagworks cogwheel plus a rusted fluid pipe makes
+the pump; a Slagworks shaft, a rusted fluid pipe and rusted plating make the inline pump.
 
 Colours are muted and dark (weathered grey steel, brown rust, worn concrete) to sit well next to packs like Excalibur.
 
@@ -142,13 +145,19 @@ Colours are muted and dark (weathered grey steel, brown rust, worn concrete) to 
 - **Paintbrush:** a brush and a stick (shapeless). Then the paintbrush and any dye (shapeless) loads it with that colour; the paintbrush and a water bucket rinses it clean.
 - **Boilermaker's Wrench:** two iron ingots over two rusted rebar (`I I / R / R`).
 - **Pipe Valve:** pipe + iron nugget. **Lattice Mast** x2: rusted rebar in an X. **Mast Warning Lamp:** mast + glowstone dust + red dye.
-- **Tar-Leaking Oil Drum:** oil drum + ink sac + coal; with Tarbound installed, also oil drum + bucket of tar (you keep the bucket).
+- **Tar-Leaking Oil Drum:** oil drum + ink sac + coal; with Slagworks installed, also oil drum + bucket of tar (you keep the bucket).
 
 All need a pickaxe.
 
 ## Building
-The build compiles against a Create jar in `libs/` (any Create 6 for 1.21.1, e.g. `create-1.21.1-6.0.10.jar`) but
-never ships it. Ponder, Flywheel and Registrate are unpacked from inside that jar automatically.
+Needs Java 25 (Gradle fetches it). `./gradlew build` works from this repo alone, but the pipes, pumps and encased shafts
+compile against Slagworks, which isn't on any Maven: build its jar in a checkout beside this one (`../slagworks`), or
+point at one with `-Pslagworks_jar=<path>`. The jar is never shipped. **Without it the build warns and leaves those blocks
+out**, so check for that warning before releasing.
+
+`./gradlew runGameTestServer` runs the tests in `src/gametest` on a headless server: recipes and loot load, tanks go up and
+come down, drums keep their fluid, painting, and with Slagworks the pipes and pump. It can't see models: watch the client
+log for "Unable to bake model" after changing those.
 
 ### Version numbers
 `./gradlew build` names the jar `rustandrebar-<mod_version_base>.<n><mod_version_suffix>.jar` (for example
@@ -159,7 +168,8 @@ build gets the next number. Commit `build_number.txt` with the code. For a new r
 
 ## Building the assets
 Textures are drawn from scratch by `dev/make_textures.py` (seeded, so reruns match). Blockstates, models, loot,
-recipes, tags and lang come from `dev/make_data.py`; edit and rerun to change them. Paint layers (`<texture>_paint.png`,
+recipes, tags and lang come from `dev/make_data.py`; edit and rerun to change them (set `MC_ASSETS` to the
+`assets/minecraft` folder of an unpacked 26.1.2 client jar). It writes them in 26.1.2's formats through `dev/format_26.py`. Paint layers (`<texture>_paint.png`,
 from the steel texture under them) and the paintbrush icon come from `dev/make_paint_layers.py`; run it after
 `make_textures.py` and before `make_data.py`. To make another block paintable: add its texture to `LAYERS` there and
 to `PAINTED_TEXTURES` in `make_data.py`, call `make_paintable(name)` for it, give the block `Paint.PROPERTY` (the
@@ -175,7 +185,7 @@ the return value of "java.util.Map.get(Object)" is null` at `RustedInlinePumpBlo
 Why it keeps coming back: the state definition holds every `FACING` x `SHAFT` pair, 18 states, six of which have the
 shaft along the flow. Placement never produces those, so in-game testing looks fine, but Minecraft builds the shape
 cache of *every* state when the block registry freezes, on a loading worker thread. Without the fold, those six states
-build a shape map that is missing one axis and `box` throws. It has nothing to do with the Create version.
+build a shape map that is missing one axis and `box` throws. It has nothing to do with the Slagworks version.
 
 The same six states can also be reached in-game: Supplementaries' wrench sets only FACING on any block that has one, so
 `updateShape` folds the shaft back, and the blockstate JSON covers all 18

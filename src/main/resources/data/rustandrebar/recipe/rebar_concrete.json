@@ -7,12 +7,8 @@
     "CCC"
   ],
   "key": {
-    "C": {
-      "item": "minecraft:gray_concrete"
-    },
-    "R": {
-      "item": "rustandrebar:rusted_rebar"
-    }
+    "C": "minecraft:gray_concrete",
+    "R": "rustandrebar:rusted_rebar"
   },
   "result": {
     "id": "rustandrebar:rebar_concrete",

@@ -3,8 +3,10 @@ package com.kragnoth.rustandrebar;
 import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
+import net.minecraft.util.RandomSource;
 import net.minecraft.world.item.context.BlockPlaceContext;
-import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.ScheduledTickAccess;
 import net.minecraft.world.level.block.FenceGateBlock;
 import net.minecraft.world.level.block.IronBarsBlock;
 import net.minecraft.world.level.block.state.BlockState;
@@ -43,8 +45,9 @@ public class ChainLinkFenceBlock extends IronBarsBlock {
     }
 
     @Override
-    protected BlockState updateShape(BlockState state, Direction dir, BlockState neighbor, LevelAccessor level, BlockPos pos, BlockPos neighborPos) {
-        BlockState out = super.updateShape(state, dir, neighbor, level, pos, neighborPos);
+    protected BlockState updateShape(BlockState state, LevelReader level, ScheduledTickAccess ticks, BlockPos pos, Direction dir,
+            BlockPos neighborPos, BlockState neighbor, RandomSource random) {
+        BlockState out = super.updateShape(state, level, ticks, pos, dir, neighborPos, neighbor, random);
         if (dir.getAxis().isHorizontal() && gateBeside(neighbor, dir)) {
             out = out.setValue(PROPERTY_BY_DIRECTION.get(dir), true);
         }

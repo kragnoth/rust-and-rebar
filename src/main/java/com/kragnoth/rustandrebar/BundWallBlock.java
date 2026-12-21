@@ -8,7 +8,6 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.WallBlock;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.block.state.properties.WallSide;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
@@ -27,19 +26,10 @@ public class BundWallBlock extends WallBlock {
         super(properties);
     }
 
-    private static EnumProperty<WallSide> side(Direction d) {
-        return switch (d) {
-            case NORTH -> NORTH_WALL;
-            case SOUTH -> SOUTH_WALL;
-            case EAST -> EAST_WALL;
-            default -> WEST_WALL;
-        };
-    }
-
     private static VoxelShape make(BlockState state) {
         VoxelShape shape = state.getValue(UP) ? Block.box(2, 0, 2, 14, 16, 14) : Shapes.empty();
         for (Direction d : Direction.Plane.HORIZONTAL) {
-            WallSide side = state.getValue(side(d));
+            WallSide side = state.getValue(PROPERTY_BY_DIRECTION.get(d));
             if (side == WallSide.NONE) {
                 continue;
             }

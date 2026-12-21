@@ -2,18 +2,14 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",
-      "modid": "create"
+      "modid": "slagworks"
     }
   ],
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "create:cogwheel"
-    },
-    {
-      "item": "rustandrebar:rusted_fluid_pipe"
-    }
+    "slagworks:cogwheel",
+    "rustandrebar:rusted_fluid_pipe"
   ],
   "result": {
     "id": "rustandrebar:rusted_mechanical_pump",

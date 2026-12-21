@@ -6,12 +6,8 @@
     "P P"
   ],
   "key": {
-    "S": {
-      "tag": "minecraft:wooden_slabs"
-    },
-    "P": {
-      "tag": "minecraft:planks"
-    }
+    "S": "#minecraft:wooden_slabs",
+    "P": "#minecraft:planks"
   },
   "result": {
     "id": "rustandrebar:wooden_pallet",

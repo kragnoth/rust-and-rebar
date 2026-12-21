@@ -6,12 +6,8 @@
     "NP"
   ],
   "key": {
-    "P": {
-      "item": "rustandrebar:rusted_plating"
-    },
-    "N": {
-      "item": "minecraft:iron_nugget"
-    }
+    "P": "rustandrebar:rusted_plating",
+    "N": "minecraft:iron_nugget"
   },
   "result": {
     "id": "rustandrebar:tread_plate",

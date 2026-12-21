@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "rustandrebar:sooty_brick"
-  },
+  "ingredient": "rustandrebar:sooty_brick",
   "result": {
     "id": "rustandrebar:sooty_brick_slab",
     "count": 2

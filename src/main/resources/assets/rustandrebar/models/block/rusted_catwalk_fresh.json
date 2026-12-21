@@ -1,6 +1,5 @@
 {
   "parent": "minecraft:block/block",
-  "render_type": "minecraft:cutout",
   "textures": {
     "rusted_catwalk": "rustandrebar:block/rusted_catwalk_fresh",
     "particle": "rustandrebar:block/rusted_catwalk_fresh"

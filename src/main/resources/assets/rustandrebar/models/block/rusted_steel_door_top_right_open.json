@@ -1,7 +1,6 @@
 {
   "parent": "minecraft:block/block",
   "ambientocclusion": false,
-  "render_type": "minecraft:cutout",
   "textures": {
     "particle": "rustandrebar:block/rusted_steel_door_bottom",
     "bottom": "rustandrebar:block/rusted_steel_door_bottom",

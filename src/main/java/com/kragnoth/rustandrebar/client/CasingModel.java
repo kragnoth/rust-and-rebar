@@ -4,27 +4,20 @@ import com.kragnoth.rustandrebar.RustAndRebar;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.BiPredicate;
-import net.minecraft.client.renderer.RenderType;
-import net.minecraft.client.renderer.block.model.BakedQuad;
-import net.minecraft.client.renderer.texture.TextureAtlasSprite;
-import net.minecraft.client.resources.model.BakedModel;
-import com.mojang.blaze3d.vertex.PoseStack;
-import net.minecraft.world.item.ItemDisplayContext;
+import net.minecraft.client.renderer.block.BlockAndTintGetter;
+import net.minecraft.client.renderer.block.dispatch.BlockStateModel;
+import net.minecraft.client.renderer.block.dispatch.BlockStateModelPart;
+import net.minecraft.client.resources.model.geometry.BakedQuad;
 import net.minecraft.core.BlockPos;
-import net.minecraft.world.item.ItemStack;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.tags.TagKey;
 import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
-import net.minecraft.world.level.BlockAndTintGetter;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
-import net.neoforged.neoforge.client.model.BakedModelWrapper;
-import net.neoforged.neoforge.client.model.data.ModelData;
-import net.neoforged.neoforge.client.model.data.ModelProperty;
-import org.jetbrains.annotations.Nullable;
+import net.neoforged.neoforge.client.model.DelegateBlockStateModel;
 
 /**
  * Connected textures for the rusted casing, done the way Create does its casings (a connected-texture sheet whose
@@ -37,33 +30,25 @@ import org.jetbrains.annotations.Nullable;
  * casing (anything in {@code rustandrebar:casings}) drops its frame. The frame lies flush on the face, like Create's,
  * and the riveted plating sheet beneath still flows across every block. Items show the full frame.
  */
-public class CasingModel extends BakedModelWrapper<BakedModel> {
-    public static final TagKey<Block> CASINGS = TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath(RustAndRebar.MODID, "casings"));
-    /** The connected-texture sheet; TiledModel leaves sprites named {@code *_ct} alone. */
-    public static final ResourceLocation CT_SPRITE = ResourceLocation.fromNamespaceAndPath(RustAndRebar.MODID, "block/rusted_casing_ct");
-    private static final ModelProperty<Integer> NEIGHBOURS = new ModelProperty<>();
-    private static final int STRIDE = 8;
-    private static final int UV = 4;
+public class CasingModel extends DelegateBlockStateModel {
+    public static final TagKey<Block> CASINGS = TagKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(RustAndRebar.MODID, "casings"));
     private static final int TILES = 4;
 
-    /** The sprite holding this model's frame tiles, and when a neighbouring block counts as more of the same. */
-    private final ResourceLocation ctSprite;
+    /** When a neighbouring block counts as more of the same. */
     private final BiPredicate<BlockState, BlockState> joins;
 
-    public CasingModel(BakedModel original) {
-        this(original, CT_SPRITE, (self, other) -> other.is(CASINGS));
+    public CasingModel(BlockStateModel original) {
+        this(original, (self, other) -> other.is(CASINGS));
     }
 
-    /** The same connected frame for other blocks (shipping containers): their own frame sheet and joining rule. */
-    public CasingModel(BakedModel original, ResourceLocation ctSprite, BiPredicate<BlockState, BlockState> joins) {
+    /** The same connected frame for other blocks (shipping containers): their own joining rule. */
+    public CasingModel(BlockStateModel original, BiPredicate<BlockState, BlockState> joins) {
         super(original);
-        this.ctSprite = ctSprite;
         this.joins = joins;
     }
 
     @Override
-    public ModelData getModelData(BlockAndTintGetter level, BlockPos pos, BlockState state, ModelData modelData) {
-        ModelData inner = super.getModelData(level, pos, state, modelData);
+    public void collectParts(BlockAndTintGetter level, BlockPos pos, BlockState state, RandomSource random, List<BlockStateModelPart> parts) {
         int mask = 0;
         for (Direction d : Direction.values()) {
             BlockPos np = pos.relative(d);
@@ -74,36 +59,24 @@ public class CasingModel extends BakedModelWrapper<BakedModel> {
                 mask |= 1 << d.get3DDataValue();
             }
         }
-        return inner.derive().with(NEIGHBOURS, mask).build();
+        List<BlockStateModelPart> own = new ArrayList<>();
+        super.collectParts(level, pos, state, random, own);
+        connect(own, mask, parts);
     }
 
+    /** Drawn without a place in the world: the full frame. */
     @Override
-    public List<BakedQuad> getQuads(@Nullable BlockState state, @Nullable Direction side, RandomSource rand) {
-        return getQuads(state, side, rand, ModelData.EMPTY, null);
+    @Deprecated
+    public void collectParts(RandomSource random, List<BlockStateModelPart> parts) {
+        List<BlockStateModelPart> own = new ArrayList<>();
+        super.collectParts(random, own);
+        connect(own, 0, parts);
     }
 
-    @Override
-    public List<BakedQuad> getQuads(@Nullable BlockState state, @Nullable Direction side, RandomSource rand, ModelData data,
-            @Nullable RenderType renderType) {
-        List<BakedQuad> quads = super.getQuads(state, side, rand, data, renderType);
-        Integer mask = data.get(NEIGHBOURS);
-        int neighbours = mask == null ? 0 : mask;
-        List<BakedQuad> out = null;
-        for (int i = 0; i < quads.size(); i++) {
-            BakedQuad q = quads.get(i);
-            if (ctSprite.equals(q.getSprite().contents().name())) {
-                if (out == null) {
-                    out = new ArrayList<>(quads.size());
-                    for (int k = 0; k < i; k++) { // not subList: a multipart model's list view doesn't support it
-                        out.add(quads.get(k));
-                    }
-                }
-                out.add(connect(q, neighbours));
-            } else if (out != null) {
-                out.add(q);
-            }
+    private static void connect(List<BlockStateModelPart> from, int neighbours, List<BlockStateModelPart> to) {
+        for (BlockStateModelPart part : from) {
+            to.add(Quads.map(part, q -> connect(q, neighbours)));
         }
-        return out == null ? quads : out;
     }
 
     /** Across and down a face, as world directions (the same axes TiledModel uses, so the sheet lines up the same). */
@@ -115,8 +88,13 @@ public class CasingModel extends BakedModelWrapper<BakedModel> {
         return face == Direction.Axis.Y ? Direction.SOUTH : Direction.DOWN;
     }
 
-    private static BakedQuad connect(BakedQuad q, int neighbours) {
-        Direction d = q.getDirection();
+    /** A frame quad (its sprite is one of our {@code *_ct} sheets) with the tile for these neighbours; any other as it is. */
+    static BakedQuad connect(BakedQuad q, int neighbours) {
+        Identifier sprite = q.materialInfo().sprite().contents().name();
+        if (!RustAndRebar.MODID.equals(sprite.getNamespace()) || !sprite.getPath().endsWith("_ct")) {
+            return q;
+        }
+        Direction d = q.direction();
         Direction right = across(d.getAxis());
         Direction bottom = down(d.getAxis());
         int frame = 0;
@@ -134,48 +112,21 @@ public class CasingModel extends BakedModelWrapper<BakedModel> {
         }
         int tu = frame % TILES;
         int tv = frame / TILES;
-        int[] v = q.getVertices().clone();
-        TextureAtlasSprite s = q.getSprite();
+        float[] us = new float[4];
+        float[] vs = new float[4];
         for (int k = 0; k < 4; k++) {
-            float x = Float.intBitsToFloat(v[k * STRIDE]);
-            float y = Float.intBitsToFloat(v[k * STRIDE + 1]);
-            float z = Float.intBitsToFloat(v[k * STRIDE + 2]);
+            float x = q.position(k).x();
+            float y = q.position(k).y();
+            float z = q.position(k).z();
             float lu, lv;
             switch (d.getAxis()) {
                 case Z -> { lu = x; lv = 1 - y; }
                 case X -> { lu = z; lv = 1 - y; }
                 default -> { lu = x; lv = z; }
             }
-            lu = Mth.clamp(lu, 0, 1);
-            lv = Mth.clamp(lv, 0, 1);
-            v[k * STRIDE + UV] = Float.floatToRawIntBits(s.getU((tu + lu) / TILES));
-            v[k * STRIDE + UV + 1] = Float.floatToRawIntBits(s.getV((tv + lv) / TILES));
+            us[k] = (tu + Mth.clamp(lu, 0, 1)) / TILES;
+            vs[k] = (tv + Mth.clamp(lv, 0, 1)) / TILES;
         }
-        return new BakedQuad(v, q.getTintIndex(), d, s, q.isShade(), q.hasAmbientOcclusion());
-    }
-
-    /**
-     * Items draw from their render passes, and BakedModelWrapper hands back the wrapped model's own passes, which
-     * skips this wrapper altogether: a held or inventory block would show its whole 8x8 sheet squeezed onto each
-     * face. Put this model back in place of the one it wraps.
-     */
-    @Override
-    public List<BakedModel> getRenderPasses(ItemStack itemStack, boolean fabulous) {
-        List<BakedModel> passes = originalModel.getRenderPasses(itemStack, fabulous);
-        if (passes.size() == 1 && passes.get(0) == originalModel) {
-            return List.of(this);
-        }
-        return passes;
-    }
-
-    /**
-     * The item renderer first asks the model for its held/GUI transform, and BakedModelWrapper answers with the
-     * wrapped model, so everything after that (the quads) would come from the plain model. Apply the transform,
-     * but carry on with this one.
-     */
-    @Override
-    public BakedModel applyTransform(ItemDisplayContext context, PoseStack poseStack, boolean leftHand) {
-        BakedModel out = originalModel.applyTransform(context, poseStack, leftHand);
-        return out == originalModel ? this : out;
+        return Quads.withUv(q, us, vs);
     }
 }

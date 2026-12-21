@@ -45,8 +45,7 @@
     },
     "facing=south,half=top,open=true": {
       "model": "rustandrebar:block/manhole_cover_open",
-      "x": 180,
-      "y": 0
+      "x": 180
     },
     "facing=west,half=bottom,open=false": {
       "model": "rustandrebar:block/manhole_cover_bottom",

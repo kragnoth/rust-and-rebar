@@ -6,12 +6,8 @@
     "I"
   ],
   "key": {
-    "C": {
-      "item": "minecraft:chain"
-    },
-    "I": {
-      "item": "minecraft:iron_ingot"
-    }
+    "C": "minecraft:iron_chain",
+    "I": "minecraft:iron_ingot"
   },
   "result": {
     "id": "rustandrebar:crane_hook",

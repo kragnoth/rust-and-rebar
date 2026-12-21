@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "rustandrebar:rusted_plating"
-    },
-    {
-      "item": "minecraft:red_dye"
-    },
-    {
-      "item": "minecraft:white_dye"
-    }
+    "rustandrebar:rusted_plating",
+    "minecraft:red_dye",
+    "minecraft:white_dye"
   ],
   "result": {
     "id": "rustandrebar:sign_no_entry",

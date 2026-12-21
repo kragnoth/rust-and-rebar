@@ -7,12 +7,8 @@
     "R"
   ],
   "key": {
-    "R": {
-      "item": "rustandrebar:rusted_rebar"
-    },
-    "S": {
-      "item": "rustandrebar:salvaged_steel_planks"
-    }
+    "R": "rustandrebar:rusted_rebar",
+    "S": "rustandrebar:salvaged_steel_planks"
   },
   "result": {
     "id": "rustandrebar:salvaged_steel_block",

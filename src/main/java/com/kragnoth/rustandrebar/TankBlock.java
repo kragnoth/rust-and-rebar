@@ -5,9 +5,10 @@ import java.util.HashMap;
 import java.util.Map;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.InteractionHand;
-import net.minecraft.world.ItemInteractionResult;
+import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -22,16 +23,14 @@ import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.level.material.FluidState;
+import net.minecraft.world.level.redstone.Orientation;
 import net.minecraft.world.phys.AABB;
 import net.minecraft.world.phys.BlockHitResult;
-import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
-import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.fluids.FluidStack;
-import net.neoforged.neoforge.fluids.FluidUtil;
-import net.neoforged.neoforge.fluids.capability.templates.FluidTank;
+import net.neoforged.neoforge.transfer.fluid.FluidUtil;
 import org.jetbrains.annotations.Nullable;
 
 /**
@@ -50,8 +49,8 @@ public class TankBlock extends Block implements EntityBlock {
     public static final IntegerProperty Y = IntegerProperty.create("y", 0, 8);
     public static final IntegerProperty Z = IntegerProperty.create("z", 0, 4);
     private static final Map<BlockState, VoxelShape> SHAPES = new HashMap<>();
-    /** Set while a tank is being taken down, so its blocks don't each try to take the rest down too. */
-    private static boolean dismantling;
+    /** Set while a tank is being raised or taken down, so its blocks don't take a half-built or half-gone one down too. */
+    private static boolean busy;
 
     public TankBlock(Properties properties) {
         super(properties);
@@ -81,7 +80,7 @@ public class TankBlock extends Block implements EntityBlock {
     }
 
     @Nullable
-    public static FluidTank tankAt(BlockGetter level, BlockPos pos, BlockState state) {
+    public static DrumTank tankAt(BlockGetter level, BlockPos pos, BlockState state) {
         BlockPos origin = origin(pos, state);
         // a tank can straddle a chunk border: never load a chunk just to answer a pipe or a comparator
         if (level instanceof net.minecraft.world.level.LevelReader reader && !reader.hasChunkAt(origin)) {
@@ -96,11 +95,28 @@ public class TankBlock extends Block implements EntityBlock {
         return s.getBlock() instanceof TankBlock && s.getValue(KIND) == kind && origin(p, s).equals(origin);
     }
 
+    /** Set every block of a new tank, its corner at {@code origin}. */
+    static void raise(Level level, BlockPos origin, TankKind kind) {
+        busy = true;
+        try {
+            for (int y = 0; y < kind.height; y++) {
+                for (int x = 0; x < kind.width; x++) {
+                    for (int z = 0; z < kind.width; z++) {
+                        BlockState part = RustAndRebar.TANK.get().defaultBlockState().setValue(KIND, kind).setValue(X, x).setValue(Y, y).setValue(Z, z);
+                        level.setBlock(origin.offset(x, y, z), part, Block.UPDATE_ALL);
+                    }
+                }
+            }
+        } finally {
+            busy = false;
+        }
+    }
+
     /** Remove every other block of the tank (without drops). */
     private static void removeRest(Level level, BlockPos pos, BlockState state) {
         TankKind kind = state.getValue(KIND);
         BlockPos origin = origin(pos, state);
-        dismantling = true;
+        busy = true;
         try {
             for (int y = 0; y < kind.height; y++) {
                 for (int x = 0; x < kind.width; x++) {
@@ -113,14 +129,14 @@ public class TankBlock extends Block implements EntityBlock {
                 }
             }
         } finally {
-            dismantling = false;
+            busy = false;
         }
     }
 
     // ---------------------------------------------------------------- breaking
 
     private static Component warning(Level level, BlockPos pos, BlockState state) {
-        FluidTank tank = tankAt(level, pos, state);
+        DrumTank tank = tankAt(level, pos, state);
         FluidStack f = tank == null ? FluidStack.EMPTY : tank.getFluid();
         return (f.isEmpty() ? Component.translatable("message.rustandrebar.tank.dismantle")
                 : Component.translatable("message.rustandrebar.tank.dismantle_fluid", DrumItem.buckets(f.getAmount()), f.getHoverName()))
@@ -135,27 +151,28 @@ public class TankBlock extends Block implements EntityBlock {
 
     @Override
     protected void attack(BlockState state, Level level, BlockPos pos, Player player) {
-        if (!level.isClientSide && !player.isShiftKeyDown()) {
-            player.displayClientMessage(warning(level, pos, state), true);
+        if (!level.isClientSide() && !player.isShiftKeyDown()) {
+            player.sendOverlayMessage(warning(level, pos, state));
         }
     }
 
     @Override
-    public boolean onDestroyedByPlayer(BlockState state, Level level, BlockPos pos, Player player, boolean willHarvest, FluidState fluid) {
+    public boolean onDestroyedByPlayer(BlockState state, Level level, BlockPos pos, Player player, ItemStack tool, boolean willHarvest,
+            FluidState fluid) {
         if (!player.isShiftKeyDown()) {
-            if (!level.isClientSide) {
-                player.displayClientMessage(warning(level, pos, state), true);
+            if (!level.isClientSide()) {
+                player.sendOverlayMessage(warning(level, pos, state));
             }
             return false;
         }
-        if (!level.isClientSide && !player.isCreative()) {
+        if (!level.isClientSide() && !player.isCreative()) {
             TankKind kind = state.getValue(KIND);
             dropAll(level, pos, new ItemStack(RustAndRebar.RUSTED_DRUM_ITEM.get(), kind.drums));
             if (kind.frames > 0) {
                 dropAll(level, pos, new ItemStack(kind.frameItem(), kind.frames));
             }
         }
-        return super.onDestroyedByPlayer(state, level, pos, player, willHarvest, fluid);
+        return super.onDestroyedByPlayer(state, level, pos, player, tool, willHarvest, fluid);
     }
 
     private static void dropAll(Level level, BlockPos pos, ItemStack stack) {
@@ -164,17 +181,39 @@ public class TankBlock extends Block implements EntityBlock {
         }
     }
 
-    /** However a block of it goes (a sneaking player, a command), the rest go too. */
-    @Override
-    protected void onRemove(BlockState state, Level level, BlockPos pos, BlockState newState, boolean movedByPiston) {
-        if (!level.isClientSide && !dismantling && !newState.is(this)) {
+    /** A block of the tank is gone (see {@link TankBlockEntity#preRemoveSideEffects}): so is the rest. */
+    static void blockRemoved(Level level, BlockPos pos, BlockState state) {
+        if (!busy) {
             removeRest(level, pos, state);
         }
-        super.onRemove(state, level, pos, newState, movedByPiston);
+    }
+
+    /**
+     * Commands take blocks out without telling the block entity, but the neighbours still hear of it: a block that
+     * finds the one beside it in the tank missing takes the whole tank down.
+     */
+    @Override
+    protected void neighborChanged(BlockState state, Level level, BlockPos pos, Block source, @Nullable Orientation orientation, boolean movedByPiston) {
+        super.neighborChanged(state, level, pos, source, orientation, movedByPiston);
+        if (level.isClientSide() || busy) {
+            return;
+        }
+        TankKind kind = state.getValue(KIND);
+        BlockPos origin = origin(pos, state);
+        for (Direction d : Direction.values()) {
+            BlockPos p = pos.relative(d);
+            BlockPos in = p.subtract(origin);
+            boolean inside = in.getX() >= 0 && in.getX() < kind.width && in.getY() >= 0 && in.getY() < kind.height
+                    && in.getZ() >= 0 && in.getZ() < kind.width;
+            if (inside && level.hasChunkAt(p) && !partOf(level, p, origin, kind)) {
+                level.removeBlock(pos, false); // and with it the rest
+                return;
+            }
+        }
     }
 
     @Override
-    public ItemStack getCloneItemStack(BlockState state, HitResult target, LevelReader level, BlockPos pos, Player player) {
+    public ItemStack getCloneItemStack(LevelReader level, BlockPos pos, BlockState state, boolean includeData, Player player) {
         return new ItemStack(RustAndRebar.RUSTED_DRUM_ITEM.get());
     }
 
@@ -188,20 +227,20 @@ public class TankBlock extends Block implements EntityBlock {
     // ---------------------------------------------------------------- fluids
 
     @Override
-    protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand,
+    protected InteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand,
             BlockHitResult hit) {
-        if ((stack.getItem() instanceof DrumItem && !DrumItem.bucketMode(stack)) || stack.getCapability(Capabilities.FluidHandler.ITEM) == null) {
-            return ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
+        if (!DrumItem.movesFluid(stack)) {
+            return InteractionResult.TRY_WITH_EMPTY_HAND;
         }
-        if (level.isClientSide) {
-            return ItemInteractionResult.SUCCESS;
+        if (level.isClientSide()) {
+            return InteractionResult.SUCCESS;
         }
-        return FluidUtil.interactWithFluidHandler(player, hand, level, pos, hit.getDirection())
-                ? ItemInteractionResult.SUCCESS : ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
+        return FluidUtil.interactWithFluidHandler(player, hand, level, pos, hit.getDirection(), null)
+                ? InteractionResult.SUCCESS : InteractionResult.TRY_WITH_EMPTY_HAND;
     }
 
     /** 0 empty, 1-15 by how full. */
-    public static int signal(FluidTank tank) {
+    public static int signal(DrumTank tank) {
         if (tank.isEmpty()) {
             return 0;
         }
@@ -226,8 +265,8 @@ public class TankBlock extends Block implements EntityBlock {
     }
 
     @Override
-    protected int getAnalogOutputSignal(BlockState state, Level level, BlockPos pos) {
-        FluidTank tank = tankAt(level, pos, state);
+    protected int getAnalogOutputSignal(BlockState state, Level level, BlockPos pos, Direction side) {
+        DrumTank tank = tankAt(level, pos, state);
         return tank == null ? 0 : signal(tank);
     }
 

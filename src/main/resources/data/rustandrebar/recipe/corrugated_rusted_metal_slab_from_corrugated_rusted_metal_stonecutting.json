@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "rustandrebar:corrugated_rusted_metal"
-  },
+  "ingredient": "rustandrebar:corrugated_rusted_metal",
   "result": {
     "id": "rustandrebar:corrugated_rusted_metal_slab",
     "count": 2

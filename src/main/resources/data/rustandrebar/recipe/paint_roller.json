@@ -7,15 +7,9 @@
     "  S"
   ],
   "key": {
-    "W": {
-      "tag": "minecraft:wool"
-    },
-    "I": {
-      "item": "minecraft:iron_nugget"
-    },
-    "S": {
-      "item": "minecraft:stick"
-    }
+    "W": "#minecraft:wool",
+    "I": "minecraft:iron_nugget",
+    "S": "minecraft:stick"
   },
   "result": {
     "id": "rustandrebar:paint_roller",

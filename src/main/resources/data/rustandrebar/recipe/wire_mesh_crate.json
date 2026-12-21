@@ -7,12 +7,8 @@
     "RFR"
   ],
   "key": {
-    "R": {
-      "item": "rustandrebar:rusted_rebar"
-    },
-    "F": {
-      "item": "rustandrebar:chain_link_fence"
-    }
+    "R": "rustandrebar:rusted_rebar",
+    "F": "rustandrebar:chain_link_fence"
   },
   "result": {
     "id": "rustandrebar:wire_mesh_crate",

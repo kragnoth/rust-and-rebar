@@ -1,6 +1,5 @@
 {
   "parent": "minecraft:block/block",
-  "render_type": "minecraft:cutout",
   "textures": {
     "rusted_girder": "rustandrebar:block/rusted_girder_fresh",
     "particle": "rustandrebar:block/rusted_girder_fresh"
@@ -20,18 +19,42 @@
       "faces": {
         "west": {
           "texture": "#rusted_girder",
+          "uv": [
+            11,
+            8,
+            16,
+            10
+          ],
           "tintindex": 0
         },
         "east": {
           "texture": "#rusted_girder",
+          "uv": [
+            0,
+            8,
+            5,
+            10
+          ],
           "tintindex": 0
         },
         "up": {
           "texture": "#rusted_girder",
+          "uv": [
+            7,
+            11,
+            9,
+            16
+          ],
           "tintindex": 0
         },
         "down": {
           "texture": "#rusted_girder",
+          "uv": [
+            7,
+            0,
+            9,
+            5
+          ],
           "tintindex": 0
         },
         "north": {
@@ -54,18 +77,42 @@
       "faces": {
         "west": {
           "texture": "#rusted_girder",
+          "uv": [
+            9,
+            6,
+            16,
+            8
+          ],
           "tintindex": 0
         },
         "east": {
           "texture": "#rusted_girder",
+          "uv": [
+            0,
+            6,
+            7,
+            8
+          ],
           "tintindex": 0
         },
         "up": {
           "texture": "#rusted_girder",
+          "uv": [
+            5,
+            9,
+            11,
+            16
+          ],
           "tintindex": 0
         },
         "down": {
           "texture": "#rusted_girder",
+          "uv": [
+            5,
+            0,
+            11,
+            7
+          ],
           "tintindex": 0
         }
       }

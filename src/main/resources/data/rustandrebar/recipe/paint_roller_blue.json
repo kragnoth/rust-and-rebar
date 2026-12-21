@@ -3,12 +3,8 @@
   "category": "equipment",
   "group": "rustandrebar:paint_roller_dye",
   "ingredients": [
-    {
-      "item": "rustandrebar:paint_roller"
-    },
-    {
-      "tag": "c:dyes/blue"
-    }
+    "rustandrebar:paint_roller",
+    "#c:dyes/blue"
   ],
   "result": {
     "id": "rustandrebar:paint_roller",

@@ -9,12 +9,12 @@ import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
-import net.minecraft.world.level.block.state.properties.DirectionProperty;
+import net.minecraft.world.level.block.state.properties.EnumProperty;
 
 /** A pipe with a hand wheel on a stem, turned toward whoever placed it. Joins like any pipe. */
 public class RustedValveBlock extends RustedPipeBlock {
     public static final MapCodec<RustedValveBlock> CODEC = simpleCodec(RustedValveBlock::new);
-    public static final DirectionProperty WHEEL = BlockStateProperties.FACING;
+    public static final EnumProperty<Direction> WHEEL = BlockStateProperties.FACING;
 
     public RustedValveBlock(Properties properties) {
         super(properties);

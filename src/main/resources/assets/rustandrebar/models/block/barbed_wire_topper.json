@@ -1,6 +1,5 @@
 {
   "parent": "minecraft:block/block",
-  "render_type": "minecraft:cutout",
   "textures": {
     "particle": "rustandrebar:block/barbed_strand",
     "w": "rustandrebar:block/barbed_strand",
@@ -314,16 +313,40 @@
           "texture": "#g"
         },
         "east": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            0,
+            5.5,
+            1,
+            7
+          ]
         },
         "west": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            15,
+            5.5,
+            16,
+            7
+          ]
         },
         "up": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            7.25,
+            15,
+            8.75,
+            16
+          ]
         },
         "down": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            7.25,
+            0,
+            8.75,
+            1
+          ]
         }
       }
     },
@@ -346,16 +369,40 @@
           "texture": "#g"
         },
         "east": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            0.5,
+            4.5,
+            2,
+            6
+          ]
         },
         "west": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            14,
+            4.5,
+            15.5,
+            6
+          ]
         },
         "up": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            7.25,
+            14,
+            8.75,
+            15.5
+          ]
         },
         "down": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            7.25,
+            0.5,
+            8.75,
+            2
+          ]
         }
       }
     },
@@ -378,16 +425,40 @@
           "texture": "#g"
         },
         "east": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            1.5,
+            3.5,
+            3,
+            5
+          ]
         },
         "west": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            13,
+            3.5,
+            14.5,
+            5
+          ]
         },
         "up": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            7.25,
+            13,
+            8.75,
+            14.5
+          ]
         },
         "down": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            7.25,
+            1.5,
+            8.75,
+            3
+          ]
         }
       }
     },

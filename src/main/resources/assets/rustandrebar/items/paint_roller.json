@@ -1,0 +1,16 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "rustandrebar:item/paint_roller",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 16777215
+      },
+      {
+        "type": "rustandrebar:brush_paint",
+        "clean": 14999764
+      }
+    ]
+  }
+}

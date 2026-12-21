@@ -7,9 +7,7 @@
     "XXX"
   ],
   "key": {
-    "X": {
-      "item": "rustandrebar:industrial_blue_plating"
-    }
+    "X": "rustandrebar:industrial_blue_plating"
   },
   "result": {
     "id": "rustandrebar:industrial_blue_plating_stairs",

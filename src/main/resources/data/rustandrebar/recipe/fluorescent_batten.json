@@ -6,12 +6,8 @@
     "GGG"
   ],
   "key": {
-    "P": {
-      "item": "rustandrebar:rusted_plating"
-    },
-    "G": {
-      "item": "minecraft:glass_pane"
-    }
+    "P": "rustandrebar:rusted_plating",
+    "G": "minecraft:glass_pane"
   },
   "result": {
     "id": "rustandrebar:fluorescent_batten",

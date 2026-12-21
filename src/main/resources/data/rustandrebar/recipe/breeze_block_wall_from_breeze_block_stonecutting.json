@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "rustandrebar:breeze_block"
-  },
+  "ingredient": "rustandrebar:breeze_block",
   "result": {
     "id": "rustandrebar:breeze_block_wall",
     "count": 1

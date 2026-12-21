@@ -1,22 +1,24 @@
 package com.kragnoth.rustandrebar;
 
-import javax.annotation.Nullable;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.nbt.CompoundTag;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
+import net.minecraft.util.ProblemReporter;
 import net.minecraft.world.Container;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.BedBlock;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BedPart;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.minecraft.world.level.block.state.properties.Property;
+import net.minecraft.world.level.storage.TagValueInput;
+import org.jetbrains.annotations.Nullable;
 
 /**
  * Repainting dyed blocks that come one block per colour (wool, carpet, concrete, terracotta, glass, beds, banners,
@@ -38,14 +40,14 @@ public final class Recolour {
 
     /** The colour and the rest of a block's name, or null if it isn't named for a dye. */
     private record Family(String namespace, String prefix, String suffix, DyeColor colour) {
-        ResourceLocation in(DyeColor c) {
-            return ResourceLocation.fromNamespaceAndPath(namespace, prefix + c.getSerializedName() + suffix);
+        Identifier in(DyeColor c) {
+            return Identifier.fromNamespaceAndPath(namespace, prefix + c.getSerializedName() + suffix);
         }
     }
 
     @Nullable
     private static Family familyOf(Block block) {
-        ResourceLocation id = BuiltInRegistries.BLOCK.getKey(block);
+        Identifier id = BuiltInRegistries.BLOCK.getKey(block);
         String path = id.getPath();
         for (DyeColor c : BY_LENGTH) {
             String n = c.getSerializedName();
@@ -77,7 +79,7 @@ public final class Recolour {
         if (f == null || f.colour() == colour) {
             return null;
         }
-        return BuiltInRegistries.BLOCK.get(f.in(colour));
+        return BuiltInRegistries.BLOCK.getValue(f.in(colour));
     }
 
     /** {@code to}'s default state with every property it shares with {@code from} copied over. */
@@ -111,7 +113,7 @@ public final class Recolour {
         }
         // Both halves are set without telling their neighbours first, so neither half sees the other as wrong and
         // breaks itself; then everything around hears about the change.
-        int flags = Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE;
+        int flags = Block.UPDATE_CLIENTS | Block.UPDATE_KNOWN_SHAPE | Block.UPDATE_SKIP_BLOCK_ENTITY_SIDEEFFECTS;
         swap(level, pos, state, to, flags);
         if (other != null) {
             swap(level, other, otherState, to, flags);
@@ -133,7 +135,7 @@ public final class Recolour {
         if (data != null) {
             BlockEntity fresh = level.getBlockEntity(pos);
             if (fresh != null) {
-                fresh.loadWithComponents(data, level.registryAccess());
+                fresh.loadWithComponents(TagValueInput.create(ProblemReporter.DISCARDING, level.registryAccess(), data));
                 fresh.setChanged();
                 level.sendBlockUpdated(pos, fresh.getBlockState(), fresh.getBlockState(), Block.UPDATE_CLIENTS);
             }

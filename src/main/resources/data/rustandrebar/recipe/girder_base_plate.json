@@ -6,15 +6,9 @@
     "CCC"
   ],
   "key": {
-    "N": {
-      "item": "minecraft:iron_nugget"
-    },
-    "P": {
-      "item": "rustandrebar:rusted_plating"
-    },
-    "C": {
-      "item": "rustandrebar:weathered_concrete"
-    }
+    "N": "minecraft:iron_nugget",
+    "P": "rustandrebar:rusted_plating",
+    "C": "rustandrebar:weathered_concrete"
   },
   "result": {
     "id": "rustandrebar:girder_base_plate",

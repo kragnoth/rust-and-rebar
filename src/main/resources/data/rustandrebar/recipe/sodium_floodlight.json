@@ -6,15 +6,9 @@
     " R "
   ],
   "key": {
-    "P": {
-      "item": "rustandrebar:rusted_plating"
-    },
-    "G": {
-      "item": "minecraft:glowstone"
-    },
-    "R": {
-      "item": "rustandrebar:rusted_rebar"
-    }
+    "P": "rustandrebar:rusted_plating",
+    "G": "minecraft:glowstone",
+    "R": "rustandrebar:rusted_rebar"
   },
   "result": {
     "id": "rustandrebar:sodium_floodlight",

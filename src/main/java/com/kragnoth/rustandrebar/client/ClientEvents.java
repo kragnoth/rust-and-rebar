@@ -1,70 +1,84 @@
 package com.kragnoth.rustandrebar.client;
 
 import com.kragnoth.rustandrebar.ContainerBlock;
+import com.kragnoth.rustandrebar.Paint;
 import com.kragnoth.rustandrebar.RustAndRebar;
-import net.minecraft.resources.ResourceLocation;
 import java.util.HashSet;
-import java.util.Map;
+import java.util.List;
 import java.util.Set;
-import net.minecraft.client.resources.model.BakedModel;
-import net.minecraft.client.resources.model.ModelResourceLocation;
+import net.minecraft.client.color.block.BlockTintSource;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.util.ARGB;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.Property;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.neoforge.client.event.ModelEvent;
+import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
+import net.neoforged.neoforge.client.event.RegisterItemModelsEvent;
 
 /** Client side of Rust & Rebar: the big-texture model wrapper and the connected frames (casing, shipping containers). */
 @Mod(value = RustAndRebar.MODID, dist = Dist.CLIENT)
 public final class ClientEvents {
-    /** Blocks drawn with the connected casing frame (Create compat adds its encased blocks). */
+    /** Blocks drawn with the connected casing frame (Slagworks compat adds its encased blocks). */
     public static final Set<String> CASING_BLOCKS = new HashSet<>(Set.of("rusted_casing"));
 
     public ClientEvents(IEventBus modBus) {
-        modBus.addListener(ClientEvents::wrapCasings); // before the big-texture wrapper, so that goes outside it
         modBus.addListener(ClientEvents::wrapModels);
         modBus.addListener(ClientEvents::blockColours);
         modBus.addListener(ClientEvents::itemColours);
+        modBus.addListener(ClientEvents::itemModels);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(ClientEvents::paintTooltip);
-        if (net.neoforged.fml.ModList.get().isLoaded("create")) {
-            com.kragnoth.rustandrebar.compat.create.client.CreateClient.init(modBus);
-        }
+        RustAndRebar.compat("com.kragnoth.rustandrebar.compat.slagworks.client.SlagworksClient", modBus);
     }
 
-    private static void wrapCasings(ModelEvent.ModifyBakingResult event) {
-        for (Map.Entry<ModelResourceLocation, BakedModel> e : event.getModels().entrySet()) {
-            if (!RustAndRebar.MODID.equals(e.getKey().id().getNamespace())) {
-                continue;
+    /** Paintable blocks: their paint layer (tint index 0) takes the colour of their {@link Paint}. */
+    private static final BlockTintSource PAINT = new BlockTintSource() {
+        @Override
+        public int color(BlockState state) {
+            return state.hasProperty(Paint.PROPERTY) ? ARGB.opaque(state.getValue(Paint.PROPERTY).rgb()) : -1;
+        }
+
+        @Override
+        public Set<Property<?>> relevantProperties() {
+            return Set.of(Paint.PROPERTY);
+        }
+    };
+
+    private static void blockColours(RegisterColorHandlersEvent.BlockTintSources event) {
+        event.register(List.of(PAINT), RustAndRebar.PAINTABLE.stream().map(b -> b.get()).toArray(Block[]::new));
+    }
+
+    private static void itemColours(RegisterColorHandlersEvent.ItemTintSources event) {
+        event.register(Identifier.fromNamespaceAndPath(RustAndRebar.MODID, "brush_paint"), BrushPaintTint.CODEC);
+    }
+
+    private static void itemModels(RegisterItemModelsEvent event) {
+        event.register(Identifier.fromNamespaceAndPath(RustAndRebar.MODID, "tiled"), TiledItemModel.CODEC);
+    }
+
+    /**
+     * Every Rust & Rebar block model gets the big-texture wrapper (it leaves 16 px textures alone), and inside it the
+     * casings and shipping containers their connected frames. Item models do the same through {@link TiledItemModel}.
+     */
+    private static void wrapModels(ModelEvent.ModifyBakingResult event) {
+        event.getBakingResult().blockStateModels().replaceAll((state, model) -> {
+            Identifier id = BuiltInRegistries.BLOCK.getKey(state.getBlock());
+            if (!RustAndRebar.MODID.equals(id.getNamespace())) {
+                return model;
             }
-            String path = e.getKey().id().getPath();
+            String path = id.getPath();
             if (CASING_BLOCKS.contains(path)) {
-                e.setValue(new CasingModel(e.getValue()));
+                model = new CasingModel(model);
             } else if (path.endsWith("_container_wall") || path.endsWith("_container_doors")) {
                 // shipping containers: rails, posts and corner castings wherever the box ends, per finish
-                String finish = path.substring(0, path.indexOf("_container_"));
-                ResourceLocation ct = ResourceLocation.fromNamespaceAndPath(RustAndRebar.MODID, "block/" + finish + "_container_ct");
-                e.setValue(new CasingModel(e.getValue(), ct, ContainerBlock::sameContainer));
+                model = new CasingModel(model, ContainerBlock::sameContainer);
             }
-        }
-    }
-
-    /** Paintable blocks: their paint layer (tint index 0) takes the colour of their {@link com.kragnoth.rustandrebar.Paint}. */
-    private static void blockColours(net.neoforged.neoforge.client.event.RegisterColorHandlersEvent.Block event) {
-        net.minecraft.world.level.block.Block[] blocks = RustAndRebar.PAINTABLE.stream().map(b -> b.get())
-                .toArray(net.minecraft.world.level.block.Block[]::new);
-        event.register((state, level, pos, tint) -> tint == 0 && state.hasProperty(com.kragnoth.rustandrebar.Paint.PROPERTY)
-                ? state.getValue(com.kragnoth.rustandrebar.Paint.PROPERTY).rgb() : -1, blocks);
-    }
-
-    /** The paintbrush's bristles (layer 1) show what it's loaded with; a clean brush has plain hog bristles. */
-    private static void itemColours(net.neoforged.neoforge.client.event.RegisterColorHandlersEvent.Item event) {
-        event.register((stack, tint) -> {
-            if (tint != 1) {
-                return -1;
-            }
-            net.minecraft.world.item.DyeColor dye = com.kragnoth.rustandrebar.PaintbrushItem.colour(stack);
-            boolean roller = stack.getItem() == RustAndRebar.PAINT_ROLLER.get();
-            return 0xFF000000 | (dye == null ? (roller ? 0xE4E0D4 : 0xCDBB96) : com.kragnoth.rustandrebar.Paint.of(dye).rgb());
-        }, RustAndRebar.PAINTBRUSH.get(), RustAndRebar.PAINT_ROLLER.get());
+            return new TiledModel(model);
+        });
     }
 
     /** A painted block picked up keeps its paint (in its block state); say which. */
@@ -80,15 +94,6 @@ public final class ClientEvents {
                     "fresh".equals(props.properties().get("coat")) ? "tooltip.rustandrebar.painted_fresh" : "tooltip.rustandrebar.painted",
                     net.minecraft.network.chat.Component.translatable("color.minecraft." + paint))
                     .withStyle(net.minecraft.ChatFormatting.GRAY));
-        }
-    }
-
-    /** Every Rust & Rebar block and item model gets the big-texture wrapper (it leaves 16 px textures alone). */
-    private static void wrapModels(ModelEvent.ModifyBakingResult event) {
-        for (Map.Entry<ModelResourceLocation, BakedModel> e : event.getModels().entrySet()) {
-            if (RustAndRebar.MODID.equals(e.getKey().id().getNamespace()) && !(e.getValue() instanceof TiledModel)) {
-                e.setValue(new TiledModel(e.getValue()));
-            }
         }
     }
 }

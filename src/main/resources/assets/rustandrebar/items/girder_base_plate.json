@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "rustandrebar:tiled",
+    "model": "rustandrebar:item/girder_base_plate"
+  }
+}

@@ -1,6 +1,5 @@
 {
   "parent": "minecraft:block/block",
-  "render_type": "minecraft:cutout",
   "textures": {
     "corrugated_sheet": "rustandrebar:block/corrugated_sheet_fresh",
     "particle": "rustandrebar:block/corrugated_sheet_fresh"

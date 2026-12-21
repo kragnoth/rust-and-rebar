@@ -1,6 +1,5 @@
 {
   "parent": "minecraft:block/block",
-  "render_type": "minecraft:cutout",
   "textures": {
     "tread_plate": "rustandrebar:block/tread_plate_fresh",
     "particle": "rustandrebar:block/tread_plate_fresh"

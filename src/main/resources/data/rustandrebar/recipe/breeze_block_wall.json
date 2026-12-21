@@ -6,9 +6,7 @@
     "XXX"
   ],
   "key": {
-    "X": {
-      "item": "rustandrebar:breeze_block"
-    }
+    "X": "rustandrebar:breeze_block"
   },
   "result": {
     "id": "rustandrebar:breeze_block_wall",

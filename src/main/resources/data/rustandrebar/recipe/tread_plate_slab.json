@@ -5,9 +5,7 @@
     "XXX"
   ],
   "key": {
-    "X": {
-      "item": "rustandrebar:tread_plate"
-    }
+    "X": "rustandrebar:tread_plate"
   },
   "result": {
     "id": "rustandrebar:tread_plate_slab",

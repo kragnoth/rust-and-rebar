@@ -6,12 +6,8 @@
     "CP"
   ],
   "key": {
-    "P": {
-      "item": "rustandrebar:rusted_plating"
-    },
-    "C": {
-      "item": "rustandrebar:corrugated_sheet"
-    }
+    "P": "rustandrebar:rusted_plating",
+    "C": "rustandrebar:corrugated_sheet"
   },
   "result": {
     "id": "rustandrebar:salvaged_steel_planks",

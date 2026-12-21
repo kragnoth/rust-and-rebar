@@ -3,6 +3,7 @@ package com.kragnoth.rustandrebar;
 import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.InsideBlockEffectApplier;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
@@ -32,9 +33,10 @@ public class BarbedWireBlock extends Block {
     }
 
     @Override
-    protected void entityInside(BlockState state, Level level, BlockPos pos, Entity entity) {
+    protected void entityInside(BlockState state, Level level, BlockPos pos, Entity entity, InsideBlockEffectApplier effects,
+            boolean isPrecise) {
         entity.makeStuckInBlock(state, new Vec3(0.45, 0.6, 0.45));
-        if (!level.isClientSide && entity instanceof LivingEntity living) {
+        if (!level.isClientSide() && entity instanceof LivingEntity living) {
             double dx = Math.abs(entity.getX() - entity.xOld);
             double dz = Math.abs(entity.getZ() - entity.zOld);
             if (dx >= 0.003 || dz >= 0.003) {

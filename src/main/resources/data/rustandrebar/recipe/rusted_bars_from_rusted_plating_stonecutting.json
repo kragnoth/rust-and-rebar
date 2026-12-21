@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "rustandrebar:rusted_plating"
-  },
+  "ingredient": "rustandrebar:rusted_plating",
   "result": {
     "id": "rustandrebar:rusted_bars",
     "count": 2

@@ -6,12 +6,8 @@
     "CG"
   ],
   "key": {
-    "G": {
-      "item": "minecraft:gravel"
-    },
-    "C": {
-      "item": "minecraft:gray_concrete"
-    }
+    "G": "minecraft:gravel",
+    "C": "minecraft:gray_concrete"
   },
   "result": {
     "id": "rustandrebar:breeze_block",

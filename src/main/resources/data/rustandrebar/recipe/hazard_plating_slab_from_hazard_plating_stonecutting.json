@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "rustandrebar:hazard_plating"
-  },
+  "ingredient": "rustandrebar:hazard_plating",
   "result": {
     "id": "rustandrebar:hazard_plating_slab",
     "count": 2

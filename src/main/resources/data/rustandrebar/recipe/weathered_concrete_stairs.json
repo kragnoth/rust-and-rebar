@@ -7,9 +7,7 @@
     "XXX"
   ],
   "key": {
-    "X": {
-      "item": "rustandrebar:weathered_concrete"
-    }
+    "X": "rustandrebar:weathered_concrete"
   },
   "result": {
     "id": "rustandrebar:weathered_concrete_stairs",

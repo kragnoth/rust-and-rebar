@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "equipment",
   "ingredients": [
-    {
-      "item": "rustandrebar:paint_roller"
-    },
-    {
-      "item": "minecraft:water_bucket"
-    }
+    "rustandrebar:paint_roller",
+    "minecraft:water_bucket"
   ],
   "result": {
     "id": "rustandrebar:paint_roller",

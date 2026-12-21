@@ -3,12 +3,8 @@
   "category": "equipment",
   "group": "rustandrebar:paintbrush_dye",
   "ingredients": [
-    {
-      "item": "rustandrebar:paintbrush"
-    },
-    {
-      "tag": "c:dyes/cyan"
-    }
+    "rustandrebar:paintbrush",
+    "#c:dyes/cyan"
   ],
   "result": {
     "id": "rustandrebar:paintbrush",

@@ -7,12 +7,8 @@
     "CCC"
   ],
   "key": {
-    "C": {
-      "item": "rustandrebar:corrugated_rusted_metal"
-    },
-    "D": {
-      "item": "minecraft:green_dye"
-    }
+    "C": "rustandrebar:corrugated_rusted_metal",
+    "D": "minecraft:green_dye"
   },
   "result": {
     "id": "rustandrebar:green_container_wall",

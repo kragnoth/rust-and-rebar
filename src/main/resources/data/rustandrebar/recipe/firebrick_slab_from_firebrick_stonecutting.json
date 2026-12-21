@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "rustandrebar:firebrick"
-  },
+  "ingredient": "rustandrebar:firebrick",
   "result": {
     "id": "rustandrebar:firebrick_slab",
     "count": 2

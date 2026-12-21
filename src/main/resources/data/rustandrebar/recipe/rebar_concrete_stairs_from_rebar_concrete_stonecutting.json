@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "rustandrebar:rebar_concrete"
-  },
+  "ingredient": "rustandrebar:rebar_concrete",
   "result": {
     "id": "rustandrebar:rebar_concrete_stairs",
     "count": 1

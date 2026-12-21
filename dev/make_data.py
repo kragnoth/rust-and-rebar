@@ -9,18 +9,19 @@ import json
 import math
 import os
 
+from format_26 import write
+
 NS = 'rustandrebar'
 R = 'src/main/resources/'
 A = R + f'assets/{NS}/'
 D = R + f'data/{NS}/'
-MC = '/home/claude/src_mc/minecraft_decompiled/assets/minecraft/blockstates/'  # vanilla layouts to copy
+# vanilla layouts to copy: the unpacked Minecraft client jar (set MC_ASSETS to its assets/minecraft)
+MC = os.environ.get('MC_ASSETS', '/home/claude/src_mc/minecraft_decompiled/assets/minecraft').rstrip('/') + '/blockstates/'
 VARIANTS = 4
 
 
 def w(path, obj):
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, 'w') as f:
-        f.write(json.dumps(obj, indent=2) + '\n')
+    write(path, obj)  # in 26.1.2's format
 
 
 def tex(name):
@@ -2546,7 +2547,7 @@ lang.update({
 # with <texture>_paint (make_paint_layers.py) on tint index 0, which Paint.java colours, and <texture>_wear over that
 # (primer chips and rust stains, untinted). The blockstate becomes
 # multipart: the usual model always, the paint model too whenever paint isn't none.
-VANILLA_MODELS = '/home/claude/src_mc/minecraft_decompiled/assets/minecraft/models/'
+VANILLA_MODELS = MC.replace('blockstates', 'models')
 PAINTS = ['white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray', 'light_gray', 'cyan', 'purple',
           'blue', 'brown', 'green', 'red', 'black']
 PAINTED_TEXTURES = {tex(t) for t in ['rusted_plating', 'riveted_rusted_plating', 'corrugated_rusted_metal', 'corrugated_sheet',

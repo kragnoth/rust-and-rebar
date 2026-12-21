@@ -6,12 +6,8 @@
     " R "
   ],
   "key": {
-    "B": {
-      "item": "rustandrebar:barbed_wire"
-    },
-    "R": {
-      "item": "rustandrebar:rusted_rebar"
-    }
+    "B": "rustandrebar:barbed_wire",
+    "R": "rustandrebar:rusted_rebar"
   },
   "result": {
     "id": "rustandrebar:barbed_wire_topper",

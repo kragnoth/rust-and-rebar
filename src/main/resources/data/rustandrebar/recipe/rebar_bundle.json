@@ -7,9 +7,7 @@
     "RRR"
   ],
   "key": {
-    "R": {
-      "item": "rustandrebar:rusted_rebar"
-    }
+    "R": "rustandrebar:rusted_rebar"
   },
   "result": {
     "id": "rustandrebar:rebar_bundle",

@@ -7,15 +7,9 @@
     "N"
   ],
   "key": {
-    "C": {
-      "item": "minecraft:chain"
-    },
-    "P": {
-      "item": "rustandrebar:rusted_plating"
-    },
-    "N": {
-      "item": "minecraft:iron_nugget"
-    }
+    "C": "minecraft:iron_chain",
+    "P": "rustandrebar:rusted_plating",
+    "N": "minecraft:iron_nugget"
   },
   "result": {
     "id": "rustandrebar:pulley_block",

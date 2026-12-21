@@ -3,6 +3,7 @@ package com.kragnoth.rustandrebar;
 import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.util.RandomSource;
@@ -72,8 +73,8 @@ public class BurningBarrelBlock extends Block {
     }
 
     private static void douse(@Nullable Entity entity, Level level, BlockPos pos) {
-        if (level.isClientSide) {
-            RandomSource r = level.random;
+        if (level.isClientSide()) {
+            RandomSource r = level.getRandom();
             for (int i = 0; i < 12; i++) {
                 level.addParticle(ParticleTypes.LARGE_SMOKE, pos.getX() + 0.3 + r.nextDouble() * 0.4, pos.getY() + 1.0,
                         pos.getZ() + 0.3 + r.nextDouble() * 0.4, 0, 0.06, 0);
@@ -87,7 +88,7 @@ public class BurningBarrelBlock extends Block {
     @Override
     protected void onProjectileHit(Level level, BlockState state, BlockHitResult hit, Projectile projectile) {
         BlockPos pos = hit.getBlockPos();
-        if (!level.isClientSide && projectile.isOnFire() && projectile.mayInteract(level, pos) && !state.getValue(LIT)) {
+        if (level instanceof ServerLevel server && projectile.isOnFire() && projectile.mayInteract(server, pos) && !state.getValue(LIT)) {
             level.setBlock(pos, state.setValue(LIT, true), Block.UPDATE_ALL_IMMEDIATE);
         }
     }

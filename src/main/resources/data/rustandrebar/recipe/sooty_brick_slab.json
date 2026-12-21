@@ -5,9 +5,7 @@
     "XXX"
   ],
   "key": {
-    "X": {
-      "item": "rustandrebar:sooty_brick"
-    }
+    "X": "rustandrebar:sooty_brick"
   },
   "result": {
     "id": "rustandrebar:sooty_brick_slab",

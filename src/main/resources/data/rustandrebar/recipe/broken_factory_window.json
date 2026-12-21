@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "rustandrebar:steel_factory_window"
-    },
-    {
-      "item": "minecraft:flint"
-    }
+    "rustandrebar:steel_factory_window",
+    "minecraft:flint"
   ],
   "result": {
     "id": "rustandrebar:broken_factory_window",

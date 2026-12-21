@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "rustandrebar:weathered_wooden_crate"
-    },
-    {
-      "tag": "minecraft:dirt"
-    }
+    "rustandrebar:weathered_wooden_crate",
+    "#minecraft:dirt"
   ],
   "result": {
     "id": "rustandrebar:rotting_wooden_crate",

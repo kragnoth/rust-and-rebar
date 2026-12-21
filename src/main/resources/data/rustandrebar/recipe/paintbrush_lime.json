@@ -3,12 +3,8 @@
   "category": "equipment",
   "group": "rustandrebar:paintbrush_dye",
   "ingredients": [
-    {
-      "item": "rustandrebar:paintbrush"
-    },
-    {
-      "tag": "c:dyes/lime"
-    }
+    "rustandrebar:paintbrush",
+    "#c:dyes/lime"
   ],
   "result": {
     "id": "rustandrebar:paintbrush",

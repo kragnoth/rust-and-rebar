@@ -5,9 +5,7 @@
     "XXX"
   ],
   "key": {
-    "X": {
-      "item": "rustandrebar:red_oxide_plating"
-    }
+    "X": "rustandrebar:red_oxide_plating"
   },
   "result": {
     "id": "rustandrebar:red_oxide_plating_slab",

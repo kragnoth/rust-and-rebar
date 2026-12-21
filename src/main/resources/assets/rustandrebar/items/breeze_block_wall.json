@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "rustandrebar:tiled",
+    "model": "rustandrebar:item/breeze_block_wall"
+  }
+}

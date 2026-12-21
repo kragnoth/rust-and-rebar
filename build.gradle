@@ -1,7 +1,7 @@
 plugins {
     id 'java-library'
     id 'idea'
-    id 'net.neoforged.moddev' version '2.0.115'
+    id 'net.neoforged.moddev' version '2.0.151'
 }
 
 // Version: <mod_version_base>.<build number><mod_version_suffix>. build_number.txt holds the number of the last jar
@@ -21,10 +21,19 @@ base {
     archivesName = mod_id
 }
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+// Game tests: part of the mod in dev runs, never in the jar.
+sourceSets {
+    gametest {
+        compileClasspath += main.output
+        runtimeClasspath += main.output
+    }
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
 neoForge {
     version = project.neo_version
+    addModdingDependenciesTo(sourceSets.gametest)
 
     runs {
         client {
@@ -36,6 +45,12 @@ neoForge {
             programArgument '--nogui'
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
         }
+        // Headless: runs the tests in src/gametest and exits (./gradlew runGameTestServer)
+        gameTestServer {
+            type = 'gameTestServer'
+            sourceSet = sourceSets.gametest
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+        }
         configureEach {
             systemProperty 'forge.logging.markers', 'REGISTRIES'
             logLevel = org.slf4j.event.Level.DEBUG
@@ -45,34 +60,45 @@ neoForge {
     mods {
         "${mod_id}" {
             sourceSet(sourceSets.main)
+            sourceSet(sourceSets.gametest) // dev runs only; the jar is main alone
         }
     }
 }
 
-// Create is optional: the Create blocks (rusted fluid pipe, pump and friends) are only registered when it is
-// installed. Coordinates as Create's wiki gives them (Depend on Create, NeoForge 1.21.1); versions in gradle.properties.
-// compileOnly so it's never shipped or required; localRuntime puts Create in runClient/runServer for testing.
+// Slagworks (the 26.1.2 industry mod built on Create's code) is optional: the rusted fluid pipe, pumps and friends in
+// compat/slagworks are only registered when it is installed. It isn't published anywhere, so they compile against a jar
+// built from a checkout beside this one (gradle.properties, or -Pslagworks_jar=<path>). compileOnly: never shipped.
+// Without the jar the mod still builds, minus those classes.
+def slagworksJar = file(project.slagworks_jar)
+def withSlagworks = slagworksJar.isFile()
+if (!withSlagworks) {
+    logger.warn("No Slagworks jar at ${slagworksJar}: building without the Slagworks pipes, pumps and encased shafts.")
+    sourceSets.main.java.exclude 'com/kragnoth/rustandrebar/compat/slagworks/**'
+    sourceSets.gametest.java.exclude '**/SlagworksGameTests.java'
+}
+
 repositories {
-    maven { url = "https://maven.createmod.net" } // Create, Ponder, Flywheel
-    maven { url = "https://maven.ithundxr.dev/snapshots" } // Registrate
+    maven { url = "https://maven.createmod.net" } // Catnip, Ponder, Flywheel (Slagworks needs them)
 }
 
 // localRuntime: on the dev run classpath only, never published (as in NeoForge's MDK)
 configurations {
     localRuntime
     runtimeClasspath.extendsFrom localRuntime
+    gametestCompileOnly.extendsFrom compileOnly
+    gametestRuntimeClasspath.extendsFrom localRuntime
 }
 
 dependencies {
-    compileOnly("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
-    compileOnly("net.createmod.ponder:ponder-neoforge:${ponder_version}+mc${minecraft_version}")
-    compileOnly("dev.engine-room.flywheel:flywheel-neoforge-api-${minecraft_version}:${flywheel_version}")
-    compileOnly("com.tterrag.registrate:Registrate:${registrate_version}")
-
-    localRuntime("com.simibubi.create:create-${minecraft_version}:${create_version}:slim") { transitive = false }
-    localRuntime("net.createmod.ponder:ponder-neoforge:${ponder_version}+mc${minecraft_version}")
-    localRuntime("dev.engine-room.flywheel:flywheel-neoforge-${minecraft_version}:${flywheel_version}")
-    localRuntime("com.tterrag.registrate:Registrate:${registrate_version}")
+    if (withSlagworks) {
+        ["net.createmod.catnip:catnip-neoforge:${catnip_version}",
+         "net.createmod.ponder:ponder-neoforge:${ponder_version}",
+         "dev.engine-room.flywheel:flywheel-neoforge:${flywheel_version}",
+         files(slagworksJar)].each {
+            compileOnly(it)
+            localRuntime(it)
+        }
+    }
 }
 
 tasks.withType(ProcessResources).configureEach {

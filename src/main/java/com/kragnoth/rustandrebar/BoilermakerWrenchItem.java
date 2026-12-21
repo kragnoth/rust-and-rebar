@@ -2,6 +2,7 @@ package com.kragnoth.rustandrebar;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.function.Consumer;
 import net.minecraft.ChatFormatting;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -16,6 +17,7 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
+import net.minecraft.world.item.component.TooltipDisplay;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
@@ -50,19 +52,19 @@ public class BoilermakerWrenchItem extends Item {
         }
         Level level = ctx.getLevel();
         if (kind == null) {
-            if (!level.isClientSide) {
-                player.displayClientMessage(Component.translatable("message.rustandrebar.wrench.offhand").withStyle(ChatFormatting.GRAY), true);
+            if (!level.isClientSide()) {
+                player.sendOverlayMessage(Component.translatable("message.rustandrebar.wrench.offhand").withStyle(ChatFormatting.GRAY));
             }
             return InteractionResult.FAIL;
         }
-        if (!level.isClientSide) {
+        if (!level.isClientSide()) {
             Component problem = build(level, player, ctx.getClickedPos(), ctx.getClickedFace(), kind);
             if (problem != null) {
-                player.displayClientMessage(problem.copy().withStyle(ChatFormatting.RED), true);
+                player.sendOverlayMessage(problem.copy().withStyle(ChatFormatting.RED));
                 return InteractionResult.FAIL;
             }
         }
-        return InteractionResult.sidedSuccess(level.isClientSide);
+        return InteractionResult.SUCCESS;
     }
 
     /** Raise a tank, or say why not. */
@@ -144,15 +146,7 @@ public class BoilermakerWrenchItem extends Item {
             inv.setChanged();
         }
         // raise it
-        for (int y = 0; y < kind.height; y++) {
-            for (int x = 0; x < kind.width; x++) {
-                for (int z = 0; z < kind.width; z++) {
-                    BlockState part = RustAndRebar.TANK.get().defaultBlockState().setValue(TankBlock.KIND, kind)
-                            .setValue(TankBlock.X, x).setValue(TankBlock.Y, y).setValue(TankBlock.Z, z);
-                    level.setBlock(origin.offset(x, y, z), part, Block.UPDATE_ALL);
-                }
-            }
-        }
+        TankBlock.raise(level, origin, kind);
         if (level.getBlockEntity(origin) instanceof TankBlockEntity be && !fluid.isEmpty()) {
             be.tank().setFluid(fluid);
         }
@@ -162,10 +156,10 @@ public class BoilermakerWrenchItem extends Item {
     }
 
     @Override
-    public void appendHoverText(ItemStack stack, Item.TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-        tooltip.add(Component.translatable("tooltip.rustandrebar.wrench.ground").withStyle(ChatFormatting.GRAY));
-        tooltip.add(Component.translatable("tooltip.rustandrebar.wrench.tower").withStyle(ChatFormatting.GRAY));
-        tooltip.add(Component.translatable("tooltip.rustandrebar.wrench.large_tower").withStyle(ChatFormatting.GRAY));
-        tooltip.add(Component.translatable("tooltip.rustandrebar.wrench.dismantle").withStyle(ChatFormatting.DARK_GRAY));
+    public void appendHoverText(ItemStack stack, Item.TooltipContext context, TooltipDisplay display, Consumer<Component> tooltip, TooltipFlag flag) {
+        tooltip.accept(Component.translatable("tooltip.rustandrebar.wrench.ground").withStyle(ChatFormatting.GRAY));
+        tooltip.accept(Component.translatable("tooltip.rustandrebar.wrench.tower").withStyle(ChatFormatting.GRAY));
+        tooltip.accept(Component.translatable("tooltip.rustandrebar.wrench.large_tower").withStyle(ChatFormatting.GRAY));
+        tooltip.accept(Component.translatable("tooltip.rustandrebar.wrench.dismantle").withStyle(ChatFormatting.DARK_GRAY));
     }
 }

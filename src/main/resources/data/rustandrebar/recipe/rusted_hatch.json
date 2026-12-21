@@ -6,12 +6,8 @@
     "PPP"
   ],
   "key": {
-    "P": {
-      "item": "rustandrebar:rusted_plating"
-    },
-    "R": {
-      "item": "rustandrebar:rusted_rebar"
-    }
+    "P": "rustandrebar:rusted_plating",
+    "R": "rustandrebar:rusted_rebar"
   },
   "result": {
     "id": "rustandrebar:rusted_hatch",

@@ -1,38 +1,40 @@
 package com.kragnoth.rustandrebar;
 
+import com.mojang.logging.LogUtils;
 import com.mojang.serialization.Codec;
-import net.minecraft.core.component.DataComponentType;
-import net.minecraft.network.codec.ByteBufCodecs;
-import net.minecraft.world.level.block.entity.BlockEntityType;
-import net.minecraft.world.level.material.PushReaction;
-import net.neoforged.neoforge.capabilities.Capabilities;
-import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
-import net.neoforged.neoforge.fluids.SimpleFluidContent;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Function;
+import net.minecraft.core.component.DataComponentType;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
+import net.minecraft.network.codec.ByteBufCodecs;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.DoubleHighBlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.sounds.SoundEvents;
-import net.minecraft.world.item.DoubleHighBlockItem;
 import net.minecraft.world.level.block.DoorBlock;
 import net.minecraft.world.level.block.IronBarsBlock;
-import net.minecraft.world.level.block.TrapDoorBlock;
-import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.StairBlock;
+import net.minecraft.world.level.block.TrapDoorBlock;
 import net.minecraft.world.level.block.WallBlock;
+import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.neoforge.capabilities.Capabilities;
+import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
+import net.neoforged.neoforge.fluids.SimpleFluidContent;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -81,7 +83,7 @@ public class RustAndRebar {
                 .requiresCorrectToolForDrops().strength(2.0F, 6.0F).sound(SoundType.STONE);
     }
 
-    /** For the optional Create blocks: put an item in the creative tab. */
+    /** For the optional Slagworks blocks: put an item in the creative tab. */
     public static <I extends Item> DeferredItem<I> addToTab(DeferredItem<I> item) {
         TAB_ORDER.add(item);
         return item;
@@ -93,13 +95,13 @@ public class RustAndRebar {
     }
 
     private static <B extends Block> DeferredBlock<B> block(String name, Function<BlockBehaviour.Properties, B> factory, BlockBehaviour.Properties props) {
-        DeferredBlock<B> b = BLOCKS.registerBlock(name, factory, props);
+        DeferredBlock<B> b = BLOCKS.registerBlock(name, factory, () -> props);
         TAB_ORDER.add(ITEMS.registerSimpleBlockItem(name, b));
         return b;
     }
 
     private static DeferredBlock<StairBlock> stairs(String name, DeferredBlock<? extends Block> base, BlockBehaviour.Properties props) {
-        DeferredBlock<StairBlock> b = BLOCKS.register(name, () -> new StairBlock(base.get().defaultBlockState(), props));
+        DeferredBlock<StairBlock> b = BLOCKS.registerBlock(name, p -> new StairBlock(base.get().defaultBlockState(), p), () -> props);
         TAB_ORDER.add(ITEMS.registerSimpleBlockItem(name, b));
         return b;
     }
@@ -121,7 +123,7 @@ public class RustAndRebar {
     }
 
     private static DeferredBlock<StairBlock> paintableStairs(String name, DeferredBlock<? extends Block> base, BlockBehaviour.Properties props) {
-        DeferredBlock<StairBlock> b = BLOCKS.register(name, () -> new PaintableStairBlock(base.get().defaultBlockState(), props));
+        DeferredBlock<StairBlock> b = BLOCKS.registerBlock(name, p -> new PaintableStairBlock(base.get().defaultBlockState(), p), () -> props);
         TAB_ORDER.add(ITEMS.registerSimpleBlockItem(name, b));
         return paintable(b);
     }
@@ -135,11 +137,11 @@ public class RustAndRebar {
     public static final DeferredBlock<StairBlock> RIVETED_RUSTED_PLATING_STAIRS = paintableStairs("riveted_rusted_plating_stairs", RIVETED_RUSTED_PLATING, metal());
     public static final DeferredBlock<SlabBlock> RIVETED_RUSTED_PLATING_SLAB = paintable(block("riveted_rusted_plating_slab", PaintableSlabBlock::new, metal()));
     public static final DeferredBlock<WallBlock> RIVETED_RUSTED_PLATING_WALL = paintable(block("riveted_rusted_plating_wall", PaintableWallBlock::new, metal()));
-    /** Riveted plating in an angle-iron frame; neighbouring casings merge into one framed panel. With Create it also encases. */
+    /** Riveted plating in an angle-iron frame; neighbouring casings merge into one framed panel. With Slagworks it also encases. */
     public static final DeferredBlock<Block> RUSTED_CASING = paintable(block("rusted_casing", PaintableBlock::new, metal()));
-    /** Scrap plate cut into strips and riveted together. Named "_planks" so Create's water wheels take it as a material. */
+    /** Scrap plate cut into strips and riveted together. */
     public static final DeferredBlock<Block> SALVAGED_STEEL_PLANKS = block("salvaged_steel_planks", Block::new, metal());
-    /** A welded box-section post; Create's water wheels use it for their hub and spokes when built of salvaged steel. */
+    /** A welded box-section post; */
     public static final DeferredBlock<RotatedPillarBlock> SALVAGED_STEEL_BLOCK = block("salvaged_steel_block", RotatedPillarBlock::new, metal());
     public static final DeferredBlock<Block> CORRUGATED_RUSTED_METAL = paintable(block("corrugated_rusted_metal", PaintableBlock::new, metal()));
     public static final DeferredBlock<StairBlock> CORRUGATED_RUSTED_METAL_STAIRS = paintableStairs("corrugated_rusted_metal_stairs", CORRUGATED_RUSTED_METAL, metal());
@@ -180,9 +182,10 @@ public class RustAndRebar {
     }
 
     /** A riveted steel door with a wired vision panel; opens by hand or redstone. */
-    public static final DeferredBlock<DoorBlock> RUSTED_STEEL_DOOR = BLOCKS.register("rusted_steel_door", () -> new DoorBlock(RUSTED_STEEL, door()));
-    public static final DeferredItem<DoubleHighBlockItem> RUSTED_STEEL_DOOR_ITEM = tabbed(ITEMS.register("rusted_steel_door",
-            () -> new DoubleHighBlockItem(RUSTED_STEEL_DOOR.get(), new Item.Properties())));
+    public static final DeferredBlock<DoorBlock> RUSTED_STEEL_DOOR = BLOCKS.registerBlock("rusted_steel_door",
+            p -> new DoorBlock(RUSTED_STEEL, p), RustAndRebar::door);
+    public static final DeferredItem<DoubleHighBlockItem> RUSTED_STEEL_DOOR_ITEM = tabbed(ITEMS.registerItem("rusted_steel_door",
+            p -> new DoubleHighBlockItem(RUSTED_STEEL_DOOR.get(), p.useBlockDescriptionPrefix())));
     public static final DeferredBlock<TrapDoorBlock> RUSTED_HATCH = block("rusted_hatch", p -> new TrapDoorBlock(RUSTED_STEEL, p), hatch());
     public static final DeferredBlock<TrapDoorBlock> RUSTED_GRATE_HATCH = block("rusted_grate_hatch", p -> new TrapDoorBlock(RUSTED_STEEL, p),
             hatch().isViewBlocking((st, l, p) -> false).isSuffocating((st, l, p) -> false).isRedstoneConductor((st, l, p) -> false));
@@ -211,9 +214,9 @@ public class RustAndRebar {
     // pipes, drums, masts, ladders
     public static final DeferredBlock<RustedPipeBlock> RUSTED_PIPE = paintable(block("rusted_pipe", RustedPipeBlock::new, seeThrough()));
     public static final DeferredBlock<RustedValveBlock> RUSTED_PIPE_VALVE = paintable(block("rusted_pipe_valve", RustedValveBlock::new, seeThrough()));
-    public static final DeferredBlock<DrumBlock> RUSTED_DRUM = BLOCKS.registerBlock("rusted_drum", DrumBlock::new, seeThrough());
-    public static final DeferredItem<DrumItem> RUSTED_DRUM_ITEM = tabbed(ITEMS.register("rusted_drum",
-            () -> new DrumItem(RUSTED_DRUM.get(), new Item.Properties().stacksTo(16))));
+    public static final DeferredBlock<DrumBlock> RUSTED_DRUM = BLOCKS.registerBlock("rusted_drum", DrumBlock::new, RustAndRebar::seeThrough);
+    public static final DeferredItem<DrumItem> RUSTED_DRUM_ITEM = tabbed(ITEMS.registerItem("rusted_drum",
+            p -> new DrumItem(RUSTED_DRUM.get(), p.stacksTo(16).useBlockDescriptionPrefix())));
     public static final DeferredBlock<TarDrumBlock> TAR_DRUM = block("tar_leaking_drum", TarDrumBlock::new, seeThrough());
     // painted and rusted-through plating, brick, firebrick, breeze block
     private static BlockBehaviour.Properties brick(MapColor color) {
@@ -288,17 +291,15 @@ public class RustAndRebar {
 
     /** A block of a tank raised by the Boilermaker's Wrench (no item of its own). */
     public static final DeferredBlock<TankBlock> TANK = BLOCKS.registerBlock("rusted_tank", TankBlock::new,
-            metal().noOcclusion().isViewBlocking((st, l, p) -> false).isSuffocating((st, l, p) -> false).isRedstoneConductor((st, l, p) -> false)
+            () -> metal().noOcclusion().isViewBlocking((st, l, p) -> false).isSuffocating((st, l, p) -> false).isRedstoneConductor((st, l, p) -> false)
                     .strength(4.0F, 1200.0F).pushReaction(PushReaction.BLOCK));
-    public static final DeferredItem<BoilermakerWrenchItem> BOILERMAKER_WRENCH = tabbed(ITEMS.register("boilermaker_wrench",
-            () -> new BoilermakerWrenchItem(new Item.Properties().stacksTo(1))));
+    public static final DeferredItem<BoilermakerWrenchItem> BOILERMAKER_WRENCH = tabbed(ITEMS.registerItem("boilermaker_wrench",
+            p -> new BoilermakerWrenchItem(p.stacksTo(1))));
 
-    @SuppressWarnings("DataFlowIssue")
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<TankBlockEntity>> TANK_BE = BLOCK_ENTITIES.register("tank",
-            () -> BlockEntityType.Builder.of(TankBlockEntity::new, TANK.get()).build(null));
-    @SuppressWarnings("DataFlowIssue")
+            () -> new BlockEntityType<>(TankBlockEntity::new, TANK.get()));
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<DrumBlockEntity>> DRUM_BE = BLOCK_ENTITIES.register("drum",
-            () -> BlockEntityType.Builder.of(DrumBlockEntity::new, RUSTED_DRUM.get()).build(null));
+            () -> new BlockEntityType<>(DrumBlockEntity::new, RUSTED_DRUM.get()));
 
     // weathered concrete, bund wall, hazard plating, fences and lamps
     public static final DeferredBlock<Block> WEATHERED_CONCRETE = block("weathered_concrete", Block::new, concrete());
@@ -313,7 +314,7 @@ public class RustAndRebar {
     public static final DeferredBlock<ChainLinkFenceBlock> CHAIN_LINK_FENCE = block("chain_link_fence", ChainLinkFenceBlock::new, seeThrough().strength(3.0F, 6.0F));
     public static final DeferredBlock<ChainLinkGateBlock> CHAIN_LINK_GATE = block("chain_link_gate", ChainLinkGateBlock::new, seeThrough().strength(3.0F, 6.0F));
     public static final DeferredBlock<BarbedWireBlock> BARBED_WIRE = block("barbed_wire", BarbedWireBlock::new,
-            seeThrough().noCollission().strength(2.0F, 4.0F));
+            seeThrough().noCollision().strength(2.0F, 4.0F));
     public static final DeferredBlock<BarbedTopperBlock> BARBED_TOPPER = block("barbed_wire_topper", BarbedTopperBlock::new,
             seeThrough().strength(2.0F, 4.0F));
     public static final DeferredBlock<CagedLampBlock> CAGED_LAMP = block("caged_lamp", CagedLampBlock::new,
@@ -333,7 +334,7 @@ public class RustAndRebar {
     public static final DeferredBlock<StackBlock> GAS_CYLINDERS = block("gas_cylinders", p -> new StackBlock(p, 3, 0, 2), seeThrough().strength(2.0F, 4.0F));
     public static final DeferredBlock<PalletBlock> WOODEN_PALLET = block("wooden_pallet", PalletBlock::new, wood().noOcclusion());
     public static final DeferredBlock<PuddleBlock> OIL_PUDDLE = block("oil_puddle", PuddleBlock::new,
-            BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).instabreak().noCollission().noOcclusion().sound(SoundType.HONEY_BLOCK)
+            BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).instabreak().noCollision().noOcclusion().sound(SoundType.HONEY_BLOCK)
                     .replaceable().pushReaction(PushReaction.DESTROY));
     public static final DeferredBlock<SheetBlock> SIGN_HIGH_VOLTAGE = block("sign_high_voltage", SheetBlock::new, seeThrough().strength(1.0F, 2.0F));
     public static final DeferredBlock<SheetBlock> SIGN_FLAMMABLE = block("sign_flammable", SheetBlock::new, seeThrough().strength(1.0F, 2.0F));
@@ -344,11 +345,11 @@ public class RustAndRebar {
 
     public static final DeferredItem<Item> RUSTED_REBAR = registerItem("rusted_rebar");
     /** Paints paintable blocks; see {@link PaintbrushItem}. */
-    public static final DeferredItem<PaintbrushItem> PAINTBRUSH = tabbed(ITEMS.register("paintbrush",
-            () -> new PaintbrushItem(new Item.Properties().stacksTo(1), false)));
+    public static final DeferredItem<PaintbrushItem> PAINTBRUSH = tabbed(ITEMS.registerItem("paintbrush",
+            p -> new PaintbrushItem(p.stacksTo(1), false)));
     /** Rolls on a fresh, full coat of paint; see {@link PaintbrushItem}. */
-    public static final DeferredItem<PaintbrushItem> PAINT_ROLLER = tabbed(ITEMS.register("paint_roller",
-            () -> new PaintbrushItem(new Item.Properties().stacksTo(1), true)));
+    public static final DeferredItem<PaintbrushItem> PAINT_ROLLER = tabbed(ITEMS.registerItem("paint_roller",
+            p -> new PaintbrushItem(p.stacksTo(1), true)));
 
     private static DeferredItem<Item> registerItem(String name) {
         DeferredItem<Item> item = ITEMS.registerSimpleItem(name);
@@ -369,16 +370,31 @@ public class RustAndRebar {
         COMPONENTS.register(modBus);
         BLOCK_ENTITIES.register(modBus);
         modBus.addListener(RustAndRebar::capabilities);
-        // Create's pipes and pump in rusted steel, only with Create installed (the class isn't loaded otherwise)
-        if (net.neoforged.fml.ModList.get().isLoaded("create")) {
-            com.kragnoth.rustandrebar.compat.create.CreateCompat.init(modBus);
+        // Slagworks' pipes and pumps in rusted steel, only with Slagworks installed
+        compat("com.kragnoth.rustandrebar.compat.slagworks.SlagworksCompat", modBus);
+    }
+
+    /**
+     * Runs {@code init(modBus)} of a Slagworks compat class if Slagworks is installed. By name, because a build made
+     * without Slagworks' jar leaves those classes out (see build.gradle).
+     */
+    public static void compat(String className, IEventBus modBus) {
+        if (!ModList.get().isLoaded("slagworks")) {
+            return;
+        }
+        try {
+            Class.forName(className).getMethod("init", IEventBus.class).invoke(null, modBus);
+        } catch (ClassNotFoundException e) {
+            LogUtils.getLogger().warn("Slagworks is installed, but this build of Rust & Rebar was made without its Slagworks blocks");
+        } catch (ReflectiveOperationException e) {
+            throw new IllegalStateException("Rust & Rebar's Slagworks blocks failed to set up", e);
         }
     }
 
     private static void capabilities(RegisterCapabilitiesEvent event) {
-        event.registerBlockEntity(Capabilities.FluidHandler.BLOCK, DRUM_BE.get(), (be, side) -> be.tank());
+        event.registerBlockEntity(Capabilities.Fluid.BLOCK, DRUM_BE.get(), (be, side) -> be.tank());
         // every block of a tank hands out the controller's tank
-        event.registerBlock(Capabilities.FluidHandler.BLOCK, (level, pos, state, be, side) -> TankBlock.tankAt(level, pos, state), TANK.get());
-        event.registerItem(Capabilities.FluidHandler.ITEM, (stack, ctx) -> new DrumItem.Handler(stack), RUSTED_DRUM_ITEM.get());
+        event.registerBlock(Capabilities.Fluid.BLOCK, (level, pos, state, be, side) -> TankBlock.tankAt(level, pos, state), TANK.get());
+        event.registerItem(Capabilities.Fluid.ITEM, (stack, access) -> new DrumItem.Handler(access), RUSTED_DRUM_ITEM.get());
     }
 }

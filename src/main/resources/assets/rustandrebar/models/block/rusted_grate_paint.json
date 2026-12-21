@@ -1,6 +1,5 @@
 {
   "parent": "minecraft:block/block",
-  "render_type": "minecraft:cutout",
   "textures": {
     "rusted_grate": "rustandrebar:block/rusted_grate_paint",
     "rusted_grate_wear": "rustandrebar:block/rusted_grate_wear",

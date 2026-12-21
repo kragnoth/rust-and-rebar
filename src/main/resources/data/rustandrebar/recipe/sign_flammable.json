@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "rustandrebar:rusted_plating"
-    },
-    {
-      "item": "minecraft:red_dye"
-    },
-    {
-      "item": "minecraft:flint"
-    }
+    "rustandrebar:rusted_plating",
+    "minecraft:red_dye",
+    "minecraft:flint"
   ],
   "result": {
     "id": "rustandrebar:sign_flammable",

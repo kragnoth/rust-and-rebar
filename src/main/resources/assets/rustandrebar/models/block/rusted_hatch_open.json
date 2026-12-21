@@ -196,16 +196,40 @@
           "texture": "#h"
         },
         "east": {
-          "texture": "#h"
+          "texture": "#h",
+          "uv": [
+            14,
+            2.5,
+            15,
+            3.5
+          ]
         },
         "west": {
-          "texture": "#h"
+          "texture": "#h",
+          "uv": [
+            1,
+            2.5,
+            2,
+            3.5
+          ]
         },
         "up": {
-          "texture": "#h"
+          "texture": "#h",
+          "uv": [
+            5.5,
+            1,
+            10.5,
+            2
+          ]
         },
         "down": {
-          "texture": "#h"
+          "texture": "#h",
+          "uv": [
+            5.5,
+            14,
+            10.5,
+            15
+          ]
         }
       }
     },
@@ -228,16 +252,40 @@
           "texture": "#h"
         },
         "east": {
-          "texture": "#h"
+          "texture": "#h",
+          "uv": [
+            15,
+            2.5,
+            16,
+            3.5
+          ]
         },
         "west": {
-          "texture": "#h"
+          "texture": "#h",
+          "uv": [
+            0,
+            2.5,
+            1,
+            3.5
+          ]
         },
         "up": {
-          "texture": "#h"
+          "texture": "#h",
+          "uv": [
+            5.5,
+            0,
+            6.5,
+            1
+          ]
         },
         "down": {
-          "texture": "#h"
+          "texture": "#h",
+          "uv": [
+            5.5,
+            15,
+            6.5,
+            16
+          ]
         }
       }
     },
@@ -260,16 +308,40 @@
           "texture": "#h"
         },
         "east": {
-          "texture": "#h"
+          "texture": "#h",
+          "uv": [
+            15,
+            2.5,
+            16,
+            3.5
+          ]
         },
         "west": {
-          "texture": "#h"
+          "texture": "#h",
+          "uv": [
+            0,
+            2.5,
+            1,
+            3.5
+          ]
         },
         "up": {
-          "texture": "#h"
+          "texture": "#h",
+          "uv": [
+            9.5,
+            0,
+            10.5,
+            1
+          ]
         },
         "down": {
-          "texture": "#h"
+          "texture": "#h",
+          "uv": [
+            9.5,
+            15,
+            10.5,
+            16
+          ]
         }
       }
     }

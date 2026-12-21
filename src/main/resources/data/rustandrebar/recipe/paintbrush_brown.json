@@ -3,12 +3,8 @@
   "category": "equipment",
   "group": "rustandrebar:paintbrush_dye",
   "ingredients": [
-    {
-      "item": "rustandrebar:paintbrush"
-    },
-    {
-      "tag": "c:dyes/brown"
-    }
+    "rustandrebar:paintbrush",
+    "#c:dyes/brown"
   ],
   "result": {
     "id": "rustandrebar:paintbrush",

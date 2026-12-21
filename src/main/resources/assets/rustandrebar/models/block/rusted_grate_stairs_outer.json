@@ -1,6 +1,5 @@
 {
   "parent": "minecraft:block/block",
-  "render_type": "minecraft:cutout",
   "textures": {
     "particle": "rustandrebar:block/rusted_grate",
     "t": "rustandrebar:block/rusted_grate"

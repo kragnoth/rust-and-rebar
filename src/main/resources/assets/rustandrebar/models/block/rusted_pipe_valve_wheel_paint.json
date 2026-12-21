@@ -1,6 +1,5 @@
 {
   "parent": "minecraft:block/block",
-  "render_type": "minecraft:cutout",
   "textures": {
     "rusted_flange": "rustandrebar:block/rusted_flange_paint",
     "rusted_flange_wear": "rustandrebar:block/rusted_flange_wear",

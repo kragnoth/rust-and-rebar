@@ -9,40 +9,45 @@ import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.storage.ValueInput;
+import net.minecraft.world.level.storage.ValueOutput;
 import net.neoforged.neoforge.fluids.FluidStack;
-import net.neoforged.neoforge.fluids.capability.templates.FluidTank;
 
 /** Every block of a tank has one, but only the corner block the tank was built from (its controller) holds the fluid. */
 public class TankBlockEntity extends BlockEntity {
-    private final FluidTank tank;
+    private final DrumTank tank;
 
     public TankBlockEntity(BlockPos pos, BlockState state) {
         super(RustAndRebar.TANK_BE.get(), pos, state);
         int capacity = state.getBlock() instanceof TankBlock ? state.getValue(TankBlock.KIND).capacity() : DrumBlockEntity.CAPACITY;
-        tank = new FluidTank(capacity) {
-            @Override
-            protected void onContentsChanged() {
-                changed();
-            }
-        };
+        tank = new DrumTank(capacity, this::changed);
     }
 
-    public FluidTank tank() {
+    public DrumTank tank() {
         return tank;
     }
 
     @Override
-    protected void saveAdditional(CompoundTag tag, HolderLookup.Provider registries) {
-        super.saveAdditional(tag, registries);
+    protected void saveAdditional(ValueOutput output) {
+        super.saveAdditional(output);
         if (!tank.isEmpty()) {
-            tag.put("Fluid", tank.getFluid().save(registries));
+            output.store("Fluid", FluidStack.CODEC, tank.getFluid());
         }
     }
 
     @Override
-    protected void loadAdditional(CompoundTag tag, HolderLookup.Provider registries) {
-        super.loadAdditional(tag, registries);
-        tank.setFluid(tag.contains("Fluid") ? FluidStack.parseOptional(registries, tag.getCompound("Fluid")) : FluidStack.EMPTY);
+    protected void loadAdditional(ValueInput input) {
+        super.loadAdditional(input);
+        tank.load(input.read("Fluid", FluidStack.CODEC).orElse(FluidStack.EMPTY));
+    }
+
+    /** However a block of the tank goes, the rest go too. */
+    @Override
+    public void preRemoveSideEffects(BlockPos pos, BlockState state) {
+        super.preRemoveSideEffects(pos, state);
+        if (level != null && !level.isClientSide()) {
+            TankBlock.blockRemoved(level, pos, state);
+        }
     }
 
     /** What clients were last told, and the comparator level last signalled: see {@link #changed()}. */
@@ -57,7 +62,7 @@ public class TankBlockEntity extends BlockEntity {
      */
     private void changed() {
         setChanged();
-        if (level == null || level.isClientSide) {
+        if (level == null || level.isClientSide()) {
             return;
         }
         int signal = TankBlock.signal(tank);

@@ -7,15 +7,9 @@
     " N "
   ],
   "key": {
-    "R": {
-      "item": "rustandrebar:rusted_rebar"
-    },
-    "G": {
-      "item": "minecraft:glowstone"
-    },
-    "N": {
-      "item": "minecraft:iron_nugget"
-    }
+    "R": "rustandrebar:rusted_rebar",
+    "G": "minecraft:glowstone",
+    "N": "minecraft:iron_nugget"
   },
   "result": {
     "id": "rustandrebar:caged_lamp",

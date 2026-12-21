@@ -11,7 +11,7 @@ import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
-import net.minecraft.world.level.block.state.properties.DirectionProperty;
+import net.minecraft.world.level.block.state.properties.EnumProperty;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
@@ -24,7 +24,7 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 public class StackBlock extends Block {
     public static final MapCodec<StackBlock> CODEC = simpleCodec(p -> new StackBlock(p, 4, 4, 1));
     public static final IntegerProperty COUNT = IntegerProperty.create("count", 1, 8);
-    public static final DirectionProperty FACING = BlockStateProperties.HORIZONTAL_FACING;
+    public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
     private final int max;
     /** Pixels of height each one adds; 0 for a fixed height (gas cylinders standing side by side). */
     private final int unit;

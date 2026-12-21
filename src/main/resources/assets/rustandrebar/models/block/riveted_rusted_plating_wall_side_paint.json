@@ -1,6 +1,5 @@
 {
   "parent": "minecraft:block/block",
-  "render_type": "minecraft:cutout",
   "textures": {
     "riveted_rusted_plating": "rustandrebar:block/riveted_rusted_plating_paint",
     "riveted_rusted_plating_wear": "rustandrebar:block/riveted_rusted_plating_wear",

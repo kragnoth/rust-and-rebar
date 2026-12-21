@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "rustandrebar:red_oxide_plating"
-  },
+  "ingredient": "rustandrebar:red_oxide_plating",
   "result": {
     "id": "rustandrebar:red_oxide_plating_stairs",
     "count": 1

@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "rustandrebar:weathered_concrete"
-  },
+  "ingredient": "rustandrebar:weathered_concrete",
   "result": {
     "id": "rustandrebar:weathered_concrete_slab",
     "count": 2

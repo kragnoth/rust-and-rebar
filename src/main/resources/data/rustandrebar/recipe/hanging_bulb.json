@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "minecraft:chain"
-    },
-    {
-      "item": "minecraft:glowstone_dust"
-    },
-    {
-      "item": "rustandrebar:rusted_rebar"
-    }
+    "minecraft:iron_chain",
+    "minecraft:glowstone_dust",
+    "rustandrebar:rusted_rebar"
   ],
   "result": {
     "id": "rustandrebar:hanging_bulb",

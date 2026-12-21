@@ -3,12 +3,8 @@
   "category": "equipment",
   "group": "rustandrebar:paintbrush_dye",
   "ingredients": [
-    {
-      "item": "rustandrebar:paintbrush"
-    },
-    {
-      "tag": "c:dyes/magenta"
-    }
+    "rustandrebar:paintbrush",
+    "#c:dyes/magenta"
   ],
   "result": {
     "id": "rustandrebar:paintbrush",

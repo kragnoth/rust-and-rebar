@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased: Minecraft 26.1.2
+- Ported from Minecraft 1.21.1 to 26.1.2 (NeoForge 26.1.2.130, Java 25). Every block and item is there under the same id.
+- The optional pipes, pumps and encased shafts and cogwheels now belong to **Slagworks** instead of Create, which has no
+  26.1.2 release. The tar drum's bucket-of-tar recipe takes Slagworks' tar, as Tarbound is part of it.
+- Gone: salvaged steel as a water wheel material. Slagworks' water wheels don't take other planks.
+- Rivets and other parts that reach out of their block now show their own texture; they used to pick up slivers of
+  whichever texture lay next to theirs.
+- New headless game tests (`./gradlew runGameTestServer`).
+
 ## 3.6.2.3-beta: Guardrail posts
 - The Rusted Guardrail now has posts at the block edges only, no longer a third post in the middle. The Rusted Plating
   Guardrail is unchanged and still has it.

@@ -1,9 +1,9 @@
 package com.kragnoth.rustandrebar;
 
-import javax.annotation.Nullable;
 import net.minecraft.util.StringRepresentable;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.level.block.state.properties.EnumProperty;
+import org.jetbrains.annotations.Nullable;
 
 /**
  * The coat of paint on a paintable block: none (bare rusted steel), or one of the 16 dye colours. The block's model

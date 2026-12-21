@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "item": "rustandrebar:rusted_plating"
-    },
-    {
-      "item": "minecraft:yellow_dye"
-    },
-    {
-      "item": "minecraft:black_dye"
-    }
+    "rustandrebar:rusted_plating",
+    "minecraft:yellow_dye",
+    "minecraft:black_dye"
   ],
   "result": {
     "id": "rustandrebar:sign_high_voltage",

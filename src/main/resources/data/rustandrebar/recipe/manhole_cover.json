@@ -7,12 +7,8 @@
     " I "
   ],
   "key": {
-    "I": {
-      "item": "minecraft:iron_ingot"
-    },
-    "P": {
-      "item": "rustandrebar:rusted_plating"
-    }
+    "I": "minecraft:iron_ingot",
+    "P": "rustandrebar:rusted_plating"
   },
   "result": {
     "id": "rustandrebar:manhole_cover",

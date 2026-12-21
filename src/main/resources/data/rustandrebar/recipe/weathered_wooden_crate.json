@@ -7,12 +7,8 @@
     "PSP"
   ],
   "key": {
-    "P": {
-      "tag": "minecraft:planks"
-    },
-    "S": {
-      "item": "minecraft:stick"
-    }
+    "P": "#minecraft:planks",
+    "S": "minecraft:stick"
   },
   "result": {
     "id": "rustandrebar:weathered_wooden_crate",
