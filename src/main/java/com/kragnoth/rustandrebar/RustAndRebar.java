@@ -83,7 +83,7 @@ public class RustAndRebar {
                 .requiresCorrectToolForDrops().strength(2.0F, 6.0F).sound(SoundType.STONE);
     }
 
-    /** For the optional Slagworks blocks: put an item in the creative tab. */
+    /** For the optional Create and Slagworks blocks: put an item in the creative tab. */
     public static <I extends Item> DeferredItem<I> addToTab(DeferredItem<I> item) {
         TAB_ORDER.add(item);
         return item;
@@ -137,7 +137,7 @@ public class RustAndRebar {
     public static final DeferredBlock<StairBlock> RIVETED_RUSTED_PLATING_STAIRS = paintableStairs("riveted_rusted_plating_stairs", RIVETED_RUSTED_PLATING, metal());
     public static final DeferredBlock<SlabBlock> RIVETED_RUSTED_PLATING_SLAB = paintable(block("riveted_rusted_plating_slab", PaintableSlabBlock::new, metal()));
     public static final DeferredBlock<WallBlock> RIVETED_RUSTED_PLATING_WALL = paintable(block("riveted_rusted_plating_wall", PaintableWallBlock::new, metal()));
-    /** Riveted plating in an angle-iron frame; neighbouring casings merge into one framed panel. With Slagworks it also encases. */
+    /** Riveted plating in an angle-iron frame; neighbouring casings merge into one framed panel. With Create or Slagworks it also encases. */
     public static final DeferredBlock<Block> RUSTED_CASING = paintable(block("rusted_casing", PaintableBlock::new, metal()));
     /** Scrap plate cut into strips and riveted together. */
     public static final DeferredBlock<Block> SALVAGED_STEEL_PLANKS = block("salvaged_steel_planks", Block::new, metal());
@@ -370,24 +370,26 @@ public class RustAndRebar {
         COMPONENTS.register(modBus);
         BLOCK_ENTITIES.register(modBus);
         modBus.addListener(RustAndRebar::capabilities);
-        // Slagworks' pipes and pumps in rusted steel, only with Slagworks installed
-        compat("com.kragnoth.rustandrebar.compat.slagworks.SlagworksCompat", modBus);
+        // pipes and pumps in rusted steel, only with Create or Slagworks installed
+        compat("compat.slagworks.SlagworksCompat", "compat.create.CreateCompat", modBus);
     }
 
     /**
-     * Runs {@code init(modBus)} of a Slagworks compat class if Slagworks is installed. By name, because a build made
-     * without Slagworks' jar leaves those classes out (see build.gradle).
+     * Runs {@code init(modBus)} of the compat class for Create (the 26.1.2 port, Creating Minimalism) or Slagworks, whichever
+     * is installed; Create if both are, as the blocks have the same ids either way. By name, because a build made without
+     * a mod's jar leaves its classes out (see build.gradle).
      */
-    public static void compat(String className, IEventBus modBus) {
-        if (!ModList.get().isLoaded("slagworks")) {
+    public static void compat(String forSlagworks, String forCreate, IEventBus modBus) {
+        boolean create = ModList.get().isLoaded("create");
+        if (!create && !ModList.get().isLoaded("slagworks")) {
             return;
         }
         try {
-            Class.forName(className).getMethod("init", IEventBus.class).invoke(null, modBus);
+            Class.forName("com.kragnoth.rustandrebar." + (create ? forCreate : forSlagworks)).getMethod("init", IEventBus.class).invoke(null, modBus);
         } catch (ClassNotFoundException e) {
-            LogUtils.getLogger().warn("Slagworks is installed, but this build of Rust & Rebar was made without its Slagworks blocks");
+            LogUtils.getLogger().warn("{} is installed, but this build of Rust & Rebar was made without its blocks for it", create ? "Create" : "Slagworks");
         } catch (ReflectiveOperationException e) {
-            throw new IllegalStateException("Rust & Rebar's Slagworks blocks failed to set up", e);
+            throw new IllegalStateException("Rust & Rebar's " + (create ? "Create" : "Slagworks") + " blocks failed to set up", e);
         }
     }
 

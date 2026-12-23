@@ -30,6 +30,7 @@ public final class SlagworksGameTests {
     public static void add() {
         RustGameTests.add("slagworks_inline_pump", SlagworksGameTests::inlinePump);
         RustGameTests.add("slagworks_pipe_forms", SlagworksGameTests::pipeForms);
+        RustGameTests.add("slagworks_drops_and_recipes", SlagworksGameTests::dropsAndRecipes);
     }
 
     /** Drum, pipe, motor-driven inline pump, pipe, drum: the water moves across. */
@@ -71,5 +72,29 @@ public final class SlagworksGameTests {
         h.assertBlockPresent(SlagworksCompat.PIPE.get(), pos);
         check(h, EncasingRegistry.getVariants(AllBlocks.SHAFT.get()).contains(SlagworksCompat.ENCASED_SHAFT.get()), "shaft can't be encased in rusted casing");
         h.succeed();
+    }
+
+    /** Encased parts drop the part, the rest drop themselves, and the recipes for this mod loaded. */
+    private static void dropsAndRecipes(GameTestHelper h) {
+        dropsOnly(h, SlagworksCompat.ENCASED_SHAFT.get(), new ItemStack(AllBlocks.SHAFT.get()));
+        dropsOnly(h, SlagworksCompat.ENCASED_COGWHEEL.get(), new ItemStack(AllBlocks.COGWHEEL.get()));
+        dropsOnly(h, SlagworksCompat.ENCASED_LARGE_COGWHEEL.get(), new ItemStack(AllBlocks.LARGE_COGWHEEL.get()));
+        dropsOnly(h, SlagworksCompat.PIPE.get(), new ItemStack(SlagworksCompat.PIPE.get()));
+        dropsOnly(h, SlagworksCompat.PUMP.get(), new ItemStack(SlagworksCompat.PUMP.get()));
+        dropsOnly(h, SlagworksCompat.INLINE_PUMP.get(), new ItemStack(SlagworksCompat.INLINE_PUMP.get()));
+        for (var item : java.util.List.of(SlagworksCompat.PIPE.get().asItem(), SlagworksCompat.PUMP.get().asItem(), SlagworksCompat.INLINE_PUMP.get().asItem())) {
+            var context = net.minecraft.world.item.crafting.display.SlotDisplayContext.fromLevel(h.getLevel());
+            boolean made = h.getLevel().getServer().getRecipeManager().getRecipes().stream().flatMap(r -> r.value().display().stream())
+                    .anyMatch(d -> d.result().resolveForFirstStack(context).is(item));
+            check(h, made, "no recipe makes " + item);
+        }
+        check(h, SlagworksCompat.PIPE.get().defaultBlockState().is(net.minecraft.tags.BlockTags.MINEABLE_WITH_PICKAXE), "pipe can't be mined with a pickaxe");
+        h.succeed();
+    }
+
+    private static void dropsOnly(GameTestHelper h, net.minecraft.world.level.block.Block block, ItemStack want) {
+        ItemStack pick = new ItemStack(net.minecraft.world.item.Items.DIAMOND_PICKAXE);
+        var drops = net.minecraft.world.level.block.Block.getDrops(block.defaultBlockState(), h.getLevel(), h.absolutePos(BlockPos.ZERO), null, null, pick);
+        check(h, drops.size() == 1 && drops.get(0).is(want.getItem()) && drops.get(0).getCount() == 1, block + " drops " + drops + ", not " + want);
     }
 }

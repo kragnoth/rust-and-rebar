@@ -2,9 +2,10 @@
 
 ## Unreleased: Minecraft 26.1.2
 - Ported from Minecraft 1.21.1 to 26.1.2 (NeoForge 26.1.2.130, Java 25). Every block and item is there under the same id.
-- The optional pipes, pumps and encased shafts and cogwheels now belong to **Slagworks** instead of Create, which has no
-  26.1.2 release. The tar drum's bucket-of-tar recipe takes Slagworks' tar, as Tarbound is part of it.
-- Gone: salvaged steel as a water wheel material. Slagworks' water wheels don't take other planks.
+- The optional pipes, pumps and encased shafts and cogwheels work with **Create** for 26.1.2 (Creating Minimalism, 6.0.11 or
+  later) and with **Slagworks**, from the same jar. The tar drum's bucket-of-tar recipe takes Slagworks' tar, as Tarbound is part of it.
+- Gone for now: salvaged steel as a water wheel material. Neither mod's water wheels take other planks on 26.1.2 yet.
+  Salvaged steel is in `create:water_wheel_planks`, ready for when Create's do.
 - Rivets and other parts that reach out of their block now show their own texture; they used to pick up slivers of
   whichever texture lay next to theirs.
 - New headless game tests (`./gradlew runGameTestServer`).

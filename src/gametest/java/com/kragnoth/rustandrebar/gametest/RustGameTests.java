@@ -79,9 +79,10 @@ public class RustGameTests {
         add("drum_bucket_mode", RustGameTests::drumBucketMode);
         add("recolour_keeps_contents", RustGameTests::recolourKeepsContents);
         add("paintbrush", RustGameTests::paintbrush);
-        if (ModList.get().isLoaded("slagworks")) {
+        for (String industry : new String[] {"Create", "Slagworks"}) {
+            if (!ModList.get().isLoaded(industry.toLowerCase(java.util.Locale.ROOT))) continue;
             try {
-                Class.forName("com.kragnoth.rustandrebar.gametest.SlagworksGameTests").getMethod("add").invoke(null);
+                Class.forName("com.kragnoth.rustandrebar.gametest." + industry + "GameTests").getMethod("add").invoke(null);
             } catch (ReflectiveOperationException e) {
                 throw new IllegalStateException(e);
             }
@@ -152,12 +153,25 @@ public class RustGameTests {
         JsonArray conditions = json.getAsJsonObject().getAsJsonArray("neoforge:conditions");
         if (conditions != null) {
             for (JsonElement c : conditions) {
-                if (!ModList.get().isLoaded(c.getAsJsonObject().get("modid").getAsString())) {
+                if (!conditionHolds(c.getAsJsonObject())) {
                     return false;
                 }
             }
         }
         return true;
+    }
+
+    /** The two kinds our data uses: a mod being there, and any of several being true. */
+    private static boolean conditionHolds(com.google.gson.JsonObject condition) {
+        if (condition.get("type").getAsString().equals("neoforge:or")) {
+            for (JsonElement c : condition.getAsJsonArray("values")) {
+                if (conditionHolds(c.getAsJsonObject())) {
+                    return true;
+                }
+            }
+            return false;
+        }
+        return ModList.get().isLoaded(condition.get("modid").getAsString());
     }
 
     static ItemStack drum(int water) {

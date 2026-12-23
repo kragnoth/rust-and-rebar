@@ -4,9 +4,9 @@ A small NeoForge decoration mod for Minecraft 26.1.2, by Kragnoth: rusted indust
 
 **Status: beta.**
 
-With Slagworks installed, every block here except the steel door can be picked up with Slagworks' wrench (sneak-right-click; tag `slagworks:wrench_pickup`).
+With Create or Slagworks installed, every block here except the steel door can be picked up with that mod's wrench (sneak-right-click; tags `create:wrench_pickup` and `slagworks:wrench_pickup`).
 
-**Installing:** Rust & Rebar adds blocks and items, so it goes on both the server and every client, at the same version. With Slagworks, the same goes for Slagworks: the Slagworks blocks only exist when Slagworks is installed, so a client and server must agree on having it (Slagworks needs that anyway).
+**Installing:** Rust & Rebar adds blocks and items, so it goes on both the server and every client, at the same version. The pipes and pumps only exist when Create or Slagworks is installed, so a client and server must agree on having it (both mods need that anyway).
 
 | Block | Notes |
 |---|---|
@@ -30,7 +30,7 @@ With Slagworks installed, every block here except the steel door can be picked u
 | Rebar Floor | A 2-pixel rebar grid plate. |
 | Rebar Bundle | Pillar of tied rods (rotates like a log). |
 | Rebar-Cracked Concrete (+ stairs, slab, wall) | Weathered concrete. Blocks break open on a random 0-3 faces (a hole three pixels deep with rusty rods across it). Slabs, straight stairs and walls break the same way, and their tops can end in snapped-off rebar: stubs out of slab tops, stair treads, wall posts and wall tops. |
-| Rusted Girder | A riveted I-beam (12-wide flanges, slim web) that places like a log: upright it's a column, laid flat the flanges sit top and bottom like a beam carrying a floor. Runs of girders share one seamless texture. Right-click a face with a wrench (Slagworks', or anything tagged `c:tools/wrench`) to turn it a quarter turn about that face: click its end to roll it (web upright or flat), a side to swing it onto another axis. A lying girder frames into what its ends meet: another girder's web (both flanges cut back, bolted clip plates), an upright girder column's web (slides in between its flanges) or a column's flange (bolted end plate). |
+| Rusted Girder | A riveted I-beam (12-wide flanges, slim web) that places like a log: upright it's a column, laid flat the flanges sit top and bottom like a beam carrying a floor. Runs of girders share one seamless texture. Right-click a face with a wrench (Create's, Slagworks', or anything tagged `c:tools/wrench`) to turn it a quarter turn about that face: click its end to roll it (web upright or flat), a side to swing it onto another axis. A lying girder frames into what its ends meet: another girder's web (both flanges cut back, bolted clip plates), an upright girder column's web (slides in between its flanges) or a column's flange (bolted end plate). |
 | Rusted Beam | A smaller I-beam (6-wide flanges, 10 deep) for floor beams and joists. Lying down it's top-flush like a girder (placed against the lower half of a block, or a wrench click, makes it bottom-flush). Where its end meets the web of a girder, an upright column or another beam running across, it reaches in to the web, its flanges cut back clear of the other piece's, held on with bolted clip plates. |
 | Girder Base Plate | The foot of a girder column: a chamfered concrete plinth, a steel base plate held down by four anchor bolts (washer, nut, thread end) and the girder rising out of it, carrying straight on into an upright girder above. It turns to match a girder set on top; a wrench turns it too. |
 | Rusted Bracing | Angle-iron bracing in the middle plane of the block, where girder webs are: an X of two angles back to back on a bolted centre gusset, with gusset plates in the corners, or a single diagonal either way. Placed facing you (look steeply up or down to lay it flat as roof or floor bracing); a wrench steps it through cross, rising and falling, so a run of crosses makes lattice bracing and four singles make one big X across a 2x2 bay. |
@@ -81,7 +81,7 @@ With Slagworks installed, every block here except the steel door can be picked u
 | Rusted Truss | See-through braced frame. |
 | Salvaged Steel Planks | Strips of mismatched scrap plate riveted together: rusted steel, faded olive drum paint, a scrap of hazard stripe, galvanised grey. |
 | Salvaged Steel Block | A welded box-section post (places like a log). |
-| Rusted Casing | Riveted plating in a flush, riveted angle-iron frame with connected textures like Create's casings: the frame only runs along edges with no casing beyond them, so a wall or a block of casings reads as one big framed panel over the seamless riveted sheet. A building block in its own right; with Slagworks installed it is also a casing (see below). |
+| Rusted Casing | Riveted plating in a flush, riveted angle-iron frame with connected textures like Create's casings: the frame only runs along edges with no casing beyond them, so a wall or a block of casings reads as one big framed panel over the seamless riveted sheet. A building block in its own right; with Create or Slagworks installed it is also a casing (see below). |
 
 ## Paint
 These take paint: rusted and riveted plating (blocks, stairs, slabs, walls), corrugated rusted metal (block, stairs, slab) and the corrugated sheet, tread plate (block, stairs, slab), the rusted grate (block, stairs, slab) and catwalk, rusted casing (the plate is painted; its angle-iron frame stays bare steel), the rusted railing and both guardrails, and the framing and pipework: girders, beams, purlins, bracing, the girder base plate (its steel; the concrete plinth stays bare), rusted pipes and pipe valves. Real plants paint columns safety yellow where forklifts run and colour-code pipes by what's in them (in the US: green water, yellow flammable gas, red fire water, blue compressed air, orange toxic, brown combustible), so there's plenty to copy. On tread plate the tops of the raised lentils stay bare, worn back to bright steel by boots. Make a **Paintbrush** (a brush and a stick), craft it with any dye to load it, and right-click one of those blocks to paint it. The paint goes on over the steel, already old: sun-faded in patches, chipped back to red-oxide primer round the edges of every rust patch, with rust run down over it in streaks, and where the steel has rusted through, the rust still shows. A clean brush (a new one, or one rinsed by crafting it with a water bucket, which gives the bucket back) scrubs the paint off again.
@@ -98,11 +98,12 @@ other mod needed). Each face shows the piece of it that matches its place in the
 weathered surface: plate seams, rust patches, drips and cracks run across block edges. Stairs, slabs, walls and the
 corrugated sheet line up with full blocks too. Purely visual; works with Embeddium.
 
-## With Slagworks: rusted fluid pipes and pump
-On 26.1.2 these are built on Slagworks, Kragnoth's industry mod based on Create's code. On 1.21.1 they are built on Create
-itself (Rust & Rebar 3.6.2 and earlier), with the same names and ids.
+## With Create or Slagworks: rusted fluid pipes and pump
+The same jar works with either mod: **Create** for 26.1.2 (Creating Minimalism, Kragnoth's port, 6.0.11 or later) or
+**Slagworks**, Kragnoth's industry mod based on Create's code. Names, ids and looks are the same with both, and the same as
+on 1.21.1. With both installed the blocks are Create's. Below, "Slagworks" means whichever of the two you have.
 
-With Slagworks installed, Rust & Rebar adds five more blocks, and Rusted Casing works as a casing. They are real Slagworks fluid blocks (Slagworks' own
+With one of them installed, Rust & Rebar adds five more blocks, and Rusted Casing works as a casing. They are real Slagworks fluid blocks (Slagworks' own
 pipe and pump code and block entities underneath), so they carry fluid, join Slagworks' copper pipes, tanks, drains and
 machines, show up on the goggles and take stress like Slagworks'; only the look is Rust & Rebar's. Without Slagworks they
 simply don't exist.
@@ -121,8 +122,8 @@ side band, shafts and the shaft ends on cogs work the same, and a wrench takes t
 sight-glass pipes take it too, as an alternative to weathered concrete. Encased blocks join the casing frame of the
 casings around them.
 
-Recipes: rusted plating in the stonecutter makes 4 rusted fluid pipes; a Slagworks cogwheel plus a rusted fluid pipe makes
-the pump; a Slagworks shaft, a rusted fluid pipe and rusted plating make the inline pump.
+Recipes: rusted plating in the stonecutter makes 4 rusted fluid pipes; a cogwheel plus a rusted fluid pipe makes
+the pump; a shaft, a rusted fluid pipe and rusted plating make the inline pump.
 
 Colours are muted and dark (weathered grey steel, brown rust, worn concrete) to sit well next to packs like Excalibur.
 
@@ -151,13 +152,17 @@ All need a pickaxe.
 
 ## Building
 Needs Java 25 (Gradle fetches it). `./gradlew build` works from this repo alone, but the pipes, pumps and encased shafts
-compile against Slagworks, which isn't on any Maven: build its jar in a checkout beside this one (`../slagworks`), or
-point at one with `-Pslagworks_jar=<path>`. The jar is never shipped. **Without it the build warns and leaves those blocks
-out**, so check for that warning before releasing.
+compile against Create (Creating Minimalism) and Slagworks, which aren't on any Maven: build their jars in checkouts beside
+this one (`../creating-minamalism`, `../slagworks`), or point at them with `-Pcreate_jar=<path>` and `-Pslagworks_jar=<path>`.
+The jars are never shipped. **Without one, the build warns and leaves the blocks for that mod out**, so check for that
+warning before releasing.
+
+Only `compat/slagworks` is written by hand. The build makes `compat/create` from it by swapping the package and names
+(`createCompat` in `build.gradle`), so fix things in `compat/slagworks` and both follow.
 
 `./gradlew runGameTestServer` runs the tests in `src/gametest` on a headless server: recipes and loot load, tanks go up and
-come down, drums keep their fluid, painting, and with Slagworks the pipes and pump. It can't see models: watch the client
-log for "Unable to bake model" after changing those.
+come down, drums keep their fluid, painting, and the pipes and pump. Run it with `-Pindustry=create`, `slagworks` (the default) and `none`. It can't see models:
+`tools/visual_test.sh create` (or `slagworks`) photographs the pipes, pumps and encased parts in a hidden client.
 
 ### Version numbers
 `./gradlew build` names the jar `rustandrebar-<mod_version_base>.<n><mod_version_suffix>.jar` (for example

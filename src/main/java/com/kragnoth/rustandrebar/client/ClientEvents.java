@@ -23,7 +23,7 @@ import net.neoforged.neoforge.client.event.RegisterItemModelsEvent;
 /** Client side of Rust & Rebar: the big-texture model wrapper and the connected frames (casing, shipping containers). */
 @Mod(value = RustAndRebar.MODID, dist = Dist.CLIENT)
 public final class ClientEvents {
-    /** Blocks drawn with the connected casing frame (Slagworks compat adds its encased blocks). */
+    /** Blocks drawn with the connected casing frame (the Create and Slagworks compat adds its encased blocks). */
     public static final Set<String> CASING_BLOCKS = new HashSet<>(Set.of("rusted_casing"));
 
     public ClientEvents(IEventBus modBus) {
@@ -32,7 +32,7 @@ public final class ClientEvents {
         modBus.addListener(ClientEvents::itemColours);
         modBus.addListener(ClientEvents::itemModels);
         net.neoforged.neoforge.common.NeoForge.EVENT_BUS.addListener(ClientEvents::paintTooltip);
-        RustAndRebar.compat("com.kragnoth.rustandrebar.compat.slagworks.client.SlagworksClient", modBus);
+        RustAndRebar.compat("compat.slagworks.client.SlagworksClient", "compat.create.client.CreateClient", modBus);
     }
 
     /** Paintable blocks: their paint layer (tint index 0) takes the colour of their {@link Paint}. */

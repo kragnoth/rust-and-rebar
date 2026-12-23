@@ -1,0 +1,18 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "create:cogwheel",
+    "rustandrebar:rusted_fluid_pipe"
+  ],
+  "result": {
+    "id": "rustandrebar:rusted_mechanical_pump",
+    "count": 1
+  }
+}

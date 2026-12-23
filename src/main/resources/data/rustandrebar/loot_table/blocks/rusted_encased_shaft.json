@@ -1,8 +1,17 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:mod_loaded",
-      "modid": "slagworks"
+      "type": "neoforge:or",
+      "values": [
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "create"
+        },
+        {
+          "type": "neoforge:mod_loaded",
+          "modid": "slagworks"
+        }
+      ]
     }
   ],
   "type": "minecraft:block",
@@ -11,8 +20,9 @@
       "rolls": 1,
       "entries": [
         {
-          "type": "minecraft:item",
-          "name": "slagworks:shaft"
+          "type": "minecraft:tag",
+          "name": "rustandrebar:encased/shaft",
+          "expand": true
         }
       ],
       "conditions": [

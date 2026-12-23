@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "create:shaft",
+      "required": false
+    },
+    {
+      "id": "slagworks:shaft",
+      "required": false
+    }
+  ]
+}

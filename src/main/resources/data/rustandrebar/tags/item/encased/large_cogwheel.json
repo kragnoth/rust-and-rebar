@@ -1,0 +1,12 @@
+{
+  "values": [
+    {
+      "id": "create:large_cogwheel",
+      "required": false
+    },
+    {
+      "id": "slagworks:large_cogwheel",
+      "required": false
+    }
+  ]
+}
