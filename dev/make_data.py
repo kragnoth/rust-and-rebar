@@ -2900,7 +2900,7 @@ w(D + 'recipe/amber_beacon.json', {'type': 'minecraft:crafting_shapeless', 'cate
     'result': {'id': f'{NS}:amber_beacon', 'count': 1}})
 # 2.15: props
 shaped('gas_cylinders', ['N', 'P', 'P'], {'N': 'minecraft:iron_nugget', 'P': P}, f'{NS}:gas_cylinders', 1)
-shaped('wooden_pallet', ['SSS', 'P P'], {'S': '#minecraft:wooden_slabs', 'P': '#minecraft:planks'}, f'{NS}:wooden_pallet', 2)
+shaped('wooden_pallet', ['P P', 'SSS'], {'S': '#minecraft:wooden_slabs', 'P': '#minecraft:planks'}, f'{NS}:wooden_pallet', 2)
 w(D + 'recipe/oil_puddle.json', {'type': 'minecraft:crafting_shapeless', 'category': 'building',
     'ingredients': [{'item': 'minecraft:ink_sac'}, {'tag': 'minecraft:coals'}], 'result': {'id': f'{NS}:oil_puddle', 'count': 4}})
 for sg, extra in (('sign_high_voltage', ['yellow_dye', 'black_dye']), ('sign_flammable', ['red_dye', 'flint']),
