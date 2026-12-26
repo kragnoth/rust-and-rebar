@@ -49,14 +49,14 @@ neoForge {
         gameTestServer {
             type = 'gameTestServer'
             sourceSet = sourceSets.gametest
-            gameDirectory = file("run/gametest-" + providers.gradleProperty('industry').getOrElse('slagworks'))
+            gameDirectory = file("run/gametest-" + providers.gradleProperty('industry').getOrElse('create'))
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
         }
         // Pictures of the pipes and pumps from a hidden client (tools/visual_test.sh)
         shots {
             client()
             sourceSet = sourceSets.gametest
-            gameDirectory = file("run/shots-" + providers.gradleProperty('industry').getOrElse('slagworks'))
+            gameDirectory = file("run/shots-" + providers.gradleProperty('industry').getOrElse('create'))
             systemProperty 'rustandrebar.shots', 'true'
             jvmArgument '-Xmx2G'
             programArguments.addAll '--width', '1280', '--height', '720'
@@ -75,18 +75,24 @@ neoForge {
     }
 }
 
-// Create (Creating Minimalism, Kragnoth's 26.1.2 port) and Slagworks (built on its code) are both optional: the rusted fluid
+// Create (create-reforged, Kragnoth's 26.1.2 port) and Slagworks (built on its code) are both optional: the rusted fluid
 // pipe, pumps and friends are only registered when one of them is installed. Neither is published anywhere, so they compile
 // against jars built from checkouts beside this one (gradle.properties, or -Pcreate_jar= / -Pslagworks_jar=<path>).
 // compileOnly: never shipped. Without a jar the mod still builds, minus the classes for that mod.
-// Dev runs load one of the two: -Pindustry=slagworks (default), create or none.
+// create_jar may also be a folder: the newest Create jar in it is used.
+// Dev runs load one of the two: -Pindustry=create (default), slagworks or none. Slagworks' classes are only built with
+// -Pindustry=slagworks, and need a Slagworks with PipeAttachmentModel and PipeModelData, which 0.1.0 doesn't have.
+def industry = providers.gradleProperty('industry').getOrElse('create')
 def slagworksJar = file(project.slagworks_jar)
 def createJar = file(project.create_jar)
-def withSlagworks = slagworksJar.isFile()
+if (createJar.isDirectory()) {
+    def jars = createJar.listFiles().findAll { it.name ==~ /create-.*\.jar/ && !(it.name =~ /-(sources|javadoc|slim)\.jar$/) }
+    if (jars) createJar = jars.max { it.lastModified() }
+}
+def withSlagworks = industry == 'slagworks' && slagworksJar.isFile()
 def withCreate = createJar.isFile()
-def industry = providers.gradleProperty('industry').getOrElse('slagworks')
 if (!withSlagworks) {
-    logger.warn("No Slagworks jar at ${slagworksJar}: building without the Slagworks pipes, pumps and encased shafts.")
+    if (industry == 'slagworks') logger.warn("No Slagworks jar at ${slagworksJar}: building without the Slagworks pipes, pumps and encased shafts.")
     sourceSets.main.java.exclude 'com/kragnoth/rustandrebar/compat/slagworks/**'
     sourceSets.gametest.java.exclude '**/SlagworksGameTests.java'
 }

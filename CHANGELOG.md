@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased: Pipes built on Create's own
+- Needs the current Create for 26.1.2 (create-reforged); with older builds the game stops at startup. Existing worlds are fine:
+  the blocks, their states and saved data are the same.
+- The rusted pipes, sight-glass pipes, encased pipes and pumps are now part of the world's mesh, flanges, junction boxes and
+  brackets included, instead of being drawn every frame. The pumps' turning parts use Flywheel.
+- Taking a bracket off a rusted pipe connects it to the pipes beside it again.
+- The schematicannon asks for a rusted pipe, not a copper one, for sight-glass and encased pipes.
+- Wrenching a pipe with fluid moving in it into a sight glass gives Create's advancement for it.
+- Pipes no longer count as solid blocks and encased pipes no longer carry redstone, as Create's don't.
+- The pumps' items show their stress in the tooltip.
+- Slagworks is no longer in the normal build (`-Pindustry=slagworks`).
+
 ## 3.6.2.10-beta+mc26.1.2: Structures and the pallet recipe
 - Bracing, purlins and fluorescent battens turn and mirror correctly when a structure or schematic holding them is placed
   turned or mirrored; diagonals and open sides used to end up the wrong way round.
