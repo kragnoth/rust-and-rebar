@@ -5,6 +5,7 @@ Stairs/slab/wall/bars blockstates follow vanilla's own layouts (oak_stairs, cobb
 Big textures: plating, corrugated metal, grates and concrete use 128 px sheets (see make_textures.py); the mod's
 TiledModel maps them onto faces by world position, so the models here just reference them like any texture.
 (The variant helpers still handle name, name_1.. textures if a texture ever gets separate looks again.)"""
+import copy
 import json
 import math
 import os
@@ -13,11 +14,43 @@ NS = 'rustandrebar'
 R = 'src/main/resources/'
 A = R + f'assets/{NS}/'
 D = R + f'data/{NS}/'
-MC = '/home/claude/src_mc/minecraft_decompiled/assets/minecraft/blockstates/'  # vanilla layouts to copy
+# vanilla layouts to copy: the unpacked Minecraft client jar (set MC_ASSETS to its assets/minecraft)
+MC = os.environ.get('MC_ASSETS', '/home/claude/src_mc/minecraft_decompiled/assets/minecraft').rstrip('/') + '/blockstates/'
 VARIANTS = 4
 
 
+def default_uv(d, a, b):
+    """The game's own UV for a face without one (BlockElement.uvsByFace)."""
+    return {'down': [a[0], 16 - b[2], b[0], 16 - a[2]], 'up': [a[0], a[2], b[0], b[2]],
+            'north': [16 - b[0], 16 - b[1], 16 - a[0], 16 - a[1]], 'south': [a[0], 16 - b[1], b[0], 16 - a[1]],
+            'west': [a[2], 16 - b[1], b[2], 16 - a[1]], 'east': [16 - b[2], 16 - b[1], 16 - a[2], 16 - a[1]]}[d]
+
+
+def on_sprite(uv):
+    """UVs moved by whole blocks to lie on the texture, and cut off at its edge if they are longer than it."""
+    out = list(uv)
+    for i in (0, 1):
+        shift = 16 * math.floor((uv[i] + uv[i + 2]) / 32)
+        out[i], out[i + 2] = (round(min(16, max(0, uv[j] - shift)), 4) for j in (i, i + 2))
+    return out
+
+
+def fit_uvs(model):
+    """A face whose UVs leave its texture, as they do by default on parts reaching out of their block (beam ends, proud
+    rivets), draws whatever lies next to it in the atlas. For the big sheets it's all the same: TiledModel works theirs
+    out from the world."""
+    model = copy.deepcopy(model)
+    for e in model.get('elements', []):
+        for d, f in e['faces'].items():
+            uv = f.get('uv') or default_uv(d, e['from'], e['to'])
+            if min(uv) < 0 or max(uv) > 16:
+                f['uv'] = on_sprite(uv)
+    return model
+
+
 def w(path, obj):
+    if '/models/' in path:
+        obj = fit_uvs(obj)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w') as f:
         f.write(json.dumps(obj, indent=2) + '\n')
@@ -2546,7 +2579,7 @@ lang.update({
 # with <texture>_paint (make_paint_layers.py) on tint index 0, which Paint.java colours, and <texture>_wear over that
 # (primer chips and rust stains, untinted). The blockstate becomes
 # multipart: the usual model always, the paint model too whenever paint isn't none.
-VANILLA_MODELS = '/home/claude/src_mc/minecraft_decompiled/assets/minecraft/models/'
+VANILLA_MODELS = MC.replace('blockstates', 'models')
 PAINTS = ['white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray', 'light_gray', 'cyan', 'purple',
           'blue', 'brown', 'green', 'red', 'black']
 PAINTED_TEXTURES = {tex(t) for t in ['rusted_plating', 'riveted_rusted_plating', 'corrugated_rusted_metal', 'corrugated_sheet',

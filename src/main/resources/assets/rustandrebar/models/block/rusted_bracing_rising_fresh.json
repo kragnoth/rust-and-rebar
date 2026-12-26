@@ -31,10 +31,22 @@
       "faces": {
         "north": {
           "texture": "#rusted_girder",
+          "uv": [
+            0,
+            7,
+            16,
+            9
+          ],
           "tintindex": 0
         },
         "south": {
           "texture": "#rusted_girder",
+          "uv": [
+            0,
+            7,
+            16,
+            9
+          ],
           "tintindex": 0
         },
         "east": {
@@ -47,10 +59,22 @@
         },
         "up": {
           "texture": "#rusted_girder",
+          "uv": [
+            0,
+            6.5,
+            16,
+            7.25
+          ],
           "tintindex": 0
         },
         "down": {
           "texture": "#rusted_girder",
+          "uv": [
+            0,
+            8.75,
+            16,
+            9.5
+          ],
           "tintindex": 0
         }
       }
@@ -78,10 +102,22 @@
       "faces": {
         "north": {
           "texture": "#rusted_girder",
+          "uv": [
+            0,
+            8.25,
+            16,
+            9
+          ],
           "tintindex": 0
         },
         "south": {
           "texture": "#rusted_girder",
+          "uv": [
+            0,
+            8.25,
+            16,
+            9
+          ],
           "tintindex": 0
         },
         "east": {
@@ -94,10 +130,22 @@
         },
         "up": {
           "texture": "#rusted_girder",
+          "uv": [
+            0,
+            5,
+            16,
+            7.25
+          ],
           "tintindex": 0
         },
         "down": {
           "texture": "#rusted_girder",
+          "uv": [
+            0,
+            8.75,
+            16,
+            11
+          ],
           "tintindex": 0
         }
       }

@@ -49,19 +49,43 @@
         },
         "north": {
           "texture": "#pt",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            15.5,
+            5,
+            16,
+            11
+          ]
         },
         "south": {
           "texture": "#pt",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0,
+            5,
+            0.5,
+            11
+          ]
         },
         "down": {
           "texture": "#pt",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0,
+            5,
+            0.5,
+            12
+          ]
         },
         "up": {
           "texture": "#pt",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0,
+            4,
+            0.5,
+            11
+          ]
         }
       }
     },
@@ -83,19 +107,43 @@
         },
         "north": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            15.25,
+            9.75,
+            15.5,
+            10.5
+          ]
         },
         "south": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0.5,
+            9.75,
+            0.75,
+            10.5
+          ]
         },
         "down": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0.5,
+            10.75,
+            0.75,
+            11.5
+          ]
         },
         "up": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0.5,
+            4.5,
+            0.75,
+            5.25
+          ]
         }
       }
     },
@@ -117,19 +165,43 @@
         },
         "north": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            15.25,
+            5.5,
+            15.5,
+            6.25
+          ]
         },
         "south": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0.5,
+            5.5,
+            0.75,
+            6.25
+          ]
         },
         "down": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0.5,
+            10.75,
+            0.75,
+            11.5
+          ]
         },
         "up": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0.5,
+            4.5,
+            0.75,
+            5.25
+          ]
         }
       }
     },
@@ -151,19 +223,43 @@
         },
         "north": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            15.25,
+            9.75,
+            15.5,
+            10.5
+          ]
         },
         "south": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0.5,
+            9.75,
+            0.75,
+            10.5
+          ]
         },
         "down": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0.5,
+            5.5,
+            0.75,
+            6.25
+          ]
         },
         "up": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0.5,
+            9.75,
+            0.75,
+            10.5
+          ]
         }
       }
     },
@@ -185,19 +281,43 @@
         },
         "north": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            15.25,
+            5.5,
+            15.5,
+            6.25
+          ]
         },
         "south": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0.5,
+            5.5,
+            0.75,
+            6.25
+          ]
         },
         "down": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0.5,
+            5.5,
+            0.75,
+            6.25
+          ]
         },
         "up": {
           "texture": "#rv",
-          "cullface": "east"
+          "cullface": "east",
+          "uv": [
+            0.5,
+            9.75,
+            0.75,
+            10.5
+          ]
         }
       }
     },

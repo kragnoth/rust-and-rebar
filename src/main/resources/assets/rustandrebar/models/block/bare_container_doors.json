@@ -65,10 +65,22 @@
           "texture": "#g"
         },
         "west": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            14.75,
+            0,
+            16,
+            16
+          ]
         },
         "east": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            0,
+            0,
+            1.25,
+            16
+          ]
         }
       }
     },
@@ -88,16 +100,40 @@
           "texture": "#g"
         },
         "west": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            14.5,
+            11,
+            16,
+            12
+          ]
         },
         "east": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            0,
+            11,
+            1.5,
+            12
+          ]
         },
         "down": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            3.5,
+            0,
+            5.75,
+            1.5
+          ]
         },
         "up": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            3.5,
+            14.5,
+            5.75,
+            16
+          ]
         }
       }
     },
@@ -117,16 +153,40 @@
           "texture": "#g"
         },
         "west": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            14.5,
+            3,
+            16,
+            4
+          ]
         },
         "east": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            0,
+            3,
+            1.5,
+            4
+          ]
         },
         "down": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            3.5,
+            0,
+            5.75,
+            1.5
+          ]
         },
         "up": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            3.5,
+            14.5,
+            5.75,
+            16
+          ]
         }
       }
     },
@@ -146,10 +206,22 @@
           "texture": "#g"
         },
         "west": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            14.75,
+            0,
+            16,
+            16
+          ]
         },
         "east": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            0,
+            0,
+            1.25,
+            16
+          ]
         }
       }
     },
@@ -169,16 +241,40 @@
           "texture": "#g"
         },
         "west": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            14.5,
+            11,
+            16,
+            12
+          ]
         },
         "east": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            0,
+            11,
+            1.5,
+            12
+          ]
         },
         "down": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            9.5,
+            0,
+            11.75,
+            1.5
+          ]
         },
         "up": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            9.5,
+            14.5,
+            11.75,
+            16
+          ]
         }
       }
     },
@@ -198,16 +294,40 @@
           "texture": "#g"
         },
         "west": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            14.5,
+            3,
+            16,
+            4
+          ]
         },
         "east": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            0,
+            3,
+            1.5,
+            4
+          ]
         },
         "down": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            9.5,
+            0,
+            11.75,
+            1.5
+          ]
         },
         "up": {
-          "texture": "#g"
+          "texture": "#g",
+          "uv": [
+            9.5,
+            14.5,
+            11.75,
+            16
+          ]
         }
       }
     },
