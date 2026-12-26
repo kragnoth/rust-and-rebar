@@ -15,6 +15,7 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Mirror;
 import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
@@ -96,6 +97,13 @@ public class PurlinBlock extends Block {
             out = out.cycle(FLIPPED);
         }
         return out;
+    }
+
+    @Override
+    protected BlockState mirror(BlockState state, Mirror mirror) {
+        // the open side is north or south along x, east or west along z
+        boolean flip = mirror == (state.getValue(AXIS) == Direction.Axis.X ? Mirror.LEFT_RIGHT : Mirror.FRONT_BACK);
+        return flip ? state.cycle(FLIPPED) : state;
     }
 
     @Override

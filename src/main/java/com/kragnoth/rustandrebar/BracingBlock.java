@@ -14,6 +14,7 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Mirror;
 import net.minecraft.world.level.block.Rotation;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
@@ -92,10 +93,36 @@ public class BracingBlock extends Block {
     protected BlockState rotate(BlockState state, Rotation rotation) {
         Direction.Axis axis = state.getValue(AXIS);
         boolean quarter = rotation == Rotation.CLOCKWISE_90 || rotation == Rotation.COUNTERCLOCKWISE_90;
-        if (quarter && axis != Direction.Axis.Y) {
-            return state.setValue(AXIS, axis == Direction.Axis.X ? Direction.Axis.Z : Direction.Axis.X);
-        }
-        return state;
+        BlockState out = quarter && axis != Direction.Axis.Y
+                ? state.setValue(AXIS, axis == Direction.Axis.X ? Direction.Axis.Z : Direction.Axis.X) : state;
+        // rising climbs to the east (facing z) or south (facing x), and flat runs from south-west to north-east (see the
+        // model): whether it still does depends on the turn
+        boolean flip = switch (rotation) {
+            case NONE -> false;
+            case CLOCKWISE_90 -> axis != Direction.Axis.Z;
+            case COUNTERCLOCKWISE_90 -> axis != Direction.Axis.X;
+            case CLOCKWISE_180 -> axis != Direction.Axis.Y;
+        };
+        return flip ? otherDiagonal(out) : out;
+    }
+
+    @Override
+    protected BlockState mirror(BlockState state, Mirror mirror) {
+        Direction.Axis axis = state.getValue(AXIS);
+        boolean flip = switch (mirror) {
+            case NONE -> false;
+            case LEFT_RIGHT -> axis != Direction.Axis.Z; // north and south change places
+            case FRONT_BACK -> axis != Direction.Axis.X; // east and west do
+        };
+        return flip ? otherDiagonal(state) : state;
+    }
+
+    private static BlockState otherDiagonal(BlockState state) {
+        return switch (state.getValue(BRACE)) {
+            case CROSS -> state;
+            case RISING -> state.setValue(BRACE, Brace.FALLING);
+            case FALLING -> state.setValue(BRACE, Brace.RISING);
+        };
     }
 
     @Override
