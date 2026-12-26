@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 3.6.2.4-beta+mc1.21.1: Fixes from 26.1.2
+- The version now ends in the Minecraft version it's for (`+mc1.21.1`), in the jar's name and in the mod list.
+- Wooden Pallet: 2 planks on top and 3 slabs along the bottom (it was the other way up), so it no longer clashes with
+  Thaumaturge's wooden table. Still makes 2.
+
 Fixes brought back from the Minecraft 26.1.2 version:
 - Bracing, purlins and tube lights turn and mirror correctly when a structure or schematic holding them is placed turned
   or mirrored: diagonals keep leaning, and open sides keep facing, the way they were built.

@@ -151,8 +151,8 @@ The build compiles against a Create jar in `libs/` (any Create 6 for 1.21.1, e.g
 never ships it. Ponder, Flywheel and Registrate are unpacked from inside that jar automatically.
 
 ### Version numbers
-`./gradlew build` names the jar `rustandrebar-<mod_version_base>.<n><mod_version_suffix>.jar` (for example
-`rustandrebar-3.6.2.4-beta.jar`) and writes the same version into `neoforge.mods.toml`. `n` is read from
+`./gradlew build` names the jar `rustandrebar-<mod_version_base>.<n><mod_version_suffix>+mc<minecraft_version>.jar` (for example
+`rustandrebar-3.6.2.4-beta+mc1.21.1.jar`) and writes the same version into `neoforge.mods.toml`. `n` is read from
 `build_number.txt` (the number of the last jar built, plus one), and after the jar is made the file is updated, so every
 build gets the next number. Commit `build_number.txt` with the code. For a new release, raise `mod_version_base` in
 `gradle.properties` and put `0` in `build_number.txt`. A build that fails before the jar is made doesn't use up a number.
