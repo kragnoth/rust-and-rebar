@@ -1,6 +1,7 @@
 # Changelog
 
-## Unreleased: Minecraft 26.1.2
+## 3.6.2.8-beta+mc26.1.2: Minecraft 26.1.2
+- The version now ends in the Minecraft version it's for (`+mc26.1.2`), in the jar's name and in the mod list.
 - Ported from Minecraft 1.21.1 to 26.1.2 (NeoForge 26.1.2.130, Java 25). Every block and item is there under the same id.
 - The optional pipes, pumps and encased shafts and cogwheels work with **Create** for 26.1.2 (Creating Minimalism, 6.0.11 or
   later) and with **Slagworks**, from the same jar. The tar drum's bucket-of-tar recipe takes Slagworks' tar, as Tarbound is part of it.
