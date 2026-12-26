@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.6.2.10-beta+mc26.1.2: Structures and the pallet recipe
+- Bracing, purlins and fluorescent battens turn and mirror correctly when a structure or schematic holding them is placed
+  turned or mirrored; diagonals and open sides used to end up the wrong way round.
+- Wooden Pallet: 2 planks on top and 3 slabs along the bottom (it was the other way up), so it no longer clashes with
+  Thaumaturge's wooden table. Still makes 2.
+
 ## 3.6.2.8-beta+mc26.1.2: Minecraft 26.1.2
 - The version now ends in the Minecraft version it's for (`+mc26.1.2`), in the jar's name and in the mod list.
 - Ported from Minecraft 1.21.1 to 26.1.2 (NeoForge 26.1.2.130, Java 25). Every block and item is there under the same id.

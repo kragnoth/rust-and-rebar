@@ -1,9 +1,9 @@
-# CurseForge release sheet: 3.6.2.8-beta+mc26.1.2
+# CurseForge release sheet: 3.6.2.10-beta+mc26.1.2
 
 | Field | Value |
 |---|---|
-| File | `build/libs/rustandrebar-3.6.2.8-beta+mc26.1.2.jar` |
-| Display name | Rust & Rebar 3.6.2.8-beta (NeoForge 26.1.2) |
+| File | `build/libs/rustandrebar-3.6.2.10-beta+mc26.1.2.jar` |
+| Display name | Rust & Rebar 3.6.2.10-beta (NeoForge 26.1.2) |
 | Release type | Beta |
 | Game version | 26.1.2 only |
 | Mod loader | NeoForge |
@@ -43,8 +43,9 @@ Everything else works without them.
 
 ## File changelog
 
-- The version now ends in the Minecraft version it's for.
-- Ported from Minecraft 1.21.1 to 26.1.2 (NeoForge, Java 25). Every block and item keeps its id.
-- The optional pipes, pumps and encased parts work with Creating Minimalism and with Slagworks, from the same jar.
-- Rivets and other parts that reach out of their block now show their own texture.
-- Gone for now: salvaged steel as a water wheel material.
+- Bracing, purlins and fluorescent battens turn and mirror correctly in structures and schematics. Diagonals and open sides
+  used to end up the wrong way round.
+- Wooden Pallet: 2 planks on top, 3 slabs along the bottom (it was the other way up), so it no longer clashes with
+  Thaumaturge's wooden table. Still makes 2.
+
+Everything else is the same as 3.6.2.8.
