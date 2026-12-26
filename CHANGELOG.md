@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+Fixes brought back from the Minecraft 26.1.2 version:
+- Bracing, purlins and tube lights turn and mirror correctly when a structure or schematic holding them is placed turned
+  or mirrored: diagonals keep leaning, and open sides keep facing, the way they were built.
+- Rivets and other parts that reach out of their block now show their own texture; they used to pick up slivers of
+  whichever texture lay next to theirs.
+- The big seamless textures stay sharp and lined up very far from spawn.
+- New headless game test (`./gradlew runGameTestServer`).
+
 ## 3.6.2.3-beta: Guardrail posts
 - The Rusted Guardrail now has posts at the block edges only, no longer a third post in the middle. The Rusted Plating
   Guardrail is unchanged and still has it.

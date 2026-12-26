@@ -95,10 +95,14 @@ public class TiledModel extends BakedModelWrapper<BakedModel> {
         float cu = 0, cv = 0;
         float[] us = new float[4];
         float[] vs = new float[4];
+        // only where in the sheet the block is matters, and small numbers keep the arithmetic exact far from spawn
+        int bx = Math.floorMod(pos.getX(), tiles);
+        int by = Math.floorMod(pos.getY(), tiles);
+        int bz = Math.floorMod(pos.getZ(), tiles);
         for (int k = 0; k < 4; k++) {
-            float x = pos.getX() + Float.intBitsToFloat(v[k * STRIDE]);
-            float y = pos.getY() + Float.intBitsToFloat(v[k * STRIDE + 1]);
-            float z = pos.getZ() + Float.intBitsToFloat(v[k * STRIDE + 2]);
+            float x = bx + Float.intBitsToFloat(v[k * STRIDE]);
+            float y = by + Float.intBitsToFloat(v[k * STRIDE + 1]);
+            float z = bz + Float.intBitsToFloat(v[k * STRIDE + 2]);
             // across and down the face's plane ("down" is down the world on the sides). Chosen by axis, not by
             // which way the face points, so the inside of a see-through block shows the same pixel as the outside.
             switch (d.getAxis()) {
