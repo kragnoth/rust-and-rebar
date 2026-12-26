@@ -96,7 +96,7 @@ The colours are industrial paints rather than wool colours: safety yellow and or
 texture that covers 8x8 blocks (like OptiFine/Continuity "repeat" connected textures, but built into the mod, no
 other mod needed). Each face shows the piece of it that matches its place in the world, so a big wall reads as one
 weathered surface: plate seams, rust patches, drips and cracks run across block edges. Stairs, slabs, walls and the
-corrugated sheet line up with full blocks too. Purely visual; works with Embeddium.
+corrugated sheet line up with full blocks too. Purely visual.
 
 ## With Create or Slagworks: rusted fluid pipes and pump
 The same jar works with either mod: **Create** for 26.1.2 (Creating Minimalism, Kragnoth's port, 6.0.11 or later) or
@@ -165,8 +165,8 @@ come down, drums keep their fluid, painting, and the pipes and pump. Run it with
 `tools/visual_test.sh create` (or `slagworks`) photographs the pipes, pumps and encased parts in a hidden client.
 
 ### Version numbers
-`./gradlew build` names the jar `rustandrebar-<mod_version_base>.<n><mod_version_suffix>.jar` (for example
-`rustandrebar-3.6.2.4-beta.jar`) and writes the same version into `neoforge.mods.toml`. `n` is read from
+`./gradlew build` names the jar `rustandrebar-<mod_version_base>.<n><mod_version_suffix>+mc<minecraft_version>.jar` (for example
+`rustandrebar-3.6.2.8-beta+mc26.1.2.jar`) and writes the same version into `neoforge.mods.toml`. `n` is read from
 `build_number.txt` (the number of the last jar built, plus one), and after the jar is made the file is updated, so every
 build gets the next number. Commit `build_number.txt` with the code. For a new release, raise `mod_version_base` in
 `gradle.properties` and put `0` in `build_number.txt`. A build that fails before the jar is made doesn't use up a number.

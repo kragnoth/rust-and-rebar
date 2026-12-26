@@ -4,7 +4,7 @@ plugins {
     id 'net.neoforged.moddev' version '2.0.151'
 }
 
-// Version: <mod_version_base>.<build number><mod_version_suffix>. build_number.txt holds the number of the last jar
+// Version: <mod_version_base>.<build number><mod_version_suffix>+mc<minecraft_version>. build_number.txt holds the number of the last jar
 // built; this build uses the next one, and once the jar is made bumpBuildNumber writes it back, so every build of the
 // jar gets a new number. The file is read through a provider, so Gradle's configuration cache sees it change and
 // reconfigures instead of reusing a stale version.
@@ -12,7 +12,7 @@ def buildNumberFile = layout.projectDirectory.file('build_number.txt')
 def lastBuildNumber = providers.fileContents(buildNumberFile).asText
         .map { it.trim().isEmpty() ? 0 : (it.trim() as int) }.orElse(0).get()
 def thisBuildNumber = lastBuildNumber + 1
-def computedVersion = "${mod_version_base}.${thisBuildNumber}${mod_version_suffix}"
+def computedVersion = "${mod_version_base}.${thisBuildNumber}${mod_version_suffix}+mc${minecraft_version}"
 
 version = computedVersion
 group = mod_group_id
