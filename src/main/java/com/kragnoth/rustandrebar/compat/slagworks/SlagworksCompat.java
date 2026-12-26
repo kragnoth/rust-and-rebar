@@ -42,28 +42,28 @@ public final class SlagworksCompat {
 
     private static BlockBehaviour.Properties pipeProps() {
         return BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_ORANGE).sound(SoundType.COPPER).strength(1.5F, 6.0F)
-                .requiresCorrectToolForDrops().forceSolidOn().noOcclusion();
+                .requiresCorrectToolForDrops().noOcclusion();
     }
 
     public static final DeferredBlock<RustedFluidPipeBlock> PIPE = BLOCKS.registerBlock("rusted_fluid_pipe", RustedFluidPipeBlock::new,
-            SlagworksCompat::pipeProps);
+            () -> pipeProps().forceSolidOff());
     public static final DeferredBlock<RustedGlassPipeBlock> GLASS_PIPE = BLOCKS.registerBlock("rusted_glass_fluid_pipe", RustedGlassPipeBlock::new,
-            SlagworksCompat::pipeProps);
+            () -> pipeProps().forceSolidOff());
     public static final DeferredBlock<RustedEncasedPipeBlock> ENCASED_PIPE = BLOCKS.registerBlock("concrete_encased_fluid_pipe",
             p -> new RustedEncasedPipeBlock(p, () -> RustAndRebar.WEATHERED_CONCRETE.get()),
             () -> BlockBehaviour.Properties.of().mapColor(MapColor.STONE).sound(SoundType.STONE).strength(2.0F, 6.0F)
-                    .requiresCorrectToolForDrops().noOcclusion());
+                    .requiresCorrectToolForDrops().noOcclusion().isRedstoneConductor((state, level, pos) -> false));
     /** The same pipe run through a rusted casing instead (Rust & Rebar's casing block, a decorative block in its own right). */
     public static final DeferredBlock<RustedEncasedPipeBlock> CASING_ENCASED_PIPE = BLOCKS.registerBlock("rusted_casing_encased_fluid_pipe",
-            p -> new RustedEncasedPipeBlock(p, () -> RustAndRebar.RUSTED_CASING.get()), SlagworksCompat::casingProps);
+            p -> new RustedEncasedPipeBlock(p, () -> RustAndRebar.RUSTED_CASING.get()),
+            () -> casingProps().isRedstoneConductor((state, level, pos) -> false));
     public static final DeferredBlock<RustedPumpBlock> PUMP = BLOCKS.registerBlock("rusted_mechanical_pump", RustedPumpBlock::new,
             () -> pipeProps().pushReaction(PushReaction.NORMAL));
     public static final DeferredBlock<RustedInlinePumpBlock> INLINE_PUMP = BLOCKS.registerBlock("rusted_inline_pump", RustedInlinePumpBlock::new,
             () -> pipeProps().pushReaction(PushReaction.NORMAL));
 
-    // Slagworks' block entities under types of our own. Slagworks draws pipe flanges, drain collars and junctions from the
-    // block entity's renderer (Create had them in the block model), so sharing its types would put its copper ones on our
-    // pipes; ours have renderers that draw the rusted pieces instead (see client.RustedPipeParts).
+    // Slagworks' block entities under types of our own, with only the renderers our blocks need. The flanges, drain collars
+    // and junctions are in the block model (see client.RustedPipeModel).
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FluidPipeBlockEntity>> PIPE_BE = BLOCK_ENTITIES.register("rusted_fluid_pipe",
             () -> new BlockEntityType<>((pos, state) -> new FluidPipeBlockEntity(SlagworksCompat.PIPE_BE.get(), pos, state), PIPE.get()));
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<StraightPipeBlockEntity>> GLASS_PIPE_BE = BLOCK_ENTITIES.register("rusted_glass_fluid_pipe",

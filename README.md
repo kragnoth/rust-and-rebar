@@ -152,17 +152,26 @@ All need a pickaxe.
 
 ## Building
 Needs Java 25 (Gradle fetches it). `./gradlew build` works from this repo alone, but the pipes, pumps and encased shafts
-compile against Create (Creating Minimalism) and Slagworks, which aren't on any Maven: build their jars in checkouts beside
-this one (`../creating-minamalism`, `../slagworks`), or point at them with `-Pcreate_jar=<path>` and `-Pslagworks_jar=<path>`.
-The jars are never shipped. **Without one, the build warns and leaves the blocks for that mod out**, so check for that
-warning before releasing.
+compile against Create (create-reforged), which isn't on any Maven: build its jar and set `create_jar` in `gradle.properties` to
+it, or to the folder it's in (the newest Create jar there is used). For one build: `-Pcreate_jar=<path>`. The jar is never
+shipped. **Without it, the build warns and leaves the pipes, pumps and encased shafts out**, so check for that warning
+before releasing. It needs a Create whose `PipeAttachmentModel` has `addParts`.
+
+Slagworks' blocks are left out unless you build with `-Pindustry=slagworks` (and `-Pslagworks_jar=<path>`). They no longer compile
+against Slagworks 0.1.0, which has none of the pipe model classes the blocks now build on.
 
 Only `compat/slagworks` is written by hand. The build makes `compat/create` from it by swapping the package and names
-(`createCompat` in `build.gradle`), so fix things in `compat/slagworks` and both follow.
+(`createCompat` in `build.gradle`), so fix things in `compat/slagworks`.
+
+The pipes are Create's own classes with our blocks filled in: a pipe names its glass form (`getGlassPipe`), a glass pipe its
+plain form (`getRegularPipe`), and the encased forms are registered in `EncasingRegistry`. Placement, wrench, brackets,
+encasing, item costs and flow are all Create's. The rusted flanges, drain collars and junction boxes are added to the block
+model by `client.RustedPipeModel`; nothing about a pipe is drawn per frame but the fluid in a sight glass.
 
 `./gradlew runGameTestServer` runs the tests in `src/gametest` on a headless server: recipes and loot load, tanks go up and
-come down, drums keep their fluid, painting, and the pipes and pump. Run it with `-Pindustry=create`, `slagworks` (the default) and `none`. It can't see models:
-`tools/visual_test.sh create` (or `slagworks`) photographs the pipes, pumps and encased parts in a hidden client.
+come down, drums keep their fluid, painting, and the pipes and pump. Run it as it is (with Create) and with `-Pindustry=none`. It can't see models:
+`tools/visual_test.sh` photographs the pipes, pumps and encased parts in a hidden client, beside Create's own, then again after
+quitting and opening the world again.
 
 ### Version numbers
 `./gradlew build` names the jar `rustandrebar-<mod_version_base>.<n><mod_version_suffix>+mc<minecraft_version>.jar` (for example

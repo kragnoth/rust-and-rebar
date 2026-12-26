@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
-# Pictures of the pipes, pumps and encased parts from a hidden client. Usage: tools/visual_test.sh create|slagworks
+# Pictures of the pipes, pumps and encased parts from a hidden client. Usage: tools/visual_test.sh [create|slagworks] [gradle options]
 # Needs kwin_wayland. Pictures and log: run/shots-<which>.
 set -u
 cd "$(dirname "$0")/.."
-which="${1:?create or slagworks}"
+which="${1:-create}"
+shift
 dir="run/shots-$which"
 mkdir -p "$dir"
 cat > "$dir/options.txt" <<EOT
@@ -21,7 +22,7 @@ inactivityFpsLimit:"minimized"
 EOT
 cat > "$dir/run.sh" <<EOT
 #!/usr/bin/env bash
-exec ./gradlew runShots -Pindustry=$which --console=plain
+exec ./gradlew runShots -Pindustry=$which --console=plain $*
 EOT
 chmod +x "$dir/run.sh"
 timeout "${VISUAL_TEST_TIMEOUT:-240}" dbus-run-session kwin_wayland --virtual --width 1280 --height 720 --no-lockscreen --xwayland \
