@@ -85,10 +85,9 @@ public class RustGameTests {
         add("recolour_keeps_contents", RustGameTests::recolourKeepsContents);
         add("paintbrush", RustGameTests::paintbrush);
         add("turns_with_its_structure", RustGameTests::turnsWithItsStructure);
-        for (String industry : new String[] {"Create", "Slagworks"}) {
-            if (!ModList.get().isLoaded(industry.toLowerCase(java.util.Locale.ROOT))) continue;
+        if (ModList.get().isLoaded("create")) {
             try {
-                Class.forName("com.kragnoth.rustandrebar.gametest." + industry + "GameTests").getMethod("add").invoke(null);
+                Class.forName("com.kragnoth.rustandrebar.gametest.CreateGameTests").getMethod("add").invoke(null);
             } catch (ReflectiveOperationException e) {
                 throw new IllegalStateException(e);
             }

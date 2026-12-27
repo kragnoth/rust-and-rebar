@@ -1,17 +1,8 @@
 {
   "neoforge:conditions": [
     {
-      "type": "neoforge:or",
-      "values": [
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "create"
-        },
-        {
-          "type": "neoforge:mod_loaded",
-          "modid": "slagworks"
-        }
-      ]
+      "type": "neoforge:mod_loaded",
+      "modid": "create"
     }
   ],
   "type": "minecraft:block",

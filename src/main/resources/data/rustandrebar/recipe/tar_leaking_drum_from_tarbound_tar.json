@@ -2,14 +2,14 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",
-      "modid": "slagworks"
+      "modid": "tarbound"
     }
   ],
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
     "rustandrebar:rusted_drum",
-    "slagworks:tar_bucket"
+    "tarbound:tar_bucket"
   ],
   "result": {
     "id": "rustandrebar:tar_leaking_drum",

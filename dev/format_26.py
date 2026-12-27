@@ -12,18 +12,14 @@ NS = 'rustandrebar'
 R = 'src/main/resources/'
 RENAMED = {
     'minecraft:chain': 'minecraft:iron_chain',
-    # Create's blocks come from Slagworks on 26.1.2, and so does Tarbound's tar
-    'create:shaft': 'slagworks:shaft', 'create:cogwheel': 'slagworks:cogwheel', 'create:large_cogwheel': 'slagworks:large_cogwheel',
-    'tarbound:tar_bucket': 'slagworks:tar_bucket',
 }
-MODS = {'create': 'slagworks', 'tarbound': 'slagworks'}
 # paintbrush and roller: layer 1 (bristles, sleeve) takes the colour they're loaded with, or this one when clean
 BRUSHES = {'paintbrush': 0xCDBB96, 'paint_roller': 0xE4E0D4}
 
 
 def renamed(o):
     if isinstance(o, dict):
-        return {k: MODS.get(v, v) if k == 'modid' else renamed(v) for k, v in o.items()}
+        return {k: renamed(v) for k, v in o.items()}
     if isinstance(o, list):
         return [renamed(v) for v in o]
     return RENAMED.get(o, o) if isinstance(o, str) else o
@@ -75,10 +71,6 @@ def convert(path, obj):
             obj['key'] = {k: ingredient(v) for k, v in obj['key'].items()}
     elif '/loot_table/' in path:
         obj = renamed(obj)
-    elif '/data/create/' in path:
-        if path.endswith('water_wheel_planks.json'):
-            return []  # Slagworks' water wheels don't take other planks
-        path = path.replace('/data/create/', '/data/slagworks/')
     elif '/models/' in path:
         obj = {k: v for k, v in obj.items() if k != 'render_type'}  # the game goes by the texture's own transparency now
         obj = copy.deepcopy(obj)

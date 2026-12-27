@@ -2,13 +2,13 @@
   "neoforge:conditions": [
     {
       "type": "neoforge:mod_loaded",
-      "modid": "slagworks"
+      "modid": "create"
     }
   ],
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    "slagworks:cogwheel",
+    "create:cogwheel",
     "rustandrebar:rusted_fluid_pipe"
   ],
   "result": {

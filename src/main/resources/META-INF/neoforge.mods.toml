@@ -23,15 +23,8 @@ description='''${mod_description}'''
     ordering="NONE"
     side="BOTH"
 
-# Optional: with Create (the 26.1.2 port, Creating Minimalism) or Slagworks installed, Rust & Rebar adds a rusted fluid pipe, sight-glass pipe, encased pipes, shafts and
-# cogwheels, and two pumps that are real machine blocks of that mod.
-[[dependencies.${mod_id}]]
-    modId="slagworks"
-    type="optional"
-    versionRange="[0.1.0,)"
-    ordering="AFTER"
-    side="BOTH"
-
+# Optional: with Create (Create Reforged, the 26.1.2 port) installed, Rust & Rebar adds a rusted fluid pipe, sight-glass pipe, encased pipes, shafts and
+# cogwheels, and two pumps that are real Create machine blocks.
 [[dependencies.${mod_id}]]
     modId="create"
     type="optional"

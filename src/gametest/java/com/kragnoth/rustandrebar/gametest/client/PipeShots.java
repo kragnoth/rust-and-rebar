@@ -135,7 +135,7 @@ public final class PipeShots {
     }
 
     private static void build(ServerLevel level) {
-        String industry = ModList.get().isLoaded("create") ? "create:" : "slagworks:";
+        String industry = "create:";
         BlockState motor = state(industry + "creative_motor");
         Direction e = Direction.EAST, w = Direction.WEST;
         // drum, junction, pump, sight glass, inline pump, both encased pipes, drum

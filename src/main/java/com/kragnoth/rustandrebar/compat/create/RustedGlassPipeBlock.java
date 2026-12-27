@@ -1,15 +1,15 @@
-package com.kragnoth.rustandrebar.compat.slagworks;
+package com.kragnoth.rustandrebar.compat.create;
 
-import com.kragnoth.slagworks.content.fluids.pipes.FluidPipeBlock;
-import com.kragnoth.slagworks.content.fluids.pipes.GlassFluidPipeBlock;
-import com.kragnoth.slagworks.content.fluids.pipes.StraightPipeBlockEntity;
+import com.simibubi.create.content.fluids.pipes.FluidPipeBlock;
+import com.simibubi.create.content.fluids.pipes.GlassFluidPipeBlock;
+import com.simibubi.create.content.fluids.pipes.StraightPipeBlockEntity;
 import com.mojang.serialization.MapCodec;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 
 /**
  * The rusted sight-glass pipe: a straight rusted pipe with a worn, grimy glass window you can watch the fluid
- * through (Slagworks draws the fluid). Made by wrenching a straight rusted pipe; wrench it again to turn it back.
+ * through (Create draws the fluid). Made by wrenching a straight rusted pipe; wrench it again to turn it back.
  */
 public class RustedGlassPipeBlock extends GlassFluidPipeBlock {
     public static final MapCodec<RustedGlassPipeBlock> CODEC = simpleCodec(RustedGlassPipeBlock::new);
@@ -26,11 +26,11 @@ public class RustedGlassPipeBlock extends GlassFluidPipeBlock {
     /** What a wrench turns it back into; the encased forms, drops and item cost follow from it. */
     @Override
     public FluidPipeBlock getRegularPipe() {
-        return SlagworksCompat.PIPE.get();
+        return CreateCompat.PIPE.get();
     }
 
     @Override
     public BlockEntityType<? extends StraightPipeBlockEntity> getBlockEntityType() {
-        return SlagworksCompat.GLASS_PIPE_BE.get();
+        return CreateCompat.GLASS_PIPE_BE.get();
     }
 }

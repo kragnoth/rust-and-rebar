@@ -1,15 +1,15 @@
-package com.kragnoth.rustandrebar.compat.slagworks;
+package com.kragnoth.rustandrebar.compat.create;
 
 import com.kragnoth.rustandrebar.RustAndRebar;
-import com.kragnoth.slagworks.AllBlockEntityTypes;
-import com.kragnoth.slagworks.AllBlocks;
-import com.kragnoth.slagworks.api.stress.BlockStressValues;
-import com.kragnoth.slagworks.content.decoration.encasing.EncasingRegistry;
-import com.kragnoth.slagworks.content.fluids.pipes.FluidPipeBlockEntity;
-import com.kragnoth.slagworks.content.fluids.pipes.StraightPipeBlockEntity;
-import com.kragnoth.slagworks.content.fluids.pump.PumpBlockEntity;
-import com.kragnoth.slagworks.content.kinetics.simpleRelays.encased.EncasedCogwheelBlock;
-import com.kragnoth.slagworks.content.kinetics.simpleRelays.encased.EncasedShaftBlock;
+import com.simibubi.create.AllBlockEntityTypes;
+import com.simibubi.create.AllBlocks;
+import com.simibubi.create.api.stress.BlockStressValues;
+import com.simibubi.create.content.decoration.encasing.EncasingRegistry;
+import com.simibubi.create.content.fluids.pipes.FluidPipeBlockEntity;
+import com.simibubi.create.content.fluids.pipes.StraightPipeBlockEntity;
+import com.simibubi.create.content.fluids.pump.PumpBlockEntity;
+import com.simibubi.create.content.kinetics.simpleRelays.encased.EncasedCogwheelBlock;
+import com.simibubi.create.content.kinetics.simpleRelays.encased.EncasedShaftBlock;
 import java.util.function.DoubleSupplier;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.Item;
@@ -27,15 +27,15 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
 /**
- * Rust & Rebar's machine blocks, registered only when Slagworks (Kragnoth's 26.1.2 industry mod, built on Create's code)
+ * Rust & Rebar's machine blocks, registered only when Create (Create Reforged on 26.1.2)
  * is installed; nothing here is touched otherwise. A rusted fluid pipe, its sight-glass and concrete- and casing-encased
  * forms, shafts and cogwheels in rusted casing, a rusted mechanical pump and a shaft-driven inline pump. They are
- * Slagworks' own pipe and pump classes underneath, so fluid, rotation and goggles all work the same; models and textures
- * are Rust & Rebar's. On 1.21.1 the same blocks, under the same ids, are built on Create.
+ * Create's own pipe and pump classes underneath, so fluid, rotation and goggles all work the same; models and textures
+ * are Rust & Rebar's.
  *
- * <p>{@link #init} is found by name (see {@code RustAndRebar.compat}), so the mod also builds without Slagworks' jar.
+ * <p>{@link #init} is found by name (see {@code RustAndRebar.createCompat}), so the mod also builds without Create's jar.
  */
-public final class SlagworksCompat {
+public final class CreateCompat {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(RustAndRebar.MODID);
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(RustAndRebar.MODID);
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES = DeferredRegister.create(Registries.BLOCK_ENTITY_TYPE, RustAndRebar.MODID);
@@ -62,27 +62,27 @@ public final class SlagworksCompat {
     public static final DeferredBlock<RustedInlinePumpBlock> INLINE_PUMP = BLOCKS.registerBlock("rusted_inline_pump", RustedInlinePumpBlock::new,
             () -> pipeProps().pushReaction(PushReaction.NORMAL));
 
-    // Slagworks' block entities under types of our own, with only the renderers our blocks need. The flanges, drain collars
+    // Create's block entities under types of our own, with only the renderers our blocks need. The flanges, drain collars
     // and junctions are in the block model (see client.RustedPipeModel).
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FluidPipeBlockEntity>> PIPE_BE = BLOCK_ENTITIES.register("rusted_fluid_pipe",
-            () -> new BlockEntityType<>((pos, state) -> new FluidPipeBlockEntity(SlagworksCompat.PIPE_BE.get(), pos, state), PIPE.get()));
+            () -> new BlockEntityType<>((pos, state) -> new FluidPipeBlockEntity(CreateCompat.PIPE_BE.get(), pos, state), PIPE.get()));
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<StraightPipeBlockEntity>> GLASS_PIPE_BE = BLOCK_ENTITIES.register("rusted_glass_fluid_pipe",
-            () -> new BlockEntityType<>((pos, state) -> new StraightPipeBlockEntity(SlagworksCompat.GLASS_PIPE_BE.get(), pos, state), GLASS_PIPE.get()));
+            () -> new BlockEntityType<>((pos, state) -> new StraightPipeBlockEntity(CreateCompat.GLASS_PIPE_BE.get(), pos, state), GLASS_PIPE.get()));
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<FluidPipeBlockEntity>> ENCASED_PIPE_BE = BLOCK_ENTITIES.register("rusted_encased_fluid_pipe",
-            () -> new BlockEntityType<>((pos, state) -> new FluidPipeBlockEntity(SlagworksCompat.ENCASED_PIPE_BE.get(), pos, state),
+            () -> new BlockEntityType<>((pos, state) -> new FluidPipeBlockEntity(CreateCompat.ENCASED_PIPE_BE.get(), pos, state),
                     ENCASED_PIPE.get(), CASING_ENCASED_PIPE.get()));
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PumpBlockEntity>> PUMP_BE = BLOCK_ENTITIES.register("rusted_mechanical_pump",
-            () -> new BlockEntityType<>((pos, state) -> new PumpBlockEntity(SlagworksCompat.PUMP_BE.get(), pos, state), PUMP.get()));
+            () -> new BlockEntityType<>((pos, state) -> new PumpBlockEntity(CreateCompat.PUMP_BE.get(), pos, state), PUMP.get()));
     public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PumpBlockEntity>> INLINE_PUMP_BE = BLOCK_ENTITIES.register("rusted_inline_pump",
-            () -> new BlockEntityType<>((pos, state) -> new PumpBlockEntity(SlagworksCompat.INLINE_PUMP_BE.get(), pos, state), INLINE_PUMP.get()));
+            () -> new BlockEntityType<>((pos, state) -> new PumpBlockEntity(CreateCompat.INLINE_PUMP_BE.get(), pos, state), INLINE_PUMP.get()));
 
-    // rusted casing on Slagworks' own shafts and cogwheels, as andesite casing does: its encased blocks with our casing
+    // rusted casing on Create's own shafts and cogwheels, as andesite casing does: its encased blocks with our casing
     public static final DeferredBlock<EncasedShaftBlock> ENCASED_SHAFT = BLOCKS.registerBlock("rusted_encased_shaft",
-            p -> new EncasedShaftBlock(p, () -> RustAndRebar.RUSTED_CASING.get()), SlagworksCompat::casingProps);
+            p -> new EncasedShaftBlock(p, () -> RustAndRebar.RUSTED_CASING.get()), CreateCompat::casingProps);
     public static final DeferredBlock<EncasedCogwheelBlock> ENCASED_COGWHEEL = BLOCKS.registerBlock("rusted_encased_cogwheel",
-            p -> new EncasedCogwheelBlock(p, false, () -> RustAndRebar.RUSTED_CASING.get()), SlagworksCompat::casingProps);
+            p -> new EncasedCogwheelBlock(p, false, () -> RustAndRebar.RUSTED_CASING.get()), CreateCompat::casingProps);
     public static final DeferredBlock<EncasedCogwheelBlock> ENCASED_LARGE_COGWHEEL = BLOCKS.registerBlock("rusted_encased_large_cogwheel",
-            p -> new EncasedCogwheelBlock(p, true, () -> RustAndRebar.RUSTED_CASING.get()), SlagworksCompat::casingProps);
+            p -> new EncasedCogwheelBlock(p, true, () -> RustAndRebar.RUSTED_CASING.get()), CreateCompat::casingProps);
 
     private static BlockBehaviour.Properties casingProps() {
         return BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_BROWN).sound(SoundType.METAL).strength(2.0F, 6.0F)
@@ -95,18 +95,18 @@ public final class SlagworksCompat {
         RustAndRebar.addToTab(ITEMS.registerSimpleBlockItem("rusted_inline_pump", INLINE_PUMP));
     }
 
-    private SlagworksCompat() {}
+    private CreateCompat() {}
 
 
     public static void init(IEventBus modBus) {
         BLOCKS.register(modBus);
         ITEMS.register(modBus);
         BLOCK_ENTITIES.register(modBus);
-        modBus.addListener(SlagworksCompat::addToBlockEntityTypes);
-        modBus.addListener(SlagworksCompat::setup);
+        modBus.addListener(CreateCompat::addToBlockEntityTypes);
+        modBus.addListener(CreateCompat::setup);
     }
 
-    /** Our encased shafts and cogwheels use Slagworks' own block entities, and so its rotation and renderers. */
+    /** Our encased shafts and cogwheels use Create's own block entities, and so its rotation and renderers. */
     private static void addToBlockEntityTypes(BlockEntityTypeAddBlocksEvent event) {
         event.modify(AllBlockEntityTypes.ENCASED_SHAFT.get(), ENCASED_SHAFT.get());
         event.modify(AllBlockEntityTypes.ENCASED_COGWHEEL.get(), ENCASED_COGWHEEL.get());
@@ -120,11 +120,11 @@ public final class SlagworksCompat {
             EncasingRegistry.addVariant(AllBlocks.SHAFT.get(), ENCASED_SHAFT.get());
             EncasingRegistry.addVariant(AllBlocks.COGWHEEL.get(), ENCASED_COGWHEEL.get());
             EncasingRegistry.addVariant(AllBlocks.LARGE_COGWHEEL.get(), ENCASED_LARGE_COGWHEEL.get());
-            // both pumps load the network exactly as Slagworks' pump does, read live, so a changed
+            // both pumps load the network exactly as Create's pump does, read live, so a changed
             // stressValues config (server or player) applies to ours too
-            DoubleSupplier slagworksPump = () -> BlockStressValues.getImpact(AllBlocks.MECHANICAL_PUMP.get());
-            BlockStressValues.IMPACTS.register(PUMP.get(), slagworksPump);
-            BlockStressValues.IMPACTS.register(INLINE_PUMP.get(), slagworksPump);
+            DoubleSupplier createPump = () -> BlockStressValues.getImpact(AllBlocks.MECHANICAL_PUMP.get());
+            BlockStressValues.IMPACTS.register(PUMP.get(), createPump);
+            BlockStressValues.IMPACTS.register(INLINE_PUMP.get(), createPump);
         });
     }
 }

@@ -1,9 +1,9 @@
-package com.kragnoth.rustandrebar.compat.slagworks.client;
+package com.kragnoth.rustandrebar.compat.create.client;
 
 import com.kragnoth.rustandrebar.RustAndRebar;
-import com.kragnoth.rustandrebar.compat.slagworks.SlagworksCompat;
-import com.kragnoth.slagworks.content.fluids.PipeAttachmentModel;
-import com.kragnoth.slagworks.content.fluids.PipeModelData;
+import com.kragnoth.rustandrebar.compat.create.CreateCompat;
+import com.simibubi.create.content.fluids.PipeAttachmentModel;
+import com.simibubi.create.content.fluids.PipeModelData;
 import java.util.EnumMap;
 import java.util.List;
 import java.util.Map;
@@ -20,10 +20,10 @@ import net.neoforged.neoforge.client.model.standalone.SimpleUnbakedStandaloneMod
 import net.neoforged.neoforge.client.model.standalone.StandaloneModelKey;
 
 /**
- * The block model of the rusted pipes and pumps, with our version of Slagworks' pipe attachments. Slagworks works out, per
+ * The block model of the rusted pipes and pumps, with our version of Create's pipe attachments. Create works out, per
  * side, whether a pipe ends in a rim (open to nothing, or into a machine) or a drain (into a tank or anything else holding
  * fluid), whether it carries a bracket, and whether it is a three-way-or-more junction, and hands that to the block's model
- * as model data. Slagworks' own model adds copper pieces there; this one adds rusted flanges, drain collars and a junction
+ * as model data. Create's own model adds copper pieces there; this one adds rusted flanges, drain collars and a junction
  * box, so they are part of the chunk like the rest of the pipe. The straight arms themselves are in the blockstates.
  */
 final class RustedPipeModel extends PipeAttachmentModel {
@@ -60,8 +60,8 @@ final class RustedPipeModel extends PipeAttachmentModel {
 
     /** Outside our other model wrappers (they run at normal priority), which are for the block's own model only. */
     static void wrap(ModelEvent.ModifyBakingResult event) {
-        Set<Block> blocks = Set.of(SlagworksCompat.PIPE.get(), SlagworksCompat.GLASS_PIPE.get(), SlagworksCompat.ENCASED_PIPE.get(),
-                SlagworksCompat.CASING_ENCASED_PIPE.get(), SlagworksCompat.PUMP.get(), SlagworksCompat.INLINE_PUMP.get());
+        Set<Block> blocks = Set.of(CreateCompat.PIPE.get(), CreateCompat.GLASS_PIPE.get(), CreateCompat.ENCASED_PIPE.get(),
+                CreateCompat.CASING_ENCASED_PIPE.get(), CreateCompat.PUMP.get(), CreateCompat.INLINE_PUMP.get());
         event.getBakingResult().blockStateModels()
                 .replaceAll((state, model) -> blocks.contains(state.getBlock()) ? new RustedPipeModel(model) : model);
     }

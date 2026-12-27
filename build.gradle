@@ -75,54 +75,26 @@ neoForge {
     }
 }
 
-// Create (create-reforged, Kragnoth's 26.1.2 port) and Slagworks (built on its code) are both optional: the rusted fluid
-// pipe, pumps and friends are only registered when one of them is installed. Neither is published anywhere, so they compile
-// against jars built from checkouts beside this one (gradle.properties, or -Pcreate_jar= / -Pslagworks_jar=<path>).
-// compileOnly: never shipped. Without a jar the mod still builds, minus the classes for that mod.
-// create_jar may also be a folder: the newest Create jar in it is used.
-// Dev runs load one of the two: -Pindustry=create (default), slagworks or none. Slagworks' classes are only built with
-// -Pindustry=slagworks, and need a Slagworks with PipeAttachmentModel and PipeModelData, which 0.1.0 doesn't have.
+// Create (create-reforged, Kragnoth's 26.1.2 port) is optional: the rusted fluid pipe, pumps and friends are only registered
+// when it is installed. It isn't published anywhere, so they compile against a jar built from a checkout (create_jar in
+// gradle.properties, or -Pcreate_jar=<path>); a folder works too, the newest Create jar in it is used.
+// compileOnly: never shipped. Without a jar the mod still builds, minus those classes.
+// Dev runs load it unless given -Pindustry=none.
 def industry = providers.gradleProperty('industry').getOrElse('create')
-def slagworksJar = file(project.slagworks_jar)
 def createJar = file(project.create_jar)
 if (createJar.isDirectory()) {
     def jars = createJar.listFiles().findAll { it.name ==~ /create-.*\.jar/ && !(it.name =~ /-(sources|javadoc|slim)\.jar$/) }
     if (jars) createJar = jars.max { it.lastModified() }
 }
-def withSlagworks = industry == 'slagworks' && slagworksJar.isFile()
 def withCreate = createJar.isFile()
-if (!withSlagworks) {
-    if (industry == 'slagworks') logger.warn("No Slagworks jar at ${slagworksJar}: building without the Slagworks pipes, pumps and encased shafts.")
-    sourceSets.main.java.exclude 'com/kragnoth/rustandrebar/compat/slagworks/**'
-    sourceSets.gametest.java.exclude '**/SlagworksGameTests.java'
-}
-if (!withCreate) logger.warn("No Create jar at ${createJar}: building without the Create pipes, pumps and encased shafts.")
-
-// compat/slagworks is the only hand-written version. Create's is made from it at build time: same classes, Create's package.
-def asCreate = { String line ->
-    line.replace('com.kragnoth.slagworks', 'com.simibubi.create').replace('compat.slagworks', 'compat.create')
-        .replace('Slagworks', 'Create').replace('slagworks', 'create')
-}
-def createCompat = tasks.register('createCompat', Sync) {
-    from('src/main/java') { include 'com/kragnoth/rustandrebar/compat/slagworks/**' }
-    into layout.buildDirectory.dir('generated/createCompat')
-    eachFile { path = asCreate(path.replace('compat/slagworks', 'compat/create')) }
-    filter(asCreate)
-    includeEmptyDirs = false
-}
-def createCompatTests = tasks.register('createCompatTests', Sync) {
-    from('src/gametest/java') { include '**/SlagworksGameTests.java' }
-    into layout.buildDirectory.dir('generated/createCompatTests')
-    eachFile { path = asCreate(path) }
-    filter(asCreate)
-}
-if (withCreate) {
-    sourceSets.main.java.srcDir createCompat
-    sourceSets.gametest.java.srcDir createCompatTests
+if (!withCreate) {
+    logger.warn("No Create jar at ${createJar}: building without the Create pipes, pumps and encased shafts.")
+    sourceSets.main.java.exclude 'com/kragnoth/rustandrebar/compat/create/**'
+    sourceSets.gametest.java.exclude '**/CreateGameTests.java'
 }
 
 repositories {
-    maven { url = "https://maven.createmod.net" } // Catnip, Ponder, Flywheel (Slagworks needs them)
+    maven { url = "https://maven.createmod.net" } // Catnip, Ponder, Flywheel (Create needs them)
 }
 
 // localRuntime: on the dev run classpath only, never published (as in NeoForge's MDK)
@@ -134,7 +106,7 @@ configurations {
 }
 
 dependencies {
-    if (withSlagworks || withCreate) {
+    if (withCreate) {
         ["net.createmod.catnip:catnip-neoforge:${catnip_version}",
          "net.createmod.ponder:ponder-neoforge:${ponder_version}",
          "dev.engine-room.flywheel:flywheel-neoforge:${flywheel_version}"].each {
@@ -142,9 +114,7 @@ dependencies {
             if (industry != 'none') localRuntime(it)
         }
     }
-    if (withSlagworks) compileOnly files(slagworksJar)
     if (withCreate) compileOnly files(createJar)
-    if (industry == 'slagworks' && withSlagworks) localRuntime files(slagworksJar)
     if (industry == 'create' && withCreate) localRuntime files(createJar)
 }
 

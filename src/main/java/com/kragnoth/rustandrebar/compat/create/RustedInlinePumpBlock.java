@@ -1,10 +1,10 @@
-package com.kragnoth.rustandrebar.compat.slagworks;
+package com.kragnoth.rustandrebar.compat.create;
 
-import com.kragnoth.slagworks.content.fluids.pipes.FluidPipeBlock;
-import com.kragnoth.slagworks.content.fluids.pump.PumpBlock;
-import com.kragnoth.slagworks.content.fluids.pump.PumpBlockEntity;
-import com.kragnoth.slagworks.content.kinetics.base.IRotate;
-import com.kragnoth.slagworks.foundation.block.ProperWaterloggedBlock;
+import com.simibubi.create.content.fluids.pipes.FluidPipeBlock;
+import com.simibubi.create.content.fluids.pump.PumpBlock;
+import com.simibubi.create.content.fluids.pump.PumpBlockEntity;
+import com.simibubi.create.content.kinetics.base.IRotate;
+import com.simibubi.create.foundation.block.ProperWaterloggedBlock;
 import java.util.EnumMap;
 import java.util.HashMap;
 import java.util.Map;
@@ -31,9 +31,9 @@ import net.minecraft.world.phys.shapes.VoxelShape;
 
 /**
  * A rusted inline pump, like a drill-driven hose pump: a round cast housing with the hose barbs out of two sides
- * (the flow, along FACING as with Slagworks's pump: it pulls from the back and pushes out of the front) and a plain
+ * (the flow, along FACING as with Create's pump: it pulls from the back and pushes out of the front) and a plain
  * drive shaft straight through the middle, square to the flow (SHAFT). It takes rotation from a shaft or any
- * shafted block on either end of that, not from cogs. Underneath it is Slagworks's pump, so it pumps exactly like one.
+ * shafted block on either end of that, not from cogs. Underneath it is Create's pump, so it pumps exactly like one.
  *
  * <p>A wrench on a barb end turns the shaft the other way round the housing; anywhere else it reverses the flow.
  */
@@ -217,6 +217,6 @@ public class RustedInlinePumpBlock extends PumpBlock {
 
     @Override
     public BlockEntityType<? extends PumpBlockEntity> getBlockEntityType() {
-        return SlagworksCompat.INLINE_PUMP_BE.get();
+        return CreateCompat.INLINE_PUMP_BE.get();
     }
 }

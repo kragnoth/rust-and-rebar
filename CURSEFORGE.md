@@ -10,9 +10,9 @@
 | Java | 25 |
 | Environment | Client and server |
 | License | MIT |
-| Relations | None required. Create and Slagworks: see the note below |
+| Relations | None required. Create: see the note below |
 
-**Relations:** the pipes and pumps are built against Creating Minimalism (mod id `create`) and Slagworks. Don't link the
+**Relations:** the pipes and pumps are built against Create Reforged (mod id `create`). Don't link the
 official Create project as a dependency: this build hasn't been tested against an official Create for 26.1.2.
 
 ## Summary
@@ -37,7 +37,7 @@ Rust & Rebar adds rusted industrial blocks for factories, refineries, shipyards 
 **Beta:** back up your world before updating.
 
 ### Optional pipes and pumps
-With Creating Minimalism (Kragnoth's Create port for 26.1.2, 6.0.11 or later) or Slagworks installed, the mod also adds
+With Create Reforged (Kragnoth's Create port for 26.1.2, 6.0.11 or later) installed, the mod also adds
 rusted fluid pipes, sight-glass pipes, encased pipes and two pumps, and Rusted Casing can encase shafts and cogwheels.
 Everything else works without them.
 

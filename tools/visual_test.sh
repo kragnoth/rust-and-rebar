@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Pictures of the pipes, pumps and encased parts from a hidden client. Usage: tools/visual_test.sh [create|slagworks] [gradle options]
+# Pictures of the pipes, pumps and encased parts from a hidden client. Usage: tools/visual_test.sh [create|none] [gradle options]
 # Needs kwin_wayland. Pictures and log: run/shots-<which>.
 set -u
 cd "$(dirname "$0")/.."

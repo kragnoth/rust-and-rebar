@@ -10,7 +10,8 @@
 - Wrenching a pipe with fluid moving in it into a sight glass gives Create's advancement for it.
 - Pipes no longer count as solid blocks and encased pipes no longer carry redstone, as Create's don't.
 - The pumps' items show their stress in the tooltip.
-- Slagworks is no longer in the normal build (`-Pindustry=slagworks`).
+- Slagworks is no longer supported.
+- The tar drum's bucket-of-tar recipe takes Tarbound's tar again.
 
 ## 3.6.2.10-beta+mc26.1.2: Structures and the pallet recipe
 - Bracing, purlins and fluorescent battens turn and mirror correctly when a structure or schematic holding them is placed
